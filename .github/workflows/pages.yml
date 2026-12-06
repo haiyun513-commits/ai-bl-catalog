@@ -1,4 +1,5 @@
 name: Publish GitHub Pages
+# Publishes https://haiyun513-commits.github.io/ai-bl-catalog/ from the repository root.
 
 on:
   push:
