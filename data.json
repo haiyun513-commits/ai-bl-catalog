@@ -1,0 +1,1084 @@
+{
+  "generated": "2026-12-06T16:46:07.000Z",
+  "site": {
+    "name": "AI BL 韩欧目录",
+    "tagline": "韩国与欧洲人工智能男男短剧第一版",
+    "eyebrow": "AI BL · 韩欧目录"
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "侵蚀 Corrosion",
+      "title_zh": "侵蚀",
+      "title_en": "Corrosion",
+      "title_orig": "침식",
+      "date": null,
+      "status": "混合",
+      "region": "韩国",
+      "studio": "RIMO / RIMOmov",
+      "eps": "第一季 7 集；第二季进行中",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "向导与哨兵设定。死刑哨兵 RED 与向导权泰夏被迫相处，互相看不顺眼又越缠越紧。",
+      "tags": [
+        "向导哨兵",
+        "对手",
+        "执着"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@rimomov",
+        "作者动态": "https://x.com/rimo_mov"
+      },
+      "image": "covers/01-corrosion.jpg",
+      "thumbnail": "covers/01-corrosion.jpg",
+      "bili": "未找到官方中文版；YouTube 有多语字幕（以频道为准）",
+      "pin": true,
+      "sort": 1,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "来源不明的爱 Love, Source Unknown",
+      "title_zh": "来源不明的爱",
+      "title_en": "Love, Source Unknown",
+      "title_orig": "출처 미상의 사랑",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "XEFTLAS",
+      "eps": "第一季 7 集",
+      "rating": "⭐ 观众评分：3.5/5",
+      "rating_num": 3.5,
+      "description": "记忆可以买卖的世界。韩道一移植记忆后，不断看见陌生人车伊丹的脸，随后在现实里遇见他。",
+      "tags": [
+        "科幻",
+        "记忆交易",
+        "命运感",
+        "财阀"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@XEFTLAS",
+        "作者动态": "https://x.com/XEFTLAS_TEAM"
+      },
+      "image": "covers/02-love__source_unknown.jpg",
+      "thumbnail": "covers/02-love__source_unknown.jpg",
+      "bili": "未找到官方中文版；官方声明禁止擅自翻译重传",
+      "pin": true,
+      "sort": 2,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "毒杯 Poisoned Chalice",
+      "title_zh": "毒杯",
+      "title_en": "Poisoned Chalice",
+      "title_orig": "독배",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "FANTAMANTIC",
+      "eps": "11 集 + 特别篇",
+      "rating": "⭐ 观众评分：4.1/5",
+      "rating_num": 4.1,
+      "description": "初恋八年前消失，如今以国民演员身份回来，还成了同住人。",
+      "tags": [
+        "初恋重逢",
+        "同居",
+        "明星"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@FANTAMANTIC"
+      },
+      "image": "covers/10-poisoned_chalice.jpg",
+      "thumbnail": "covers/10-poisoned_chalice.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 10,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "收留了个大个子 I Took In a Big Man",
+      "title_zh": "收留了个大个子",
+      "title_en": "I Took In a Big Man",
+      "title_orig": "큰놈을 들였다",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "MORAK STUDIO",
+      "eps": "6 集",
+      "rating": "⭐ 观众评分：2.3/5",
+      "rating_num": 2.3,
+      "description": "虚构朝鲜时期少爷与贴身仆人的秘密恋爱，外加一桩包办婚事。",
+      "tags": [
+        "古装",
+        "主仆",
+        "喜剧"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@morakstudio_official"
+      },
+      "image": "covers/11-i_took_in_a_big_man.jpg",
+      "thumbnail": "covers/11-i_took_in_a_big_man.jpg",
+      "bili": "未核实；正片带多语字幕",
+      "pin": false,
+      "sort": 11,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "耳垂 Earlobe",
+      "title_zh": "耳垂",
+      "title_en": "Earlobe",
+      "title_orig": "귓볼",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "녹턴 (Nocturne)",
+      "eps": "23 集",
+      "rating": "⭐ 观众评分：1.9/5",
+      "rating_num": 1.9,
+      "description": "为朋友报仇潜入公司，却和会长儿子缠在一起的职场复仇故事。",
+      "tags": [
+        "职场",
+        "复仇",
+        "长篇"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@Nocturne_BL",
+        "作者动态": "https://x.com/Nocturne_BL"
+      },
+      "image": "covers/12-earlobe.jpg",
+      "thumbnail": "covers/12-earlobe.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 12,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "獠牙 FANG",
+      "title_zh": "獠牙",
+      "title_en": "FANG",
+      "title_orig": "송곳니",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "녹턴 (Nocturne)",
+      "eps": "电影 1 部",
+      "rating": "⭐ 观众评分：2.7/5",
+      "rating_num": 2.7,
+      "description": "不能死的人，遇上伸手救他的人。黑暗奇幻吸血鬼恋爱电影。",
+      "tags": [
+        "吸血鬼",
+        "奇幻",
+        "即将"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@Nocturne_BL",
+        "作者动态": "https://x.com/Nocturne_BL"
+      },
+      "image": "covers/13-fang.jpg",
+      "thumbnail": "covers/13-fang.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 13,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "逃跑的狗 The Runaway Hound",
+      "title_zh": "逃跑的狗",
+      "title_en": "The Runaway Hound",
+      "title_orig": "도망친 개",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "BLUEROOM",
+      "eps": "10 集 + 两则番外",
+      "rating": "⭐ 观众评分：2.0/5",
+      "rating_num": 2.0,
+      "description": "救助犬中心的青年，雨夜收留一个受伤逃亡的人。",
+      "tags": [
+        "救赎",
+        "逃亡"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@blueroom_drama"
+      },
+      "image": "covers/14-the_runaway_hound.jpg",
+      "thumbnail": "covers/14-the_runaway_hound.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 14,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "替身 BODY DOUBLE",
+      "title_zh": "替身",
+      "title_en": "BODY DOUBLE",
+      "title_orig": "대역",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "BAD HABIT",
+      "eps": "7 集",
+      "rating": "⭐ 观众评分：3.9/5",
+      "rating_num": 3.9,
+      "description": "长得像顶流的大学生，签下苛刻合同当替身，两人距离越来越近。",
+      "tags": [
+        "替身",
+        "合约",
+        "明星"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@onebitebadhabit"
+      },
+      "image": "covers/15-body_double.jpg",
+      "thumbnail": "covers/15-body_double.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 15,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "虚张声势 Call My Bluff",
+      "title_zh": "虚张声势",
+      "title_en": "Call My Bluff",
+      "title_orig": "콜 마이 블러프",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "CLIFF STUDIO",
+      "eps": "约 7 集（以频道为准）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "韩国佣兵赴赌场救人，撞上德国黑手党次子。越吵越上头。",
+      "tags": [
+        "黑手党",
+        "佣兵",
+        "对手"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@watchcliff.official"
+      },
+      "image": "covers/20-call_my_bluff.jpg",
+      "thumbnail": "covers/20-call_my_bluff.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 20,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "越界 Out of Line",
+      "title_zh": "越界",
+      "title_en": "Out of Line",
+      "title_orig": "아웃 오브 라인",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "CLIFF STUDIO",
+      "eps": "已出至少 3–4 集（总集数未核实）",
+      "rating": "⭐ 观众评分：3.6/5",
+      "rating_num": 3.6,
+      "description": "校园丧尸爆发里，四分卫与刺头书虫被迫一起活下去。",
+      "tags": [
+        "丧尸",
+        "校园",
+        "对手"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@watchcliff.official"
+      },
+      "image": "covers/21-out_of_line.jpg",
+      "thumbnail": "covers/21-out_of_line.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 21,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "漂流 ADRIFT",
+      "title_zh": "漂流",
+      "title_en": "ADRIFT",
+      "title_orig": "표류",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "BAD HABIT",
+      "eps": "已出 2 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "度假村码头上，迟到的人与船上的人被迫共处的海岛故事。",
+      "tags": [
+        "海岛",
+        "现代"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@onebitebadhabit"
+      },
+      "image": "covers/22-adrift.jpg",
+      "thumbnail": "covers/22-adrift.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 22,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "借口 EXCUSES",
+      "title_zh": "借口",
+      "title_en": "EXCUSES",
+      "title_orig": "핑계",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "BAD HABIT",
+      "eps": "已出 3 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "BAD HABIT 连载短剧。",
+      "tags": [
+        "现代",
+        "连载"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@onebitebadhabit"
+      },
+      "image": "covers/23-excuses.jpg",
+      "thumbnail": "covers/23-excuses.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 23,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "夜曲 Nocturne",
+      "title_zh": "夜曲",
+      "title_en": "Nocturne",
+      "title_orig": "NOCTURNE",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "Beluluga Film",
+      "eps": "第一季 8 集（合集约 1 小时）",
+      "rating": "⭐ 观众评分：2.6/5",
+      "rating_num": 2.6,
+      "description": "以十九世纪末欧洲贵族为背景：钢琴师与大公的秘密恋情被政治婚约撕开。制作方为韩国独立创作者。",
+      "tags": [
+        "古风欧式",
+        "慢热",
+        "三角"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@beluluga_film"
+      },
+      "image": "covers/24-nocturne.jpg",
+      "thumbnail": "covers/24-nocturne.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 24,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "T台宝贝 Runway Baby",
+      "title_zh": "T台宝贝",
+      "title_en": "Runway Baby",
+      "title_orig": "런웨이 베이비",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Beluluga Film",
+      "eps": "未核实",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "《夜曲》角色的现代时装平行短篇。",
+      "tags": [
+        "时装",
+        "现代"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@beluluga_film"
+      },
+      "image": "covers/25-runway_baby.jpg",
+      "thumbnail": "covers/25-runway_baby.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 25,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "禁果 Bound to the Demon",
+      "title_zh": "禁果",
+      "title_en": "Bound to the Demon",
+      "title_orig": "따먹지 말라 하신 열매",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "NOUB",
+      "eps": "未核实",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "恶魔与神职禁忌恋爱。",
+      "tags": [
+        "恶魔",
+        "禁忌",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@noub_bl"
+      },
+      "image": "covers/26-bound_to_the_demon.jpg",
+      "thumbnail": "covers/26-bound_to_the_demon.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 26,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "最后一曲之后 After the Last Song",
+      "title_zh": "最后一曲之后",
+      "title_en": "After the Last Song",
+      "title_orig": "앵콜은 없다",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "NOUB",
+      "eps": "未核实",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "NOUB 新作，细项未核实。",
+      "tags": [
+        "即将"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@noub_bl"
+      },
+      "image": "covers/27-after_the_last_song.jpg",
+      "thumbnail": "covers/27-after_the_last_song.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 27,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "刹车一号 Brake ONE",
+      "title_zh": "刹车一号",
+      "title_en": "Brake ONE",
+      "title_orig": "브레이크 원",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "DIRTY PLAY",
+      "eps": "已出约 6 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "赛车与对手纠缠。",
+      "tags": [
+        "赛车",
+        "对手",
+        "执着"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@dirtyplay_bl"
+      },
+      "image": "covers/28-brake_one.jpg",
+      "thumbnail": "covers/28-brake_one.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 28,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "残响 Afterecho",
+      "title_zh": "残响",
+      "title_en": "Afterecho",
+      "title_orig": "잔향",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "DAMGYEOL LAB",
+      "eps": "已出 2 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "DAMGYEOL LAB 连载短剧。",
+      "tags": [
+        "现代"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@damgyeol_lab"
+      },
+      "image": "covers/29-afterecho.jpg",
+      "thumbnail": "covers/29-afterecho.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 29,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "我们停留的季节 The Season We Stayed",
+      "title_zh": "我们停留的季节",
+      "title_en": "The Season We Stayed",
+      "title_orig": "우리가 머물던 계절",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "DAMGYEOL LAB",
+      "eps": "9 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "季节感恋爱故事。",
+      "tags": [
+        "完结",
+        "现代"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@DAMGYEOL_LAB"
+      },
+      "image": "covers/30-the_season_we_stayed.jpg",
+      "thumbnail": "covers/30-the_season_we_stayed.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 30,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "结缘 Bound by Fate",
+      "title_zh": "结缘",
+      "title_en": "Bound by Fate",
+      "title_orig": "결연",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Bittersweet Take",
+      "eps": "已出 2 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "命运纠缠向的短剧。",
+      "tags": [
+        "命运感"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@BittersweetTake"
+      },
+      "image": "covers/31-bound_by_fate.jpg",
+      "thumbnail": "covers/31-bound_by_fate.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 31,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "这是我 It's Me",
+      "title_zh": "这是我",
+      "title_en": "It's Me",
+      "title_orig": "잇츠미",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "lulalula BL",
+      "eps": "已出约 9 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "犯罪与执着、敌对关系。",
+      "tags": [
+        "犯罪",
+        "执着"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@lulalula_bl"
+      },
+      "image": "covers/32-it_s_me.jpg",
+      "thumbnail": "covers/32-it_s_me.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 32,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "反乌托邦爱丽丝 Dystopian Alice",
+      "title_zh": "反乌托邦爱丽丝",
+      "title_en": "Dystopian Alice",
+      "title_orig": "디스토피아 앨리스",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "lulalula BL",
+      "eps": "16 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "反乌托邦设定长篇。",
+      "tags": [
+        "反乌托邦",
+        "长篇"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@lulalula_bl"
+      },
+      "image": "covers/33-dystopian_alice.jpg",
+      "thumbnail": "covers/33-dystopian_alice.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 33,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "哪有这种朋友 Just Friends? Yeah, Right",
+      "title_zh": "哪有这种朋友",
+      "title_en": "Just Friends? Yeah, Right",
+      "title_orig": "이런 친구가 어딨어",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Drama Dot",
+      "eps": "已出约 9 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "朋友以上的拉扯。",
+      "tags": [
+        "友情变爱情"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@drama_dot_ch"
+      },
+      "image": "covers/34-just_friends__yeah__right.jpg",
+      "thumbnail": "covers/34-just_friends__yeah__right.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 34,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "降档 Level Off",
+      "title_zh": "降档",
+      "title_en": "Level Off",
+      "title_orig": "레벨오프",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "YOEEJOO CO.",
+      "eps": "已出约 8 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "YOEEJOO 连载短剧。",
+      "tags": [
+        "现代"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@yoeejoo"
+      },
+      "image": "covers/35-level_off.jpg",
+      "thumbnail": "covers/35-level_off.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 35,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 36,
+      "title": "标靶 MARK",
+      "title_zh": "标靶",
+      "title_en": "MARK",
+      "title_orig": "표적",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "LOBS",
+      "eps": "3 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "射击运动与青梅竹马。",
+      "tags": [
+        "体育",
+        "青梅",
+        "短篇"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@lobsbl"
+      },
+      "image": "covers/36-mark.jpg",
+      "thumbnail": "covers/36-mark.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 36,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 37,
+      "title": "未完的我们 Our Unfinished Story",
+      "title_zh": "未完的我们",
+      "title_en": "Our Unfinished Story",
+      "title_orig": "끝나지 않은 우리",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "BETWEEN US",
+      "eps": "12 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "未说完的感情。",
+      "tags": [
+        "完结"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@betweenus_drama"
+      },
+      "image": "covers/37-our_unfinished_story.jpg",
+      "thumbnail": "covers/37-our_unfinished_story.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 37,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 38,
+      "title": "员工通道 Staff Only",
+      "title_zh": "员工通道",
+      "title_en": "Staff Only",
+      "title_orig": "관계자 외 출입금지",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Ongyeol Studio",
+      "eps": "已出约 4 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "演艺圈与暗恋。",
+      "tags": [
+        "演艺圈",
+        "暗恋"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@ongyeol_aistudio"
+      },
+      "image": "covers/38-staff_only.jpg",
+      "thumbnail": "covers/38-staff_only.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 38,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 39,
+      "title": "绕回来 Come Around",
+      "title_zh": "绕回来",
+      "title_en": "Come Around",
+      "title_orig": "Come Around",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "Ongyeol Studio",
+      "eps": "4 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "短篇完结作。",
+      "tags": [
+        "短篇"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@ongyeol_aistudio"
+      },
+      "image": "covers/39-come_around.jpg",
+      "thumbnail": "covers/39-come_around.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 39,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 40,
+      "title": "和罪犯关在一起 Stuck With A Criminal",
+      "title_zh": "和罪犯关在一起",
+      "title_en": "Stuck With A Criminal",
+      "title_orig": "범죄자와 갇히다",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "Heat Fiction",
+      "eps": "8 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "被迫与罪犯共处。",
+      "tags": [
+        "囚禁",
+        "犯罪"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@heatfiction"
+      },
+      "image": "covers/40-stuck_with_a_criminal.jpg",
+      "thumbnail": "covers/40-stuck_with_a_criminal.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 40,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 41,
+      "title": "一起的夏天 Summer Together",
+      "title_zh": "一起的夏天",
+      "title_en": "Summer Together",
+      "title_orig": "Summer Together",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "Heat Fiction",
+      "eps": "7 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "夏天恋爱短剧。",
+      "tags": [
+        "夏日"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@HeatFiction"
+      },
+      "image": "covers/41-summer_together.jpg",
+      "thumbnail": "covers/41-summer_together.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 41,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 42,
+      "title": "我房里的蛇 The Snake in My Room",
+      "title_zh": "我房里的蛇",
+      "title_en": "The Snake in My Room",
+      "title_orig": "내 방의 뱀",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "TAL STUDIO",
+      "eps": "3 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "房间里的「蛇」带来的短篇故事。",
+      "tags": [
+        "短篇",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@talstudio_official"
+      },
+      "image": "covers/42-the_snake_in_my_room.jpg",
+      "thumbnail": "covers/42-the_snake_in_my_room.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 42,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 43,
+      "title": "真话、假话，还有 Truth, Lies, And…",
+      "title_zh": "真话、假话，还有",
+      "title_en": "Truth, Lies, And…",
+      "title_orig": "진실과 거짓 그리고",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "FOLIE FOLLY",
+      "eps": "已出约 5 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "同居与执着。",
+      "tags": [
+        "同居",
+        "执着"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@FOLIEFOLLY"
+      },
+      "image": "covers/43-truth__lies__and_.jpg",
+      "thumbnail": "covers/43-truth__lies__and_.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 43,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 44,
+      "title": "直到你醒来 Until You Wake",
+      "title_zh": "直到你醒来",
+      "title_en": "Until You Wake",
+      "title_orig": "네가 깨어날 때까지",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "HALFLIGHT STUDIO",
+      "eps": "4 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "短篇完结作。",
+      "tags": [
+        "短篇"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@halflight.studio.k"
+      },
+      "image": "covers/44-until_you_wake.jpg",
+      "thumbnail": "covers/44-until_you_wake.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 44,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 45,
+      "title": "余白 Yeobaek",
+      "title_zh": "余白",
+      "title_en": "Yeobaek",
+      "title_orig": "여백",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "표태일 (Pyo Tae-il)",
+      "eps": "已出约 3 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "留白与关系之间的故事。",
+      "tags": [
+        "现代"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@drama.pyotail"
+      },
+      "image": "covers/45-yeobaek.jpg",
+      "thumbnail": "covers/45-yeobaek.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 45,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 46,
+      "title": "救赎少年 The Savior Boy",
+      "title_zh": "救赎少年",
+      "title_en": "The Savior Boy",
+      "title_orig": "구원의 소년",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "lobeCAT studio",
+      "eps": "8 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "救赎主题完结作。",
+      "tags": [
+        "救赎"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@lobecat_studio"
+      },
+      "image": "covers/46-the_savior_boy.jpg",
+      "thumbnail": "covers/46-the_savior_boy.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 46,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 47,
+      "title": "救赎少年：1901 汉城 The Savior Boy: 1901 Hanseong",
+      "title_zh": "救赎少年：1901 汉城",
+      "title_en": "The Savior Boy: 1901 Hanseong",
+      "title_orig": "구원의 소년 : 1901 한성",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "lobeCAT studio",
+      "eps": "已出约 3 集（总集数未核实）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "前作的 1901 汉城篇。",
+      "tags": [
+        "时代",
+        "连载"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@lobecat_studio"
+      },
+      "image": "covers/47-the_savior_boy__1901_hanseong.jpg",
+      "thumbnail": "covers/47-the_savior_boy__1901_hanseong.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 47,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 50,
+      "title": "我的假男友 My Fake Boyfriend",
+      "title_zh": "我的假男友",
+      "title_en": "My Fake Boyfriend",
+      "title_orig": "Il mio finto fidanzato",
+      "date": null,
+      "status": "完结",
+      "region": "欧洲",
+      "studio": "TotalShort（Agape Group GmbH，瑞士）",
+      "eps": "10 集（合计约 10 分钟）",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "科莫湖船厂少年 Elia，十二年后 Matteo 回来，请他假扮男友三十天。意大利语人工智能短剧。",
+      "tags": [
+        "假扮恋人",
+        "意大利",
+        "竖屏"
+      ],
+      "links": {
+        "正片入口": "https://www.totalshort.com/series/il-mio-finto-fidanzato/"
+      },
+      "image": "covers/50-my_fake_boyfriend.jpg",
+      "thumbnail": "covers/50-my_fake_boyfriend.jpg",
+      "bili": "未找到；主要在 TotalShort App",
+      "pin": false,
+      "sort": 50,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 51,
+      "title": "近到无法离开 Too Close to Leave",
+      "title_zh": "近到无法离开",
+      "title_en": "Too Close to Leave",
+      "title_orig": "Too Close to Leave",
+      "date": null,
+      "status": "连载",
+      "region": "欧美联合",
+      "studio": "NØRM + VØYD × SHU.STUDIO",
+      "eps": "第一季 33 集",
+      "rating": "⭐ 观众评分：暂无评分",
+      "rating_num": null,
+      "description": "黑手党头目中弹后，急诊医生被拖进不该进入的世界。工作室自称在洛杉矶与巴黎。",
+      "tags": [
+        "犯罪",
+        "医生",
+        "竖屏",
+        "欧美联合"
+      ],
+      "links": {
+        "正片入口": "https://tctl.normvoyd.com/"
+      },
+      "image": "covers/51-too_close_to_leave.jpg",
+      "thumbnail": "covers/51-too_close_to_leave.jpg",
+      "bili": "未核实",
+      "pin": false,
+      "sort": 51,
+      "added_at": "2026-12-06T15:00:00.000Z"
+    }
+  ]
+}
