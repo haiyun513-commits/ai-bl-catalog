@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T16:46:07.000Z",
+  "generated": "2026-12-07",
   "site": {
     "name": "AI BL 韩欧目录",
     "tagline": "韩国与欧洲人工智能男男短剧第一版",
@@ -34,7 +34,13 @@
       "bili": "未找到官方中文版；YouTube 有多语字幕（以频道为准）",
       "pin": true,
       "sort": 1,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻",
+        "动作"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 2,
@@ -51,7 +57,6 @@
       "rating_num": 3.5,
       "description": "记忆可以买卖的世界。韩道一移植记忆后，不断看见陌生人车伊丹的脸，随后在现实里遇见他。",
       "tags": [
-        "科幻",
         "记忆交易",
         "命运感",
         "财阀"
@@ -65,7 +70,30 @@
       "bili": "未找到官方中文版；官方声明禁止擅自翻译重传",
       "pin": true,
       "sort": 2,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "科幻"
+      ],
+      "aired": "2026-08-20",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/814584-love-source-unknown",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 3.5,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 10,
@@ -94,7 +122,31 @@
       "bili": "未核实",
       "pin": false,
       "sort": 10,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
+      "aired": "2026-08-21",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": 7.3,
+          "scale": 10,
+          "votes": 10,
+          "url": "https://mydramalist.com/814768-poisoned-chalice",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 4.1,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 11,
@@ -111,7 +163,6 @@
       "rating_num": 2.3,
       "description": "虚构朝鲜时期少爷与贴身仆人的秘密恋爱，外加一桩包办婚事。",
       "tags": [
-        "古装",
         "主仆",
         "喜剧"
       ],
@@ -123,7 +174,31 @@
       "bili": "未核实；正片带多语字幕",
       "pin": false,
       "sort": 11,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "古装",
+        "喜剧"
+      ],
+      "aired": "2026-10-04",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/814576-keunnomeul-deullyeotda",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 2.3,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 12,
@@ -140,9 +215,7 @@
       "rating_num": 1.9,
       "description": "为朋友报仇潜入公司，却和会长儿子缠在一起的职场复仇故事。",
       "tags": [
-        "职场",
-        "复仇",
-        "长篇"
+        "复仇"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@Nocturne_BL",
@@ -153,7 +226,22 @@
       "bili": "未核实",
       "pin": false,
       "sort": 12,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "职场",
+        "悬疑"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 1.9,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 13,
@@ -170,9 +258,7 @@
       "rating_num": 2.7,
       "description": "不能死的人，遇上伸手救他的人。黑暗奇幻吸血鬼恋爱电影。",
       "tags": [
-        "吸血鬼",
-        "奇幻",
-        "即将"
+        "吸血鬼"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@Nocturne_BL",
@@ -183,7 +269,21 @@
       "bili": "未核实",
       "pin": false,
       "sort": 13,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 2.7,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 14,
@@ -211,7 +311,21 @@
       "bili": "未核实",
       "pin": false,
       "sort": 14,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 2.0,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 15,
@@ -240,7 +354,31 @@
       "bili": "未核实",
       "pin": false,
       "sort": 15,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
+      "aired": "2026-09-19",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/814998-body-double",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 3.9,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 20,
@@ -269,7 +407,13 @@
       "bili": "未核实",
       "pin": false,
       "sort": 20,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "动作",
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 21,
@@ -287,7 +431,6 @@
       "description": "校园丧尸爆发里，四分卫与刺头书虫被迫一起活下去。",
       "tags": [
         "丧尸",
-        "校园",
         "对手"
       ],
       "links": {
@@ -298,7 +441,22 @@
       "bili": "未核实",
       "pin": false,
       "sort": 21,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "校园",
+        "惊悚"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 3.6,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 22,
@@ -315,8 +473,7 @@
       "rating_num": null,
       "description": "度假村码头上，迟到的人与船上的人被迫共处的海岛故事。",
       "tags": [
-        "海岛",
-        "现代"
+        "海岛"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@onebitebadhabit"
@@ -326,7 +483,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 22,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 23,
@@ -342,10 +504,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "BAD HABIT 连载短剧。",
-      "tags": [
-        "现代",
-        "连载"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@onebitebadhabit"
       },
@@ -354,7 +513,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 23,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 24,
@@ -383,7 +547,21 @@
       "bili": "未核实",
       "pin": false,
       "sort": 24,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "古装"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 2.6,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 25,
@@ -400,8 +578,7 @@
       "rating_num": null,
       "description": "《夜曲》角色的现代时装平行短篇。",
       "tags": [
-        "时装",
-        "现代"
+        "时装"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@beluluga_film"
@@ -411,7 +588,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 25,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 26,
@@ -429,8 +611,7 @@
       "description": "恶魔与神职禁忌恋爱。",
       "tags": [
         "恶魔",
-        "禁忌",
-        "奇幻"
+        "禁忌"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@noub_bl"
@@ -440,7 +621,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 26,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 27,
@@ -456,9 +642,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "NOUB 新作，细项未核实。",
-      "tags": [
-        "即将"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@noub_bl"
       },
@@ -467,7 +651,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 27,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 28,
@@ -496,7 +683,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 28,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "体育"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 29,
@@ -512,9 +704,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "DAMGYEOL LAB 连载短剧。",
-      "tags": [
-        "现代"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@damgyeol_lab"
       },
@@ -523,7 +713,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 29,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 30,
@@ -539,10 +734,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "季节感恋爱故事。",
-      "tags": [
-        "完结",
-        "现代"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@DAMGYEOL_LAB"
       },
@@ -551,7 +743,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 30,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 31,
@@ -578,7 +775,22 @@
       "bili": "未核实",
       "pin": false,
       "sort": 31,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-11-08",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/815112-bound-by-fate",
+          "checked": "2026-12-07"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 32,
@@ -595,7 +807,6 @@
       "rating_num": null,
       "description": "犯罪与执着、敌对关系。",
       "tags": [
-        "犯罪",
         "执着"
       ],
       "links": {
@@ -606,7 +817,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 32,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 33,
@@ -623,8 +839,7 @@
       "rating_num": null,
       "description": "反乌托邦设定长篇。",
       "tags": [
-        "反乌托邦",
-        "长篇"
+        "反乌托邦"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@lulalula_bl"
@@ -634,7 +849,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 33,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "科幻"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 34,
@@ -661,7 +881,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 34,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 35,
@@ -677,9 +902,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "YOEEJOO 连载短剧。",
-      "tags": [
-        "现代"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@yoeejoo"
       },
@@ -688,7 +911,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 35,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 36,
@@ -705,9 +933,7 @@
       "rating_num": null,
       "description": "射击运动与青梅竹马。",
       "tags": [
-        "体育",
-        "青梅",
-        "短篇"
+        "青梅"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@lobsbl"
@@ -717,7 +943,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 36,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "体育"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 37,
@@ -733,9 +964,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "未说完的感情。",
-      "tags": [
-        "完结"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@betweenus_drama"
       },
@@ -744,7 +973,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 37,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 38,
@@ -761,7 +995,6 @@
       "rating_num": null,
       "description": "演艺圈与暗恋。",
       "tags": [
-        "演艺圈",
         "暗恋"
       ],
       "links": {
@@ -772,7 +1005,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 38,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "演艺圈"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 39,
@@ -788,9 +1026,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "短篇完结作。",
-      "tags": [
-        "短篇"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@ongyeol_aistudio"
       },
@@ -799,7 +1035,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 39,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 40,
@@ -816,8 +1055,7 @@
       "rating_num": null,
       "description": "被迫与罪犯共处。",
       "tags": [
-        "囚禁",
-        "犯罪"
+        "囚禁"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@heatfiction"
@@ -827,7 +1065,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 40,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 41,
@@ -854,7 +1097,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 41,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 42,
@@ -870,10 +1118,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "房间里的「蛇」带来的短篇故事。",
-      "tags": [
-        "短篇",
-        "奇幻"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@talstudio_official"
       },
@@ -882,7 +1127,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 42,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 43,
@@ -910,7 +1160,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 43,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 44,
@@ -926,9 +1181,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "短篇完结作。",
-      "tags": [
-        "短篇"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@halflight.studio.k"
       },
@@ -937,7 +1190,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 44,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 45,
@@ -953,9 +1209,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "留白与关系之间的故事。",
-      "tags": [
-        "现代"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@drama.pyotail"
       },
@@ -964,7 +1218,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 45,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 46,
@@ -991,7 +1250,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 46,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 47,
@@ -1008,8 +1270,7 @@
       "rating_num": null,
       "description": "前作的 1901 汉城篇。",
       "tags": [
-        "时代",
-        "连载"
+        "时代"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@lobecat_studio"
@@ -1019,7 +1280,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 47,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "古装"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 50,
@@ -1037,7 +1303,6 @@
       "description": "科莫湖船厂少年 Elia，十二年后 Matteo 回来，请他假扮男友三十天。意大利语人工智能短剧。",
       "tags": [
         "假扮恋人",
-        "意大利",
         "竖屏"
       ],
       "links": {
@@ -1048,7 +1313,12 @@
       "bili": "未找到；主要在 TotalShort App",
       "pin": false,
       "sort": 50,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 51,
@@ -1065,10 +1335,8 @@
       "rating_num": null,
       "description": "黑手党头目中弹后，急诊医生被拖进不该进入的世界。工作室自称在洛杉矶与巴黎。",
       "tags": [
-        "犯罪",
         "医生",
-        "竖屏",
-        "欧美联合"
+        "竖屏"
       ],
       "links": {
         "正片入口": "https://tctl.normvoyd.com/"
@@ -1078,7 +1346,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 51,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
     }
   ]
 }
