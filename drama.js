@@ -19,6 +19,60 @@ function el(tag, cls, text) {
   return e;
 }
 
+function chipLink(text, kind) {
+  const a = el('a', 'drama-chip drama-chip-' + kind, text);
+  a.href = './?' + new URLSearchParams({ [kind]: text }).toString();
+  a.title = kind === 'genre' ? `看全部「${text}」类型` : `看全部带「${text}」标签的剧`;
+  return a;
+}
+
+// Every score we have, each with where it came from, like a Douban/IMDb score box.
+function ratingBlock(item) {
+  const box = el('section', 'rating-box');
+  box.setAttribute('aria-label', '评分');
+  const rows = [];
+  rows.push({
+    name: '大宝评分',
+    value: item.my_rating != null ? `${item.my_rating}` : null,
+    scale: 10,
+    extra: item.my_rating != null ? '' : '还没打分',
+  });
+  (item.ratings || []).forEach(r => {
+    rows.push({
+      name: r.source,
+      value: r.score != null ? `${r.score}` : null,
+      scale: r.scale,
+      extra: [
+        r.score == null ? '已收录，暂无评分' : null,
+        r.votes ? `${r.votes} 人评分` : null,
+        r.note || null,
+        r.checked ? `查于 ${r.checked}` : null,
+      ].filter(Boolean).join(' · '),
+      url: r.url,
+    });
+  });
+  rows.forEach(r => {
+    const row = el('div', 'rating-row' + (r.value == null ? ' is-empty' : ''));
+    const name = r.url ? el('a', 'rating-source', r.name + ' ↗') : el('span', 'rating-source', r.name);
+    if (r.url) { name.href = r.url; name.target = '_blank'; name.rel = 'noopener noreferrer'; }
+    const score = el('span', 'rating-score');
+    if (r.value != null) {
+      score.append(el('strong', '', r.value), el('small', '', ` / ${r.scale}`));
+      const bar = el('span', 'rating-bar');
+      const fill = el('span', '');
+      fill.style.width = Math.max(0, Math.min(100, (Number(r.value) / r.scale) * 100)) + '%';
+      bar.append(fill);
+      score.append(bar);
+    } else {
+      score.append(el('strong', '', '—'));
+    }
+    row.append(name, score);
+    if (r.extra) row.append(el('span', 'rating-extra', r.extra));
+    box.append(row);
+  });
+  return box;
+}
+
 async function boot() {
   const id = new URLSearchParams(location.search).get('id');
   const res = await fetch('data.json', { cache: 'no-store' });
@@ -45,7 +99,7 @@ async function boot() {
   panel.append(el('h1', '', item.title_zh));
   if (item.title_en) panel.append(el('p', 'drama-en', item.title_en));
   if (item.title_orig) panel.append(el('p', 'card-meta', item.title_orig));
-  panel.append(el('p', 'rating rating-live', item.rating_num == null ? '☆ 暂无评分' : `★ ${item.rating_num} / 5`));
+  panel.append(ratingBlock(item));
 
   const facts = el('div', 'drama-facts');
   const pairs = [
@@ -53,6 +107,7 @@ async function boot() {
     ['状态', item.status],
     ['制作方', item.studio],
     ['集数', item.eps],
+    ['首播', item.aired],
   ];
   pairs.forEach(([k, v]) => {
     if (!v) return;
@@ -62,9 +117,10 @@ async function boot() {
   });
   panel.append(facts);
 
-  if (item.tags?.length) {
+  if (item.genres?.length || item.tags?.length) {
     const tags = el('div', 'card-tags');
-    item.tags.forEach(t => tags.append(el('span', '', t)));
+    (item.genres || []).forEach(g => tags.append(chipLink(g, 'genre')));
+    (item.tags || []).forEach(t => tags.append(chipLink(t, 'tag')));
     panel.append(tags);
   }
 

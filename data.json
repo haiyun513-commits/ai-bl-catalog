@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T16:46:07.000Z",
+  "generated": "2026-12-07",
   "site": {
     "name": "AI BL 韩欧目录",
     "tagline": "韩国与欧洲人工智能男男短剧第一版",
@@ -23,7 +23,11 @@
       "tags": [
         "向导哨兵",
         "对手",
-        "执着"
+        "执着",
+        "向导宇宙",
+        "从敌对到相爱",
+        "狡黠攻",
+        "傲娇受"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@rimomov",
@@ -34,7 +38,13 @@
       "bili": "未找到官方中文版；YouTube 有多语字幕（以频道为准）",
       "pin": true,
       "sort": 1,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻",
+        "动作"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 2,
@@ -51,7 +61,6 @@
       "rating_num": 3.5,
       "description": "记忆可以买卖的世界。韩道一移植记忆后，不断看见陌生人车伊丹的脸，随后在现实里遇见他。",
       "tags": [
-        "科幻",
         "记忆交易",
         "命运感",
         "财阀"
@@ -65,7 +74,30 @@
       "bili": "未找到官方中文版；官方声明禁止擅自翻译重传",
       "pin": true,
       "sort": 2,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "科幻"
+      ],
+      "aired": "2026-08-20",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/814584-love-source-unknown",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 3.5,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 10,
@@ -94,7 +126,31 @@
       "bili": "未核实",
       "pin": false,
       "sort": 10,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
+      "aired": "2026-08-21",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": 7.3,
+          "scale": 10,
+          "votes": 10,
+          "url": "https://mydramalist.com/814768-poisoned-chalice",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 4.1,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 11,
@@ -111,7 +167,6 @@
       "rating_num": 2.3,
       "description": "虚构朝鲜时期少爷与贴身仆人的秘密恋爱，外加一桩包办婚事。",
       "tags": [
-        "古装",
         "主仆",
         "喜剧"
       ],
@@ -123,7 +178,31 @@
       "bili": "未核实；正片带多语字幕",
       "pin": false,
       "sort": 11,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "古装",
+        "喜剧"
+      ],
+      "aired": "2026-10-04",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/814576-keunnomeul-deullyeotda",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 2.3,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 12,
@@ -140,9 +219,7 @@
       "rating_num": 1.9,
       "description": "为朋友报仇潜入公司，却和会长儿子缠在一起的职场复仇故事。",
       "tags": [
-        "职场",
-        "复仇",
-        "长篇"
+        "复仇"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@Nocturne_BL",
@@ -153,7 +230,22 @@
       "bili": "未核实",
       "pin": false,
       "sort": 12,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "职场",
+        "悬疑"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 1.9,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 13,
@@ -170,9 +262,7 @@
       "rating_num": 2.7,
       "description": "不能死的人，遇上伸手救他的人。黑暗奇幻吸血鬼恋爱电影。",
       "tags": [
-        "吸血鬼",
-        "奇幻",
-        "即将"
+        "吸血鬼"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@Nocturne_BL",
@@ -183,7 +273,21 @@
       "bili": "未核实",
       "pin": false,
       "sort": 13,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 2.7,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 14,
@@ -211,7 +315,21 @@
       "bili": "未核实",
       "pin": false,
       "sort": 14,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 2.0,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 15,
@@ -240,7 +358,31 @@
       "bili": "未核实",
       "pin": false,
       "sort": 15,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
+      "aired": "2026-09-19",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/814998-body-double",
+          "checked": "2026-12-07"
+        },
+        {
+          "source": "原表观众评分",
+          "score": 3.9,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 20,
@@ -259,7 +401,11 @@
       "tags": [
         "黑手党",
         "佣兵",
-        "对手"
+        "对手",
+        "从敌对到相爱",
+        "执着攻",
+        "狡黠攻",
+        "强气受"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@watchcliff.official"
@@ -269,7 +415,13 @@
       "bili": "未核实",
       "pin": false,
       "sort": 20,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "动作",
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 21,
@@ -287,18 +439,36 @@
       "description": "校园丧尸爆发里，四分卫与刺头书虫被迫一起活下去。",
       "tags": [
         "丧尸",
-        "校园",
-        "对手"
+        "对手",
+        "针锋相对的恋爱",
+        "傲娇受",
+        "执着攻"
       ],
       "links": {
-        "正片入口": "https://www.youtube.com/@watchcliff.official"
+        "正片入口": "https://www.youtube.com/@watchcliff.official",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/out-of-line"
       },
       "image": "covers/21-out_of_line.jpg",
       "thumbnail": "covers/21-out_of_line.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 21,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "校园",
+        "惊悚"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 3.6,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 22,
@@ -315,8 +485,7 @@
       "rating_num": null,
       "description": "度假村码头上，迟到的人与船上的人被迫共处的海岛故事。",
       "tags": [
-        "海岛",
-        "现代"
+        "海岛"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@onebitebadhabit"
@@ -326,7 +495,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 22,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 23,
@@ -342,10 +516,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "BAD HABIT 连载短剧。",
-      "tags": [
-        "现代",
-        "连载"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@onebitebadhabit"
       },
@@ -354,7 +525,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 23,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 24,
@@ -383,7 +559,21 @@
       "bili": "未核实",
       "pin": false,
       "sort": 24,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "古装"
+      ],
+      "ratings": [
+        {
+          "source": "原表观众评分",
+          "score": 2.6,
+          "scale": 5,
+          "votes": null,
+          "url": null,
+          "note": "来源待确认"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 25,
@@ -400,8 +590,7 @@
       "rating_num": null,
       "description": "《夜曲》角色的现代时装平行短篇。",
       "tags": [
-        "时装",
-        "现代"
+        "时装"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@beluluga_film"
@@ -411,7 +600,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 25,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 26,
@@ -429,8 +623,7 @@
       "description": "恶魔与神职禁忌恋爱。",
       "tags": [
         "恶魔",
-        "禁忌",
-        "奇幻"
+        "禁忌"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@noub_bl"
@@ -440,7 +633,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 26,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 27,
@@ -456,9 +654,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "NOUB 新作，细项未核实。",
-      "tags": [
-        "即将"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@noub_bl"
       },
@@ -467,7 +663,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 27,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 28,
@@ -496,7 +695,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 28,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "体育"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 29,
@@ -512,9 +716,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "DAMGYEOL LAB 连载短剧。",
-      "tags": [
-        "现代"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@damgyeol_lab"
       },
@@ -523,7 +725,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 29,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 30,
@@ -539,10 +746,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "季节感恋爱故事。",
-      "tags": [
-        "完结",
-        "现代"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@DAMGYEOL_LAB"
       },
@@ -551,7 +755,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 30,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 31,
@@ -578,7 +787,22 @@
       "bili": "未核实",
       "pin": false,
       "sort": 31,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-11-08",
+      "ratings": [
+        {
+          "source": "MyDramaList",
+          "score": null,
+          "scale": 10,
+          "votes": 0,
+          "url": "https://mydramalist.com/815112-bound-by-fate",
+          "checked": "2026-12-07"
+        }
+      ],
+      "my_rating": null
     },
     {
       "id": 32,
@@ -595,18 +819,26 @@
       "rating_num": null,
       "description": "犯罪与执着、敌对关系。",
       "tags": [
-        "犯罪",
-        "执着"
+        "执着",
+        "契约关系",
+        "执着攻",
+        "狡黠攻"
       ],
       "links": {
-        "正片入口": "https://www.youtube.com/@lulalula_bl"
+        "正片入口": "https://www.youtube.com/@lulalula_bl",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/it-s-me"
       },
       "image": "covers/32-it_s_me.jpg",
       "thumbnail": "covers/32-it_s_me.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 32,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 33,
@@ -623,8 +855,7 @@
       "rating_num": null,
       "description": "反乌托邦设定长篇。",
       "tags": [
-        "反乌托邦",
-        "长篇"
+        "反乌托邦"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@lulalula_bl"
@@ -634,7 +865,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 33,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "科幻"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 34,
@@ -661,7 +897,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 34,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 35,
@@ -677,9 +918,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "YOEEJOO 连载短剧。",
-      "tags": [
-        "现代"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@yoeejoo"
       },
@@ -688,7 +927,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 35,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 36,
@@ -705,9 +949,7 @@
       "rating_num": null,
       "description": "射击运动与青梅竹马。",
       "tags": [
-        "体育",
-        "青梅",
-        "短篇"
+        "青梅"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@lobsbl"
@@ -717,7 +959,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 36,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "体育"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 37,
@@ -733,9 +980,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "未说完的感情。",
-      "tags": [
-        "完结"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@betweenus_drama"
       },
@@ -744,7 +989,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 37,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 38,
@@ -761,7 +1011,6 @@
       "rating_num": null,
       "description": "演艺圈与暗恋。",
       "tags": [
-        "演艺圈",
         "暗恋"
       ],
       "links": {
@@ -772,7 +1021,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 38,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "演艺圈"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 39,
@@ -788,9 +1042,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "短篇完结作。",
-      "tags": [
-        "短篇"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@ongyeol_aistudio"
       },
@@ -799,7 +1051,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 39,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 40,
@@ -816,8 +1071,7 @@
       "rating_num": null,
       "description": "被迫与罪犯共处。",
       "tags": [
-        "囚禁",
-        "犯罪"
+        "囚禁"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@heatfiction"
@@ -827,7 +1081,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 40,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 41,
@@ -854,7 +1113,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 41,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 42,
@@ -870,10 +1134,7 @@
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "房间里的「蛇」带来的短篇故事。",
-      "tags": [
-        "短篇",
-        "奇幻"
-      ],
+      "tags": [],
       "links": {
         "正片入口": "https://www.youtube.com/@talstudio_official"
       },
@@ -882,7 +1143,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 42,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "奇幻"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 43,
@@ -910,7 +1176,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 43,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 44,
@@ -927,7 +1198,8 @@
       "rating_num": null,
       "description": "短篇完结作。",
       "tags": [
-        "短篇"
+        "年下攻",
+        "年上受"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@halflight.studio.k"
@@ -937,7 +1209,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 44,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 45,
@@ -954,7 +1229,9 @@
       "rating_num": null,
       "description": "留白与关系之间的故事。",
       "tags": [
-        "现代"
+        "后悔攻",
+        "财阀攻",
+        "年下受"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@drama.pyotail"
@@ -964,7 +1241,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 45,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 46,
@@ -981,7 +1263,8 @@
       "rating_num": null,
       "description": "救赎主题完结作。",
       "tags": [
-        "救赎"
+        "救赎",
+        "从朋友到恋人"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@lobecat_studio"
@@ -991,7 +1274,10 @@
       "bili": "未核实",
       "pin": false,
       "sort": 46,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 47,
@@ -1008,8 +1294,7 @@
       "rating_num": null,
       "description": "前作的 1901 汉城篇。",
       "tags": [
-        "时代",
-        "连载"
+        "时代"
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@lobecat_studio"
@@ -1019,7 +1304,12 @@
       "bili": "未核实",
       "pin": false,
       "sort": 47,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "古装"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 50,
@@ -1037,7 +1327,6 @@
       "description": "科莫湖船厂少年 Elia，十二年后 Matteo 回来，请他假扮男友三十天。意大利语人工智能短剧。",
       "tags": [
         "假扮恋人",
-        "意大利",
         "竖屏"
       ],
       "links": {
@@ -1048,7 +1337,12 @@
       "bili": "未找到；主要在 TotalShort App",
       "pin": false,
       "sort": 50,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "都市"
+      ],
+      "ratings": [],
+      "my_rating": null
     },
     {
       "id": 51,
@@ -1065,10 +1359,8 @@
       "rating_num": null,
       "description": "黑手党头目中弹后，急诊医生被拖进不该进入的世界。工作室自称在洛杉矶与巴黎。",
       "tags": [
-        "犯罪",
         "医生",
-        "竖屏",
-        "欧美联合"
+        "竖屏"
       ],
       "links": {
         "正片入口": "https://tctl.normvoyd.com/"
@@ -1078,7 +1370,3645 @@
       "bili": "未核实",
       "pin": false,
       "sort": 51,
-      "added_at": "2026-12-06T15:00:00.000Z"
+      "added_at": "2026-12-06T15:00:00.000Z",
+      "genres": [
+        "犯罪"
+      ],
+      "ratings": [],
+      "my_rating": null
+    },
+    {
+      "id": 52,
+      "title": "侵蚀2 Erosion 2",
+      "title_zh": "侵蚀2",
+      "title_en": "Erosion 2",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "RIMO",
+      "eps": "4 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "救赎",
+        "向导宇宙",
+        "狡黠攻",
+        "能干受"
+      ],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/work-5guuvs"
+      },
+      "image": "covers/52-erosion-2.jpg",
+      "thumbnail": "covers/52-erosion-2.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 152,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数4据CLIFF首页卡片与站长锚点；标签据CLIFF英文频道页（该快照当时记3集，现已4集）。韩文原名未在打开的页面见到，留空。"
+    },
+    {
+      "id": 61,
+      "title": "殿下，您被狐狸绑架了！ His Majesty Has Been Kidnapped by a Fox!",
+      "title_zh": "殿下，您被狐狸绑架了！",
+      "title_en": "His Majesty Has Been Kidnapped by a Fox!",
+      "title_orig": "전하, 여우에게 납치당하셨습니다!",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "경국경성AIstudio",
+      "eps": "17 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/61-his-majesty-has-been-kidnapped-by-a-fox.jpg",
+      "thumbnail": "covers/61-his-majesty-has-been-kidnapped-by-a-fox.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 161,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数17据CLIFF首页卡片。缺：标签、剧集页链接。"
+    },
+    {
+      "id": 64,
+      "title": "当你走错房间时 When You Walk Into the Wrong Room",
+      "title_zh": "当你走错房间时",
+      "title_en": "When You Walk Into the Wrong Room",
+      "title_orig": "방을 잘못 찾아가면 생기는 일",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "SEON",
+      "eps": "12 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=V9C08ymq9BI"
+      },
+      "image": "covers/64-when-you-walk-into-the-wrong-room.jpg",
+      "thumbnail": "covers/64-when-you-walk-into-the-wrong-room.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 164,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF",
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "集数12据CLIFF首页卡片（频道名写作SEON_Ai）；NovelaPlay侧标9集（批稿，2026-12-07），两边口径不一。YouTube链接为前传视频（批稿来源）。缺：标签、CLIFF剧集页链接。"
+    },
+    {
+      "id": 67,
+      "title": "Who Wants To Live Forever",
+      "title_zh": "Who Wants To Live Forever",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "Richebourg Studio (리쉬부르 스튜디오)",
+      "eps": "13 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "初恋",
+        "重逢",
+        "欧米茄宇宙"
+      ],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/wwtlf"
+      },
+      "image": "covers/67-who-wants-to-live-forever.jpg",
+      "thumbnail": "covers/67-who-wants-to-live-forever.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 167,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数13据CLIFF剧集页快照（Updated 12/6）。缺：中文名、原名、海报、标签。"
+    },
+    {
+      "id": 70,
+      "title": "神相爱的方式 How a God Loves",
+      "title_zh": "神相爱的方式",
+      "title_en": "How a God Loves",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "인피니토INFINITO",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/70-how-a-god-loves.jpg",
+      "thumbnail": "covers/70-how-a-god-loves.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 170,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数1据CLIFF首页卡片（全名含副题：不懂爱的神与懂得爱的神）。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 71,
+      "title": "春宫 Chungung",
+      "title_zh": "春宫",
+      "title_en": "Chungung",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "은밀하게 고요하게",
+      "eps": "3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/71-chungung.jpg",
+      "thumbnail": "covers/71-chungung.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 171,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数3据CLIFF首页卡片。缺：原名（韩文剧名未见到）、标签、剧集页链接。"
+    },
+    {
+      "id": 72,
+      "title": "双胞胎的恋人 Twins' Lovers",
+      "title_zh": "双胞胎的恋人",
+      "title_en": "Twins' Lovers",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "사심 가득",
+      "eps": "3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/72-twins-lovers.jpg",
+      "thumbnail": "covers/72-twins-lovers.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 172,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数3据CLIFF首页卡片。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 73,
+      "title": "未曾放你离去的罪 The Sin of Not Letting You Go",
+      "title_zh": "未曾放你离去的罪",
+      "title_en": "The Sin of Not Letting You Go",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "OBSCURA 옵스큐라",
+      "eps": "2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/73-the-sin-of-not-letting-you-go.jpg",
+      "thumbnail": "covers/73-the-sin-of-not-letting-you-go.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 173,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数2据CLIFF首页卡片（卡片标注含「官方海报公开」）。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 75,
+      "title": "白色境界 THE WHITE LINE",
+      "title_zh": "白色境界",
+      "title_en": "THE WHITE LINE",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "BETWEEN US",
+      "eps": "2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/75-the-white-line.jpg",
+      "thumbnail": "covers/75-the-white-line.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 175,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数2据CLIFF首页卡片。与id 37《未完的我们》同制作方。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 78,
+      "title": "全熟 Well-Done",
+      "title_zh": "全熟",
+      "title_en": "Well-Done",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "MTYT STUDIO",
+      "eps": "9 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/78-well-done.jpg",
+      "thumbnail": "covers/78-well-done.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 178,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数9据CLIFF首页卡片。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 86,
+      "title": "NOCTIS",
+      "title_zh": "NOCTIS",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "AILUB STUDIO",
+      "eps": "5 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "执着攻",
+        "财阀攻",
+        "能干受",
+        "温柔受"
+      ],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/work-h1d4n7"
+      },
+      "image": "covers/86-noctis.jpg",
+      "thumbnail": "covers/86-noctis.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 186,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数5据CLIFF剧集页快照（Updated 12/2）。地区依据资料库v1：AILUB为CLIFF头部韩国工作室。缺：中文名、原名、海报、标签。"
+    },
+    {
+      "id": 87,
+      "title": "NO WAY OUT",
+      "title_zh": "NO WAY OUT",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "RIMO",
+      "eps": "5 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "强气受",
+        "年上受"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/87-no-way-out.jpg",
+      "thumbnail": "covers/87-no-way-out.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 187,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数5为站长锚点（2026-12-08 CLIFF口径）；RIMO频道页显示共3部15集，与侵蚀7集+侵蚀2+本剧5集吻合。缺：中文名、原名、海报、标签、剧集页链接（本次未单独打开）。"
+    },
+    {
+      "id": 88,
+      "title": "Heavy Rain Warning",
+      "title_zh": "Heavy Rain Warning",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "CLIFF STUDIO",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "不良攻",
+        "敏感受"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@watchcliff.official"
+      },
+      "image": "covers/88-heavy-rain-warning.jpg",
+      "thumbnail": "covers/88-heavy-rain-warning.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 188,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF STUDIO频道简介列明的作品清单，本剧为该工作室第3部；未在CLIFF首页见到卡片。缺：集数、中文名、原名、海报、标签、剧集页链接。 集数按 CLIFF 剧集页口径更新为 0（2026-12-08）。 CLIFF 上目前只有预告片，正片 0 集，即将推出（2026-12-08）。"
+    },
+    {
+      "id": 89,
+      "title": "I Only Want to Lose to Younger Ones",
+      "title_zh": "I Only Want to Lose to Younger Ones",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "CLIFF STUDIO",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@watchcliff.official"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 189,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF STUDIO频道简介列明的作品清单，本剧为该工作室第4部；未在CLIFF首页见到卡片。缺：集数、中文名、原名、海报、标签、剧集页链接。"
+    },
+    {
+      "id": 90,
+      "title": "UNFINISHED",
+      "title_zh": "UNFINISHED",
+      "title_en": "",
+      "title_orig": "미완",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "MUSI",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/90-unfinished.jpg",
+      "thumbnail": "covers/90-unfinished.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 190,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：EP.1已出，EP.2定档2026-09-20，总集数待核。缺：中文名、海报、标签、链接。"
+    },
+    {
+      "id": 91,
+      "title": "KISS YOUR JOKER",
+      "title_zh": "KISS YOUR JOKER",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=XWdlI4bLxgU"
+      },
+      "image": "covers/91-kiss-your-joker.jpg",
+      "thumbnail": "covers/91-kiss-your-joker.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 191,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：YouTube已出INTRO与EP.01。缺：制作方（待核）、中文名、原名、海报、标签。YouTube链接为EP.01。"
+    },
+    {
+      "id": 92,
+      "title": "驯服 Taming",
+      "title_zh": "驯服",
+      "title_en": "Taming",
+      "title_orig": "길들이다",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "BLEND",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=kGU1eWvK_6s"
+      },
+      "image": "covers/92-taming.jpg",
+      "thumbnail": "covers/92-taming.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 192,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：Part 2连载中，EP.06约2026-12-01上线。缺：海报、标签。YouTube链接为EP.06。"
+    },
+    {
+      "id": 93,
+      "title": "The Space Between",
+      "title_zh": "The Space Between",
+      "title_en": "",
+      "title_orig": "여백",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "우리의 여백",
+      "eps": "2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=2xpWkOlJf1g"
+      },
+      "image": "covers/93-the-space-between.jpg",
+      "thumbnail": "covers/93-the-space-between.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 193,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：EP.01于2026-11-13、EP.02约2026-11-20上线，连载中。注意与id 45《余白》（표태일出品）同名不同剧。缺：中文名、海报、标签。YouTube链接为EP.01。 海报归属待复核：视频页标题抓取为空，依上一轮库内记录取图（YouTube批次1）。"
+    },
+    {
+      "id": 94,
+      "title": "My Lovable Boy",
+      "title_zh": "My Lovable Boy",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "SugarCube",
+      "eps": "22 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=vVR6pWoOkx8"
+      },
+      "image": "covers/94-my-lovable-boy.jpg",
+      "thumbnail": "covers/94-my-lovable-boy.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 194,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：YouTube已出到EP.22（约2026-11-30）；NovelaPlay标20集，两边口径不一，集数取YouTube侧。缺：中文名、原名、海报、标签。"
+    },
+    {
+      "id": 95,
+      "title": "坏朋友 BAD FRIEND",
+      "title_zh": "坏朋友",
+      "title_en": "BAD FRIEND",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "BadPM",
+      "eps": "33 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/95-bad-friend.jpg",
+      "thumbnail": "covers/95-bad-friend.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 195,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "NovelaPlay"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：NovelaPlay标33集，连载中。NovelaPlay系列页：https://novelaplay.app/s/6a8fed702830f873f505d310 。缺：中文名、原名、海报、标签、YouTube链接。 【2026-12-08查重合并】查重结论：截图中的「坏朋友」就是库内#95 BAD FRIEND，应据此更新#95而非新建。合并证据：NovelaPlay官方系列页 https://novelaplay.app/s/6a8fed702830f873f505d310（已打开）标注制作方BadPM、33 episodes total、Ongoing，剧情简介明写主角为Song Dong-ju and Kang Do-yoon——即宋东柱×姜度允，与用户截图「坏朋友」的角色名姜度允×宋东柱完全一致（韩文名강도윤/송동주）；NovelaPlay剧集评论区亦大量出现Doyoon & Dongjoo、Kang Do-yoon、Song Dong-ju。故title_zh填「坏朋友」、id填95。系列页链接即上述NovelaPlay地址（links结构仅含cliff/youtube，故记于此）。原名（韩文）仍未在系列页查到，title_orig留空。"
+    },
+    {
+      "id": 96,
+      "title": "那年夏天的记忆 Memories of That Summer",
+      "title_zh": "那年夏天的记忆",
+      "title_en": "Memories of That Summer",
+      "title_orig": "그 여름의 기억",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "Secret.Log_BL",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/96-memories-of-that-summer.jpg",
+      "thumbnail": "covers/96-memories-of-that-summer.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 196,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "NovelaPlay",
+        "YouTube"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：EP.0序章+连载中；NovelaPlay各语言页显示65–66集（含特辑与多语言版本，计数口径不一），故集数留空不照抄。缺：海报、标签、链接。"
+    },
+    {
+      "id": 97,
+      "title": "泪之日 Lacrimosa: Day of Tears",
+      "title_zh": "泪之日",
+      "title_en": "Lacrimosa: Day of Tears",
+      "title_orig": "라크리모사: 눈물의 날",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "Patch Studio",
+      "eps": "9 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/de/work/work-a1c7fd"
+      },
+      "image": "covers/97-lacrimosa-day-of-tears.jpg",
+      "thumbnail": "covers/97-lacrimosa-day-of-tears.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 197,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF",
+        "NovelaPlay",
+        "YouTube"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：CLIFF主线9集+特辑，NovelaPlay标14–16集（含加长版/特辑，口径不一），集数取CLIFF主线口径。cliff链接为批稿给的德语版剧集页。缺：海报、中文标签（题材参考：丧尸末世×ABO）。 CLIFF 站内有《垂泪之日》（PATCH_STUDIO，9 集，标签含欧米茄宇宙/契约关系），疑似同一部但站内名不同，未合并其海报，待核。"
+    },
+    {
+      "id": 98,
+      "title": "我的哈姆雷特 My Hamlet",
+      "title_zh": "我的哈姆雷特",
+      "title_en": "My Hamlet",
+      "title_orig": "나의 햄릿",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "머키비 MURKIVY",
+      "eps": "8 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=fzQ0VxwaCqs"
+      },
+      "image": "covers/98-my-hamlet.jpg",
+      "thumbnail": "covers/98-my-hamlet.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 198,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：8集已完结，最新一集2026-11-08。缺：海报、标签。YouTube链接为EP.3。"
+    },
+    {
+      "id": 99,
+      "title": "光停留的地方 Where the Light Stayed",
+      "title_zh": "光停留的地方",
+      "title_en": "Where the Light Stayed",
+      "title_orig": "빛이 머문 자리",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "OBLO FILMS",
+      "eps": "14 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=lTZ3s5Njvoc"
+      },
+      "image": "covers/99-where-the-light-stayed.jpg",
+      "thumbnail": "covers/99-where-the-light-stayed.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 199,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "据批稿（2026-12-06/07快照）：EP.14约2026-11-29上线，14集以上连载中，集数以14为下限。缺：海报、标签。YouTube链接为EP.14。"
+    },
+    {
+      "id": 100,
+      "title": "沉香 Chimhyang: Scent of the Needle",
+      "title_zh": "沉香",
+      "title_en": "Chimhyang: Scent of the Needle",
+      "title_orig": "침향",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "Late Blue Night",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/100-chimhyang-scent-of-the-needle.jpg",
+      "thumbnail": "covers/100-chimhyang-scent-of-the-needle.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 200,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "Heavenly",
+        "FOD",
+        "YouTube"
+      ],
+      "research_note": "据资料库v1（2026-12-06快照）：第一季已从YouTube下架，转Heavenly与日本FOD播出（含第二季）；现代篇外传仍在YouTube，共9集。正片集数未核实。缺：海报、标签、链接。"
+    },
+    {
+      "id": 101,
+      "title": "出水 Out of the Water",
+      "title_zh": "出水",
+      "title_en": "Out of the Water",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "MOVEND Studios",
+      "eps": "7 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/101-out-of-the-water.jpg",
+      "thumbnail": "covers/101-out-of-the-water.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 201,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "据资料库v1（2026-12-06快照）：YouTube共7集。缺：原名、海报、标签、链接。"
+    },
+    {
+      "id": 103,
+      "title": "朋友以上 Friends with Benefits",
+      "title_zh": "朋友以上",
+      "title_en": "Friends with Benefits",
+      "title_orig": "프렌즈 위드 베네핏",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "whatif_irl",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "救赎",
+        "初恋",
+        "向导宇宙",
+        "纯情攻"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@whatif_irl_ai"
+      },
+      "image": "covers/103-friends-with-benefits.jpg",
+      "thumbnail": "covers/103-friends-with-benefits.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 203,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "CLIFF"
+      ],
+      "research_note": "据资料库v1（2026-12-06快照）：YouTube共5集，最新一集2026-12-04；CLIFF「最新集数」亦见本剧特辑条目，故platforms含CLIFF。缺：海报、标签、CLIFF剧集页链接。 集数按 CLIFF 剧集页口径更新为 6（2026-12-08）。 海报已换成 CLIFF 官方主视觉；YouTube 缩略图版：https://i.ytimg.com/vi/JX1eRTp9pdk/hqdefault.jpg"
+    },
+    {
+      "id": 107,
+      "title": "夜之回响 Echoes of the Night",
+      "title_zh": "夜之回响",
+      "title_en": "Echoes of the Night",
+      "title_orig": "야음 : 밤의 소리",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "BLACK LATTE",
+      "eps": "15 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=pRQnIqwwO6Q"
+      },
+      "image": "covers/107-echoes-of-the-night.jpg",
+      "thumbnail": "covers/107-echoes-of-the-night.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 207,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "英文名/韩文原名/集数/地区来源：MyDramaList剧集页 https://mydramalist.com/814766-echoes-of-the-night （已打开）：Native Title 야음 : 밤의 소리，Country South Korea，Episodes 15，Aired Aug 14, 2026 - ?，Aired On Friday，Published 2026-08-14；MDL分集页列出Episode 1-15。集数15与用户截图口径一致且经MDL核实，故填eps=15。制作方来源：YouTube官方OST MV视频说明自称 BLACK LATTE Original Cinematic BL Series，© 2026 BLACK LATTE；另一官方Shorts说明称第4集起在NovelaPlay独家，MDL剧情来源亦标注Source: NovelaPlay，故platforms填YouTube+NovelaPlay。海报为MDL剧集页打开时返回的官方图链接。MDL仅显示Aired On Friday，未见官方明确每周更新声明，故update_pattern不标定期。CLIFF站内未检索到本剧页面，links无cliff。截图口径：15集（已由MDL核实）。"
+    },
+    {
+      "id": 108,
+      "title": "依然 STILL",
+      "title_zh": "依然",
+      "title_en": "STILL",
+      "title_orig": "스틸",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/108-still.jpg",
+      "thumbnail": "covers/108-still.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 208,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "英文名/韩文名来源：AI MOVIE CTRL追踪页 https://aimoviectrl.com/series/still-5/ （搜索结果已打开）条目标题 STILL 스틸 | EP.02 | AI BL DRAMA，标注Korean BL series、Language KO，故region填韩国、platforms填YouTube。集数：该追踪页仅收录EP.02（2026-11-27发布），Threads粉丝帖另提及EP.03（2026-12-06），均非CLIFF/官方YouTube播放列表/MyDramaList口径，按纪律eps留null。截图口径：2集，截图口径未核实（与追踪页EP.02时点接近，但其后已有EP.03讨论）。制作方、官方频道名、海报、CLIFF页面均未查到，留空。题材线索（仅来自粉丝讨论，未核实）：向导/哨兵（guideverse）设定，主角名Dane与Kyle。"
+    },
+    {
+      "id": 109,
+      "title": "限时皇太子的执念 The Dying Crown Prince Is Obsessed",
+      "title_zh": "限时皇太子的执念",
+      "title_en": "The Dying Crown Prince Is Obsessed",
+      "title_orig": "시한부 황태자가 집착합니다",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "ODD:ONE STUDIO",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=GGXVvkUwO80"
+      },
+      "image": "covers/109-the-dying-crown-prince-is-obsessed.jpg",
+      "thumbnail": "covers/109-the-dying-crown-prince-is-obsessed.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 209,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "韩文原名/制作方来源：官方YouTube预告 https://www.youtube.com/watch?v=GGXVvkUwO80 标题为시한부 황태자가 집착합니다，英文副题The Dying Crown Prince Becomes Obsessed with Him，出演标注ODD:ONE成员；6eclub.tv指南页（搜索结果已打开）题为The Dying Crown Prince Is Obsessed，标注Series 2026 South Korea、Made by ODD:ONE STUDIO、Season 1在YouTube - ODD:ONE STUDIO、Season 2在NovelaPlay先行，故region填韩国、platforms填YouTube+NovelaPlay，英文名采用指南页版本（预告版副题差异已在此注明）。集数：aidrama.watch排行榜（非官方口径）显示第1季13集已完结、第2季更新至9集（最新2026-11-12）；stringers.io报道第2季EP.8于2026-11-05发布并预告EP.9-10未删减版。以上均非CLIFF/官方播放列表/MDL口径，eps留null。截图口径：第一、二季完结、第二季10集，截图口径未核实（与上述追踪口径不完全一致，且第2季在追踪站显示为更新中）。CLIFF站内未检索到本剧页面。"
+    },
+    {
+      "id": 111,
+      "title": "导火线 FUSE",
+      "title_zh": "导火线",
+      "title_en": "FUSE",
+      "title_orig": "도화선",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "MUTUT",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=_sHNQz1MkiY"
+      },
+      "image": "covers/111-fuse.jpg",
+      "thumbnail": "covers/111-fuse.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 211,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "Postype"
+      ],
+      "research_note": "英文名/韩文名/制作方来源：官方YouTube EP.6页 https://www.youtube.com/watch?v=_sHNQz1MkiY （已打开）：标题도화선 FUSE | EP. 6 | BL Film × Novel，说明自称MUTUT Original BL Series — Film × Novel，© MUTUT，并指明剧情在Postype（@mutut-studio）以小说续写，故studio填MUTUT、platforms填YouTube+Postype。地区来源：AI MOVIE CTRL条目称其为Korean BL series、Language KO，故region填韩国。集数：官方YouTube已见EP.6标题；AI MOVIE CTRL追踪页仅收录4集（至2026-09-23），两口径不一致且均非播放列表/MDL口径，eps留null。截图口径：6集，截图口径未核实（与官方EP.6标题一致但总集数未获官方确认）。截图所称年上设定未在已打开页面中核到，未写入tags。CLIFF/MyDramaList未检索到本剧。"
+    },
+    {
+      "id": 112,
+      "title": "温暖的笼子 A Warm Cage",
+      "title_zh": "温暖的笼子",
+      "title_en": "A Warm Cage",
+      "title_orig": "안온한 감금",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "First love smoke",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=AarXri0b_xA"
+      },
+      "image": "covers/112-a-warm-cage.jpg",
+      "thumbnail": "covers/112-a-warm-cage.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 212,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "英文名/韩文名来源：官方YouTube EP.07页 https://www.youtube.com/watch?v=AarXri0b_xA （已打开）：标题안온한 감금 A Warm Cage | EP.07，说明自称Original Korean AI BL Drama & Boys Love Series，故region填韩国。制作方来源：AI Film Flix创作者页将안온한 감금 A Warm Cage列于创作者First love smoke名下（该页为第三方聚合站口径，非官方自述，故仅作notes级依据填入studio）。集数：官方YouTube另见EP.08标题；Threads粉丝讨论已提及EP.09、EP.10；AI Film Flix仅收录4条（EP.1、2、3、7，更新至2026-12-06）。各口径不一致且均非CLIFF/官方播放列表/MDL口径，eps留null。截图口径：9-10集，截图口径未核实；截图别名温泉的牢笼应为温暖的笼子之误写，韩文原名只有一个안온한 감금。CLIFF/MyDramaList未检索到本剧。 【2026-12-08查重合并】本剧另有中文名「安稳的监禁」（同为 A Warm Cage / 안온한 감금），两路搜集实为同一部，合并为一条。安稳的监禁侧记录：来源:实际打开YouTube EP.07页 https://www.youtube.com/watch?v=AarXri0b_xA,标题A Warm Cage | EP.07、简介写Original Korean AI BL Drama,据此region=韩国、title_en=A Warm Cage;韩文名안온한 감금见aifilmflix搜索结果《안온한 감금 A Warm Cage》。别名「温暖的囚笼」见微博粉丝帖《安稳的监禁&温暖的囚笼 A warm cage》。微博粉丝口径曾称更8集/9集/11集,互相不一致且属截图/粉丝口径未核实;仅官方单集见到EP.07,未在CLIFF/官方播放列表/MyDramaList核到总数,eps留空。studio未在打开页署名(aifilmflix摘要称First love smoke,未打开核实,不填)。"
+    },
+    {
+      "id": 113,
+      "title": "吸入我 BREATHE ME",
+      "title_zh": "吸入我",
+      "title_en": "BREATHE ME",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "WILD SCENE",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/channel/UCqKwPBjUA_K4U7EkdrwgimA"
+      },
+      "image": "covers/113-breathe-me.jpg",
+      "thumbnail": "covers/113-breathe-me.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 213,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "英文名/制作方来源：IFSCENE作品页 https://ifscene.com/en/works/01cf2cd4-e7ee-46e3-ab6c-70fd7e1e751d （已打开）：Production标注wildscene；WILD SCENE官方YouTube频道（@WILDSCENE_bl）频道介绍自称AI로 만드는 느와르 BL 드라마、© 2026 WILD SCENE，tubemon将其标注为Korean频道，故studio填WILD SCENE、region按制作方填韩国；注意IFSCENE标注Original language为English、故事背景为Manhattan，与韩国制作方口径并存，已在此注明。集数：IFSCENE列Season 1共7 episodes（含EP.01-EP.05及番外），官方频道最新上传列表（tubemon镜像）显示至EP.05（约2026-12-05）；IFSCENE非CLIFF/官方播放列表/MDL口径，eps留null。截图口径：2-4集，截图口径未核实（官方进度已超过该数）。links的youtube为WILD SCENE官方频道页（来自搜索结果）。CLIFF/MyDramaList未检索到本剧；韩文原名未查到，留空。"
+    },
+    {
+      "id": 115,
+      "title": "不合格监护人 UNFIT TO PROTECT",
+      "title_zh": "不合格监护人",
+      "title_en": "UNFIT TO PROTECT",
+      "title_orig": "보호자 부적격",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "BELL SCENE",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=SuDpOb9cOXI"
+      },
+      "image": "covers/115-unfit-to-protect.jpg",
+      "thumbnail": "covers/115-unfit-to-protect.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 215,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "英文名/韩文名/制作方来源：官方YouTube EP04页 https://www.youtube.com/watch?v=SuDpOb9cOXI （已打开）：标题UNFIT TO PROTECT | EP04 (보호자 부적격)，说明自称A BELL SCENE Original AI BL Series、Korean BL Romance × Crime Drama，Instagram @bellscene，故studio填BELL SCENE、region填韩国、platforms填YouTube。中文名不合格监护人即보호자 부적격（监护人/保护者不合格）之意，与任务名对应。集数：官方仅确认已出EP04，总集数无官方口径，eps留null。截图口径：4集，截图口径未核实（与官方已出集数下限一致，但是否完结/总集数未确认）。CLIFF/MyDramaList未检索到本剧。"
+    },
+    {
+      "id": 116,
+      "title": "迟来的春天 Finally, Spring",
+      "title_zh": "迟来的春天",
+      "title_en": "Finally, Spring",
+      "title_orig": "마침내, 봄",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "Bittersweet Take",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/channel/UCX65UduvclTT2uW2tIuOEmw"
+      },
+      "image": "covers/116-finally-spring.jpg",
+      "thumbnail": "covers/116-finally-spring.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 216,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "同一性核对结论：任务所指迟来的春天 Finally, Spring? 与MDL的Finally, Spring为同一部。依据：MyDramaList剧集页 https://mydramalist.com/813978-finally-spring （已打开）：Native Title 마침내, 봄，Country South Korea，Episodes 6，Aired Mar 6, 2026 - Apr 15, 2026（已闭合区间，故标已完结），主角Seo Yu Jin与Tae Yun，与官方频道Bittersweet Take视频中的Yujin/Taeyoon一致。番外口径：MDL列表显示Finally, Spring: Side Story 8集、Finally, Spring: If Side Story 5集，与任务线索6集+番外吻合。重制版：Bittersweet Take官方频道已发布Finally, Spring | Official Remake Trailer ①②（约2026-11月）及OST Remake Ver.，与截图有重制版口径吻合。制作方/平台来源：官方YouTube频道为Bittersweet Take（@BittersweetTake），OST版权标注℗ Bittersweet Take；多条官方视频说明称正片可在YouTube与NovelaPlay观看，故platforms填YouTube+NovelaPlay。海报为MDL剧集页打开时返回的官方图链接。CLIFF站内未检索到本剧页面，links无cliff。"
+    },
+    {
+      "id": 118,
+      "title": "代价 THE PRICE",
+      "title_zh": "代价",
+      "title_en": "THE PRICE",
+      "title_orig": "대가",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "Secret.Log_BL",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=FaWsm0eUcR8"
+      },
+      "image": "covers/118-the-price.jpg",
+      "thumbnail": "covers/118-the-price.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 218,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源：官方 YouTube 预告页（已打开 https://www.youtube.com/watch?v=FaWsm0eUcR8）片尾/简介明确写 Production: Secret.Log_BL、Series: 『THE PRICE』、Original © 2026 Secret.Log_BL，韩文原名 대가 见于视频标题『대가』THE PRICE；官方 EP.9 页（已打开 https://www.youtube.com/watch?v=9IXjaQC4NrM）主角名为 Jae-hyeon、Tae-geon，同为 Secret.Log_BL 出品，据此 region 填韩国。eps 留空：只在官方 YouTube 核到 EP.7、EP.9 单集存在，未打开到官方播放列表/CLIFF 页/MyDramaList 给出的总集数；用户截图口径 9-10 集+特别片属截图口径未核实，不写入 eps。预告自述题材为 Adult BL Dark Romance，但非 CLIFF 中文标签，故 tags 留空。未打开到 CLIFF 剧集页，links 无 cliff；未打开到官方海报图直链，poster_url 留空。"
+    },
+    {
+      "id": 127,
+      "title": "渴症 Thirst",
+      "title_zh": "渴症",
+      "title_en": "Thirst",
+      "title_orig": "갈증",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "일이오125 (onetwofive125)",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=5H2DEhpsta0"
+      },
+      "image": "covers/127-thirst.jpg",
+      "thumbnail": "covers/127-thirst.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 227,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "title/region/studio来源:实际打开YouTube EP.1页 https://www.youtube.com/watch?v=5H2DEhpsta0,标题含「Thirst 갈증(渴症)」,简介写明© 일이오125 / onetwofive125、AI技术制作、韩文剧情(계도진/한해형/민우주)。搜索另见EP.2、EP.3、EP.4单集(YouTube搜索结果),但未打开官方播放列表、未在CLIFF/MyDramaList核到总集数,故eps留空。CLIFF中文首页(2026-12-07打开)未见此剧,tags/poster留空。"
+    },
+    {
+      "id": 128,
+      "title": "最后一次登机广播 Last Call",
+      "title_zh": "最后一次登机广播",
+      "title_en": "Last Call",
+      "title_orig": "라스트 콜",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "FLOTCAT",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=2C0dXXZsBKM"
+      },
+      "image": "covers/128-last-call.jpg",
+      "thumbnail": "covers/128-last-call.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 228,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源:YouTube搜索结果《LAST CALL EP.03 같이 걸리면》简介,韩文名라스트콜、主角윤서진、频道自述FLOTCAT | 플롯캣、Created through AI filmmaking、标签#KoreanBL #한국BL,据此region=韩国、studio=FLOTCAT。该视频页browser.open只返回空描述,内容以搜索结果摘要为准。用户截图称4集:仅见EP.03单集证据,未见EP.04、未在CLIFF/官方播放列表/MyDramaList核到总数,截图口径4集未核实,eps留空。中文名「最后一次登机广播」为用户截图译名,官方未见此中文名。"
+    },
+    {
+      "id": 131,
+      "title": "我将救赎",
+      "title_zh": "我将救赎",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 231,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "查重结论:与库内#46《救赎少年》The Savior Boy(구원의 소년,lobeCAT studio)不是同一部。证据:(1)救赎少年官方NovelaPlay/YouTube内容为1901汉城/现代校园青春线,主角Woo Jae-ha、In-ho、Jae-sub,见 https://novelaplay.app/watch/6a574231a1516fcc2e95fe03/6a8fa9b9aec21720d29ec0c6 与YouTube 구원의 소년单集;(2)《我将救赎》在微博/B站搬运帖中为末日丧尸背景、双疯批阴暗救赎、跟踪狂题材,角色涉哈利/具元,见微博 https://weibo.com/2/detail/5353635459894009 (标、第一季完结)与B站搬运 https://www.bilibili.com/video/BV1bgaH6ZEos (我将救赎 EP2、合集标注2/8)。题材、角色、时代完全不同,故另建条。region=韩国仅据微博标注及B站「韩腐」标签,非官方来源,待官方核实。搬运帖见EP2-EP5及第二季01说法,均为粉丝搬运口径未核实,未在CLIFF/官方播放列表/MyDramaList核到,eps/platforms/links/studio留空。"
+    },
+    {
+      "id": 132,
+      "title": "建宇家饭馆 Geonu's Diner",
+      "title_zh": "建宇家饭馆",
+      "title_en": "Geonu's Diner",
+      "title_orig": "건우네밥집",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "건우네밥집",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 232,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "建宇家饭馆结论:「건우네밥집」既是创作者/频道名也是剧名来源。实际打开Dramadex页 https://www.dramadex.com/dramas/geonus-diner:标题Geonu's Diner、Creator=건우네밥집、Where to watch=YouTube、韩文字幕、剧情为톱스타 이현 × 밥집 사장 건우(顶星Lee Hyun×饭馆老板Geonu);NovelaPlay上另作Geon-woo's Kitchen Episode 1 https://novelaplay.app/watch/6afaa78a4f056fb326d54e0e/6afd7021dbcfd1b93e40e9fb 。即它是一部剧的官方创作者频道名,不是无关的吃播频道(搜索到的其他건우相关吃播频道为不同频道)。Dramadex称Episodes 4、Completed,但Dramadex不在eps允许的官方来源(CLIFF/官方YouTube播放列表/MyDramaList)内,故eps仍留空、仅在此注明4集为Dramadex口径。YouTube频道主页 https://www.youtube.com/@건우네밥집 直接打开返回400未能核到频道内视频列表,故links.youtube留空。poster/tags未核到留空。"
+    },
+    {
+      "id": 133,
+      "title": "深海 DEEP SEA",
+      "title_zh": "深海",
+      "title_en": "DEEP SEA",
+      "title_orig": "심해",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "BLueLight",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=gEjl9d-LDu8"
+      },
+      "image": "covers/133-deep-sea.jpg",
+      "thumbnail": "covers/133-deep-sea.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 233,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源:实际打开YouTube EP.01页 https://www.youtube.com/watch?v=gEjl9d-LDu8 与EP.03页 https://www.youtube.com/watch?v=ShE902l86Ho,标题Forbidden Depths 《DEEP SEA》/심해(深海)、© BLueLight、主角권태주/한수안、韩文剧情,据此region=韩国、studio=BLueLight。预告片搜索结果称2026年10月正片公开。仅见EP.01-EP.03单集,未在CLIFF/官方播放列表/MyDramaList核到总集数,eps留空。poster/tags未核到留空。"
+    },
+    {
+      "id": 134,
+      "title": "逗你玩呢 Just Kidding",
+      "title_zh": "逗你玩呢",
+      "title_en": "Just Kidding",
+      "title_orig": "장난이야",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=c5c4r1CER3o"
+      },
+      "image": "covers/134-just-kidding.jpg",
+      "thumbnail": "covers/134-just-kidding.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 234,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源:实际打开YouTube EP.02页 https://www.youtube.com/watch?v=c5c4r1CER3o,标题장난이야 (Just Kidding) EP.02 참가상、简介预告EP.03、生成型AI制作、标签#KoreanBL #韓国BL,据此region=韩国。Instagram/Threads搜索结果显示该剧由심야옹(@simyaong.kr)相关账号发布片段、主角Eunchan与Doyun,但YouTube打开页未署名制作方,studio留空待核。仅见EP.02单集(及EP.03预告),未在CLIFF/官方播放列表/MyDramaList核到总集数,eps留空。中文名「逗你玩呢」为用户截图译名。"
+    },
+    {
+      "id": 135,
+      "title": "朋友之间 Between Friends",
+      "title_zh": "朋友之间",
+      "title_en": "Between Friends",
+      "title_orig": "친구사이",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "RI studio",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=zVMKTkrTnmg"
+      },
+      "image": "covers/135-between-friends.jpg",
+      "thumbnail": "covers/135-between-friends.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 235,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源:实际打开YouTube EP.06页 https://www.youtube.com/watch?v=zVMKTkrTnmg,标题[ENG SUB] Between Friends | EP.06 Patience、© 2026 RI studio、标签#친구사이 #koreabl,主角Siwoo与Doyun,据此region=韩国、studio=RI studio、title_orig=친구사이。与库内《朋友以上》Friends with Benefits为不同剧:本剧韩文친구사이、制作RI studio,勿混。另有中文盗版站称《朋友之间AI剧》更新至第5集,与官方EP.06不一致,属非官方口径未采用。仅见单集至EP.06,未在CLIFF/官方播放列表/MyDramaList核到总集数,eps留空。"
+    },
+    {
+      "id": 136,
+      "title": "未确认的丑闻 UNCONFIRMED SCANDAL",
+      "title_zh": "未确认的丑闻",
+      "title_en": "UNCONFIRMED SCANDAL",
+      "title_orig": "미확인 스캔들",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "TOUCH ENDING",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=J7RAxPtEfps"
+      },
+      "image": "covers/136-unconfirmed-scandal.jpg",
+      "thumbnail": "covers/136-unconfirmed-scandal.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 236,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "ifscene"
+      ],
+      "research_note": "来源：TOUCH ENDING官方YouTube EP.01及官方预告片（均已打开核对）。TOUCH ENDING原创系列，生成式AI制作；主角为千万演员韩胜宰（한승재）与模特安世贤（안세현），对外是朋友、私下是交往3年的秘密恋人。扩展版/抢先看在ifscene（이프씬）平台。官方只确认到EP.01及EP.02的排期，总集数未公布，故eps留空。截图中文名与韩文原名直译一致。"
+    },
+    {
+      "id": 138,
+      "title": "丘比特之箭 How Cupid Falls in Love",
+      "title_zh": "丘比特之箭",
+      "title_en": "How Cupid Falls in Love",
+      "title_orig": "큐피드가 사랑에 빠지는 방법",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "Aeham Entertainment（애햄엔터테인먼트）",
+      "eps": "4 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=bSrCWzuuGK0",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/cupid-falls-in-love"
+      },
+      "image": "covers/138-how-cupid-falls-in-love.jpg",
+      "thumbnail": "covers/138-how-cupid-falls-in-love.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 238,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF",
+        "YouTube",
+        "Novela Play",
+        "Melo"
+      ],
+      "research_note": "来源：CLIFF官方创作者页@aeham-ent（已打开，显示How Cupid Falls in Love共4集，英文标签#Non-human #Big-puppy top，未拿到中文标签故tags留空）、官方YouTube EP.10及扩展版预告（已打开）。剧情为丘比特学员柳时温（유시온）射不中大学生表有谦（표유겸）、反把爱之箭扎到自己脚上。对应关系说明：截图中文名「丘比特之箭」应为粉丝对本剧的意译/简称（原名直译为「丘比特坠入爱河的方法」），凭丘比特之箭设定与CLIFF在架状态对应，未见官方中文名，此点未完全坐实。poster_url为CLIFF创作者页上的官方剧图。"
+    },
+    {
+      "id": 139,
+      "title": "另一半 THE OTHER HALF",
+      "title_zh": "另一半",
+      "title_en": "THE OTHER HALF",
+      "title_orig": "디 아더 하프",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "OFFON FILM",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=0GLNRzkLQwU"
+      },
+      "image": "covers/139-the-other-half.jpg",
+      "thumbnail": "covers/139-the-other-half.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 239,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源：官方YouTube频道Teaser、EPISODE 01、特别篇及角色预告（均已打开/核对搜索页全文）。哨兵（Esper）×向导（Guide）科幻奇幻BL，主角Adrian Vale与Leon Han，关键词含Korean BL；官方Shorts片尾署© 2026 OFFON FILM，故制作方记OFFON FILM。目前官方频道核到EP.01正片与1集特别篇，总集数未公布，eps留空。截图另写的中文名「另一半」即本剧。已排除同名异作：尼日利亚AI剧THE OTHER HALF（双胞胎姐妹题材）、2021年中国剧《我和你的另一半》、英国同名综艺，均非本剧。"
+    },
+    {
+      "id": 141,
+      "title": "303房间 ROOM 303",
+      "title_zh": "303房间",
+      "title_en": "ROOM 303",
+      "title_orig": "ROOM 303",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "Studio Rairai（스튜디오라이라이）",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=h2h8T5wCgTg"
+      },
+      "image": "covers/141-room-303.jpg",
+      "thumbnail": "covers/141-room-303.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 241,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "Rplay"
+      ],
+      "research_note": "来源：Studio Rairai官方Instagram预告、官方YouTube合集、Rplay剧集页（均已打开）。大学宿舍303室室友Theo与Hangyeol的BL情景喜剧，韩方工作室Studio Rairai制作。集数各平台口径不一：Rplay页显示4集，官方YouTube有EP.1–10合集，官方预告文案提到Episodes 01–21（疑含短集/音频剧等不同形态），无法统一核定，故eps留空。已排除同名异作：2017年短片Room 303、KBS剧集特辑中出现的303号房情节，均非本剧。"
+    },
+    {
+      "id": 142,
+      "title": "身体游戏 BODY GAME",
+      "title_zh": "身体游戏",
+      "title_en": "BODY GAME",
+      "title_orig": "BODY GAME",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "WILD SCENE",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/playlist?list=PLChO7c3NlvCk"
+      },
+      "image": "covers/142-body-game.jpg",
+      "thumbnail": "covers/142-body-game.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 242,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "ifscene"
+      ],
+      "research_note": "来源：WILD SCENE官方YouTube第一季播放列表（已打开，含EP.01 첫 계약～EP.06 첫 실연及全集完结合集）与BLWeekly条目（2026-12-01核查，注明集数源自官方播放列表）；Bilibili搬运标题「韩腐ai剧《身体游戏》第一季完结 六集」可互证。WILD SCENE为韩国AI BL频道，故region记韩国。poster_url为官方EP.01视频缩略图。已排除同名异作：韩漫《身体游戏》（异性向漫画，聚合站称24话）与漫画《数字竞赛》中名为「身体游戏」的玩法设定，均非本剧。"
+    },
+    {
+      "id": 143,
+      "title": "生死簿错误报告 Afterlife Error Report",
+      "title_zh": "生死簿错误报告",
+      "title_en": "Afterlife Error Report",
+      "title_orig": "저승명부 오류보고서",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "BLOOP STUDIO",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 243,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "来源：BLOOP STUDIO官方Instagram账号@bloopstudioai 2026-11-12发布的海报帖（已打开），海报署「BLOOP STUDIO 오리지널 저승명부 오류보고서 AFTERLIFE ERROR REPORT」，标签含#aibldrama #koreanbl，题材为阴间生死簿出错、死神与待带走之人的故事。韩文原名直译即「生死簿错误报告」；截图另一张写作「生死薄错误报告」，应为笔误。盗播聚合站（星空影院等）有「生死簿报告错误书」条目，标韩国2026、第1集，非官方来源未采信，eps留空，官方播放平台未确认。已排除同名近似异作：真人韩BL《Fix the Error!》（同为生死簿出错设定但为真人剧、平台Heavenly/Shortime）及AI漫剧《地府搅屎棍：我在冥界瞎改生死簿》，均非本剧。"
+    },
+    {
+      "id": 144,
+      "title": "咬痕 BITE MARK",
+      "title_zh": "咬痕",
+      "title_en": "BITE MARK",
+      "title_orig": "바이트 마크",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "STUDIO VEILED",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=UPHJhyErfuA"
+      },
+      "image": "covers/144-bite-mark.jpg",
+      "thumbnail": "covers/144-bite-mark.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 244,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源：STUDIO VEILED官方YouTube EP.01（2026-11-28发布，已打开核对简介）与AI MOVIE CTRL条目（2026-12-06更新）。兽人奇幻宿命题材：黑豹兽人表恩范（표은범，Pyo Eun-beom）×北极狐兽人白雪昊（백설호，Baek Seol-ho），中文粉丝帖写作「太恩范」应为音译出入。官方侧目前只核到EP.01；简书、微博等粉丝帖称已更新至EP.02（截图口径未核实），故eps留空。poster_url为EP.01官方视频图。已排除同名异作：晋江小说《咬痕》（2026，微风几许著）、2025年真人短剧《他的咬痕》（80集），均非本剧。"
+    },
+    {
+      "id": 146,
+      "title": "KEEPSAKE",
+      "title_zh": "KEEPSAKE",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "뭇웃",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "重逢",
+        "欧米茄宇宙"
+      ],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/keepsake"
+      },
+      "image": "covers/146-keepsake.jpg",
+      "thumbnail": "covers/146-keepsake.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 246,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "来源：CLIFF官方剧集页 https://watchcliff.com/en/work/keepsake（已打开）：标注15+、1 episode、Updated 11/30，制作方为CLIFF频道뭇웃（@mutut_studio）；CLIFF创作者页显示该剧标签#Reunion #Omegaverse，主角为Jae-young与Seo-mun，据此判地区为韩国。未查到中文名与韩文原名，留空。"
+    },
+    {
+      "id": 147,
+      "title": "MISSING LINK",
+      "title_zh": "MISSING LINK",
+      "title_en": "",
+      "title_orig": "미씽링크",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "FICTA Dept.",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=FDTugsrFerg"
+      },
+      "image": "covers/147-missing-link.jpg",
+      "thumbnail": "covers/147-missing-link.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 247,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源：官方YouTube视频 https://www.youtube.com/watch?v=FDTugsrFerg（已打开）：标题为MISSING LINK Season 1 Full Marathon，说明称可观看Jaeha and Brown从EP.01到EP.06的完整故事，并注明原创AI辅助剧、故事与剧本由FICTA Dept.创作、标签#KoreanBL，据此判地区为韩国、制作方FICTA Dept.、eps=6（官方YouTube口径）。韩文名미씽링크来自该视频韩文标题。未在CLIFF/MyDramaList查到该剧页面。"
+    },
+    {
+      "id": 152,
+      "title": "IN TOO DEEP",
+      "title_zh": "IN TOO DEEP",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "나덕 (Naduk)",
+      "eps": "5 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "青春",
+        "初恋",
+        "重逢"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/creator/nd"
+      },
+      "image": "covers/152-in-too-deep.jpg",
+      "thumbnail": "covers/152-in-too-deep.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 252,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "来源：CLIFF官方频道列表页与创作者页（已打开）：创作者나덕（Naduk/ND）自述Creator of《IN TOO DEEP》、Currently publishing irregularly；CLIFF创作者页检索快照显示该剧5 episodes、标签#School #Youth，剧情为时隔13年重逢、追问是否仍只是朋友，据此eps=5、tags照抄CLIFF。截图口径称3集，与CLIFF官方5集不符，以CLIFF为准，截图3集未采用。links.cliff为已打开的创作者页（剧集独立页链接未取得）。用户截图写作in to deep，正式拼写为IN TOO DEEP。制作方为韩国创作者，据此判地区为韩国。"
+    },
+    {
+      "id": 153,
+      "title": "Ash and Gold",
+      "title_zh": "Ash and Gold",
+      "title_en": "",
+      "title_orig": "재와 금",
+      "date": null,
+      "status": "",
+      "region": "韩国",
+      "studio": "MAKEMAKE4",
+      "eps": "9 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=uhvHxkQD6z8"
+      },
+      "image": "covers/153-ash-and-gold.jpg",
+      "thumbnail": "covers/153-ash-and-gold.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 253,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "用户截图写作AHS and Gold，实为Ash and Gold（亦作Ashes and Gold），韩文原名재와 금。来源：官方YouTube @MAKEMAKE4 的EP.9视频 https://www.youtube.com/watch?v=uhvHxkQD6z8（已打开）：说明称该剧为MAKEMAKE4构思编剧的原创剧、生成式AI用于画面与音乐、全集在YouTube @MAKEMAKE4正式发布，扩展版在NovelaPlay；主角为王储Adrian与公爵Leon。eps=9为官方YouTube已发布至EP.9的口径（EP.10已预告未计入）。制作方使用KST排期且为韩文原名，据此判地区为韩国。"
+    },
+    {
+      "id": 158,
+      "title": "王子的黑手党骑士 Royal Blood & Mafia Knight",
+      "title_zh": "王子的黑手党骑士",
+      "title_en": "Royal Blood & Mafia Knight",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "欧洲",
+      "studio": "EmoUniverse",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "王子",
+        "黑手党",
+        "西西里",
+        "英国王室"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 258,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "TikTok",
+        "YourChannel"
+      ],
+      "research_note": "含两部(1&2)合并为一条。维基百科(已打开):英文名Royal Blood & Mafia Knight,中文名王子的黑手党骑士,主角Arian Conti(西西里Conti家族教父)与Prince Caleb Whitmore,2026年8月上线,制作公司栏emouniverse.us.a,第1季52集。shortdrama.guide称EmoUniverse制作、两季各52集、第2季2026-10-29首播且集数未经TikTok官方确认,故总集数留null。GeneratedWorlds条目名Mafia Knight Season 1亦52集。"
+    },
+    {
+      "id": 161,
+      "title": "迷失在那不勒斯 Lost in Naples",
+      "title_zh": "迷失在那不勒斯",
+      "title_en": "Lost in Naples",
+      "title_orig": "",
+      "date": null,
+      "status": "完结",
+      "region": "欧洲",
+      "studio": "",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "黑手党",
+        "那不勒斯",
+        "意大利",
+        "救赎"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=OJtBfmnOcNo"
+      },
+      "image": "covers/161-lost-in-naples.jpg",
+      "thumbnail": "covers/161-lost-in-naples.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 261,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "参照站未收录。YouTube Complete Edition(已打开)载Dante与Nico、意大利黑手党背景;同频道Episode 6标题明示FINALE、Complete Edition为合集,故记6集已完结。Threads中文帖称主角一名为Nicco且为B站创作者系列第三作,与YouTube版关系未核实,未采用。海报见Instagram @lostin.naples帖文描述但未取得可验证图片直链,poster留空;片中虚构出品公司名(Solstice/Riviera等各帖不一致)未采用,studio留空。"
+    },
+    {
+      "id": 163,
+      "title": "被黑手党老大吃干抹净 Swallowed Whole by the Mafia Boss",
+      "title_zh": "被黑手党老大吃干抹净",
+      "title_en": "Swallowed Whole by the Mafia Boss",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "欧洲",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "黑手党",
+        "律师",
+        "那不勒斯"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=PUcBr3nTiEc"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 263,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "LoveShots",
+        "YourChannel"
+      ],
+      "research_note": "含两部合并为一条:第1季另名Taken Whole by the Mafia Boss(LoveShots,2026-10-05),第2季另名One Love Two Bullets。主角Ellis Thorne(律师)与Lorenzo Falcone(那不勒斯黑手党老大)。集数冲突严重:watch-aidramas载YourChannel版第1季30集,dramadunyam载LoveShots第1季15集、第2季16集,无法定版故eps留null。YouTube链接为LoveShots官方第2季EP01。制作方未核实。"
+    },
+    {
+      "id": 165,
+      "title": "心对心 Man to Man",
+      "title_zh": "心对心",
+      "title_en": "Man to Man",
+      "title_orig": "",
+      "date": null,
+      "status": "完结",
+      "region": "欧洲",
+      "studio": "",
+      "eps": "31 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "足球",
+        "西班牙国家队",
+        "宿敌"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 265,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "ReelShort"
+      ],
+      "research_note": "未找到以Heart to Heart为官方名的Javier×Daniel作品;以角色名核到ReelShort官方剧Man to Man:主角Javier Gorostiza与Daniel Fernández(西班牙国家队争7号球衣),ReelShort官方页载31集、已完结、AI-generated animated original,多站(Plotmoon/BingeTube/Dramadex)同为31集。中文名心对心应为榜单/粉丝译名,与官方名Man to Man的对应靠角色名坐实,特此注明。制作方未核实。"
+    },
+    {
+      "id": 53,
+      "title": "穿进耽美小说后，男主们都对我穷追不舍 I Transmigrated into a BL Novel, and the Male Leads Are Obsessed with Me",
+      "title_zh": "穿进耽美小说后，男主们都对我穷追不舍",
+      "title_en": "I Transmigrated into a BL Novel, and the Male Leads Are Obsessed with Me",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/53-i-transmigrated-into-a-bl-novel-and-the-.jpg",
+      "thumbnail": "covers/53-i-transmigrated-into-a-bl-novel-and-the-.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 153,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF首页「最新集数」：EP.01于2026-12-08凌晨刚上线。缺：制作方、地区（剧名为中文，制作方待核）。海报为EP.01剧集图，非正式海报。"
+    },
+    {
+      "id": 54,
+      "title": "秘密朋友 Secret Friend",
+      "title_zh": "秘密朋友",
+      "title_en": "Secret Friend",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "Birthday.OEE",
+      "eps": "14 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/54-secret-friend.jpg",
+      "thumbnail": "covers/54-secret-friend.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 154,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数14据CLIFF首页卡片（EP.14于2026-12-08刚更新）。地区未填：制作方所在地未核实。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 55,
+      "title": "劳动契约关系 Physical Labor Contract Relationship",
+      "title_zh": "劳动契约关系",
+      "title_en": "Physical Labor Contract Relationship",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "D.FAULT in the COZY BIN",
+      "eps": "11 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/55-physical-labor-contract-relationship.jpg",
+      "thumbnail": "covers/55-physical-labor-contract-relationship.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 155,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数11据CLIFF首页卡片。地区未填：制作方所在地未核实。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 56,
+      "title": "UNSPOKEN : 3CM",
+      "title_zh": "UNSPOKEN : 3CM",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "unspoken3cm",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/56-unspoken-3cm.jpg",
+      "thumbnail": "covers/56-unspoken-3cm.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 156,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "CLIFF首页卡片未标注集数。缺：集数、中文名、原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 57,
+      "title": "MoonVow — The Main Universe Arc",
+      "title_zh": "MoonVow — The Main Universe Arc",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "MoonVow",
+      "eps": "7 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/57-moonvow-the-main-universe-arc.jpg",
+      "thumbnail": "covers/57-moonvow-the-main-universe-arc.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 157,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数7据CLIFF首页卡片。缺：中文名、原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 58,
+      "title": "你的律师 Your Lawyer",
+      "title_zh": "你的律师",
+      "title_en": "Your Lawyer",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "NAREVE",
+      "eps": "9 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/58-your-lawyer.jpg",
+      "thumbnail": "covers/58-your-lawyer.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 158,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数9据CLIFF首页卡片。缺：原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 59,
+      "title": "DO or DIE（镜外：绯簪）",
+      "title_zh": "DO or DIE（镜外：绯簪）",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "XXDD",
+      "eps": "25 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/59-do-or-die.jpg",
+      "thumbnail": "covers/59-do-or-die.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 159,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数25据CLIFF首页卡片；制作方频道简介称计划做三季。缺：中文名（镜外：绯簪为副题）、原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 60,
+      "title": "LEON / NOEL",
+      "title_zh": "LEON / NOEL",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "NORTHFIELD PICTURES",
+      "eps": "3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/60-leon-noel.jpg",
+      "thumbnail": "covers/60-leon-noel.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 160,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数3据CLIFF首页卡片。缺：中文名、原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 62,
+      "title": "Sillage",
+      "title_zh": "Sillage",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "unmute pictures",
+      "eps": "2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "年下攻",
+        "年上受",
+        "温柔攻"
+      ],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/sillage"
+      },
+      "image": "covers/62-sillage.jpg",
+      "thumbnail": "covers/62-sillage.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 162,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数2、标签据CLIFF英文首页焦点卡（标签为英文原文）。缺：中文名、原名、地区（制作方所在地未核实）。"
+    },
+    {
+      "id": 63,
+      "title": "利爪出鞘 Claws Out",
+      "title_zh": "利爪出鞘",
+      "title_en": "Claws Out",
+      "title_orig": "",
+      "date": null,
+      "status": "完结",
+      "region": "待查",
+      "studio": "Velvet Claw Studios",
+      "eps": "9 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/claws-out"
+      },
+      "image": "covers/63-claws-out.jpg",
+      "thumbnail": "covers/63-claws-out.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 163,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF剧集页快照：正片EP.01–EP.09，EP.09为Final，正片已完结，另有AU特辑。地区未填：制作方为英语区全球向工作室，所在地未核实。缺：原名、中文标签。"
+    },
+    {
+      "id": 65,
+      "title": "AGAIN",
+      "title_zh": "AGAIN",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "完结",
+      "region": "待查",
+      "studio": "Moon Forest",
+      "eps": "8 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/again"
+      },
+      "image": "covers/65-again.jpg",
+      "thumbnail": "covers/65-again.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 165,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF剧集页快照：共8集，EP.08为Finale，已完结（2026-12-03更新完）。缺：中文名、原名、地区、标签。"
+    },
+    {
+      "id": 66,
+      "title": "他从冬天回来 WHO ARE YOU (He Returned from Winter)",
+      "title_zh": "他从冬天回来",
+      "title_en": "WHO ARE YOU (He Returned from Winter)",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "ZCDW",
+      "eps": "3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/66-who-are-you-he-returned-from-winter.jpg",
+      "thumbnail": "covers/66-who-are-you-he-returned-from-winter.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 166,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数3据CLIFF首页卡片。注意与id 67《Who Wants To Live Forever》是不同剧。缺：原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 68,
+      "title": "出口EXIT EXIT",
+      "title_zh": "出口EXIT",
+      "title_en": "EXIT",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "Maruru",
+      "eps": "18 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "救赎",
+        "黑色电影",
+        "虐恋",
+        "青梅竹马"
+      ],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/work-qcy47q"
+      },
+      "image": "covers/68-exit.jpg",
+      "thumbnail": "covers/68-exit.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 168,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "标签为CLIFF英文剧集页原文。地区未填：分集标题含中文，制作方所在地待核。"
+    },
+    {
+      "id": 69,
+      "title": "CRACK",
+      "title_zh": "CRACK",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "中国",
+      "studio": "NUOYE-ii",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "救赎",
+        "美人受",
+        "初恋"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/69-crack.jpg",
+      "thumbnail": "covers/69-crack.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 169,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数6据CLIFF首页卡片。地区依据大宝的频道关注清单归类（诺耶ii为华语圈创作者）。缺：中文名、原名、标签、剧集页链接。"
+    },
+    {
+      "id": 74,
+      "title": "僵局 IMPASSE",
+      "title_zh": "僵局",
+      "title_en": "IMPASSE",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "foxtrot",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/74-impasse.jpg",
+      "thumbnail": "covers/74-impasse.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 174,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数1据CLIFF首页卡片（「最新集数」显示First Contact为首集）。地区未填：制作方所在地未核实。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 76,
+      "title": "顶楼：我只要你在我身边 The Penthouse: I Only Want You by My Side",
+      "title_zh": "顶楼：我只要你在我身边",
+      "title_en": "The Penthouse: I Only Want You by My Side",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "CaiCai",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/76-the-penthouse-i-only-want-you-by-my-side.jpg",
+      "thumbnail": "covers/76-the-penthouse-i-only-want-you-by-my-side.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 176,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数1据CLIFF首页卡片。地区未填：剧名为中文，制作方所在地待核。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 77,
+      "title": "心声 Heart Voice",
+      "title_zh": "心声",
+      "title_en": "Heart Voice",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "HEARTVOICE STUDIO",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/77-heart-voice.jpg",
+      "thumbnail": "covers/77-heart-voice.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 177,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数1据CLIFF首页卡片。缺：原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 79,
+      "title": "长河冻结之时 ROYAL OBSESSION",
+      "title_zh": "长河冻结之时",
+      "title_en": "ROYAL OBSESSION",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "Paipai",
+      "eps": "2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/79-royal-obsession.jpg",
+      "thumbnail": "covers/79-royal-obsession.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 179,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数2据CLIFF首页卡片。缺：原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 80,
+      "title": "My Father's Favorite Is My Secret Lover",
+      "title_zh": "My Father's Favorite Is My Secret Lover",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "FanDrama",
+      "eps": "5 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/80-my-father-s-favorite-is-my-secret-lover.jpg",
+      "thumbnail": "covers/80-my-father-s-favorite-is-my-secret-lover.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 180,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数5据CLIFF首页卡片。缺：中文名、原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 81,
+      "title": "BARE",
+      "title_zh": "BARE",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "中国",
+      "studio": "wuc-dc",
+      "eps": "8 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "救赎",
+        "从朋友到恋人"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@keke-h2q5j"
+      },
+      "image": "covers/81-bare.jpg",
+      "thumbnail": "covers/81-bare.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 181,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数8据CLIFF首页卡片。地区依据大宝的频道关注清单归类（wuc-dc为华语圈创作者）。缺：中文名、原名、标签、剧集页链接。"
+    },
+    {
+      "id": 82,
+      "title": "亚当x夏娃 Adam x Eve",
+      "title_zh": "亚当x夏娃",
+      "title_en": "Adam x Eve",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "中国",
+      "studio": "Black Latte",
+      "eps": "2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@BlackLatte-BL"
+      },
+      "image": "covers/82-adam-x-eve.jpg",
+      "thumbnail": "covers/82-adam-x-eve.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 182,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数2据CLIFF首页卡片。地区依据大宝的频道关注清单归类（Black Latte列在华语圈），此归类存疑待核。缺：原名、标签、剧集页链接。"
+    },
+    {
+      "id": 83,
+      "title": "花梦 Flower Dream",
+      "title_zh": "花梦",
+      "title_en": "Flower Dream",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "BLUVOID",
+      "eps": "1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/83-flower-dream.jpg",
+      "thumbnail": "covers/83-flower-dream.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 183,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数1据CLIFF首页卡片。缺：原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 84,
+      "title": "画员之夜 Night of the Court Painter",
+      "title_zh": "画员之夜",
+      "title_en": "Night of the Court Painter",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "NOX FILM",
+      "eps": "6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/84-night-of-the-court-painter.jpg",
+      "thumbnail": "covers/84-night-of-the-court-painter.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 184,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数6据CLIFF首页卡片。缺：原名、地区、标签、剧集页链接。"
+    },
+    {
+      "id": 85,
+      "title": "MY SEAT",
+      "title_zh": "MY SEAT",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "BELLSCENE",
+      "eps": "12 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "甜宠",
+        "初恋",
+        "年下攻"
+      ],
+      "genres": [],
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/my-seat"
+      },
+      "image": "covers/85-my-seat.jpg",
+      "thumbnail": "covers/85-my-seat.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 185,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "集数12据CLIFF剧集页页首标注（All 12 episodes，Updated 12/3）；页面条目含S1/S2合辑与特辑，正片口径以页首为准。缺：制作方、中文名、原名、地区、海报、标签。"
+    },
+    {
+      "id": 102,
+      "title": "破碎玩具 Broken Toy",
+      "title_zh": "破碎玩具",
+      "title_en": "Broken Toy",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "Yoryn Author",
+      "eps": "12 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/102-broken-toy.jpg",
+      "thumbnail": "covers/102-broken-toy.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 202,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "据资料库v1（2026-12-06快照）：YouTube共12集，另有特辑；作者为个人创作者，改编自自己写的小说。地区未填：作者所在地未核实（英语圈受众为主）。缺：原名、海报、标签、链接。"
+    },
+    {
+      "id": 104,
+      "title": "BUDDY, BLOODY, MY BUDDY",
+      "title_zh": "BUDDY, BLOODY, MY BUDDY",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "PRIME BEFORE DAWN",
+      "eps": "5 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "从朋友到恋人",
+        "单恋"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/104-buddy-bloody-my-buddy.jpg",
+      "thumbnail": "covers/104-buddy-bloody-my-buddy.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 204,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF首页「最新集数」：EP.04于2026-12-08刚更新。缺：制作方、中文名、原名、地区、海报、标签、剧集页链接。 集数按 CLIFF 剧集页口径更新为 5（2026-12-08）。"
+    },
+    {
+      "id": 105,
+      "title": "咬碎薄荷 Crunch the Mint",
+      "title_zh": "咬碎薄荷",
+      "title_en": "Crunch the Mint",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "Halomarg Studio",
+      "eps": "19 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "禁忌关系",
+        "针锋相对的恋爱",
+        "执着攻"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 205,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF首页「最新集数」条目（19+，2026-12-08更新），条目未标注集号。缺：集数、制作方、原名、地区、海报、标签、剧集页链接。 集数按 CLIFF 剧集页口径更新为 19（2026-12-08）。"
+    },
+    {
+      "id": 106,
+      "title": "难以承受的双份 Two much to handle",
+      "title_zh": "难以承受的双份",
+      "title_en": "Two much to handle",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "LucasRianLucius",
+      "eps": "20 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "直球攻",
+        "纯情攻",
+        "傲娇受"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 206,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "据CLIFF首页「最新集数」：Episode 20于2026-12-08刚更新，集数以此为下限。缺：制作方、原名、地区、海报、标签、剧集页链接。 CLIFF 剧集页主视觉是纯色标题卡，没有海报图可下（2026-12-08）。"
+    },
+    {
+      "id": 110,
+      "title": "反抗 DEFIANCE",
+      "title_zh": "反抗",
+      "title_en": "DEFIANCE",
+      "title_orig": "디파이언스",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "JR_Bello",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=twsJBU-NYMQ"
+      },
+      "image": "covers/110-defiance.jpg",
+      "thumbnail": "covers/110-defiance.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 210,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "英文名/韩文名/更新方式来源：官方YouTube EP.07页 https://www.youtube.com/watch?v=twsJBU-NYMQ （已打开）：标题DEFIANCE | 디파이언스 | S1 | EP07 — THE CHOICE，说明中列出EP01-EP06回看链接，并明写不定期更新（见update_detail）；版权标注All content published on this channel is copyrighted by JR_Bello，故studio填JR_Bello（为版权持有者名，频道/工作室正式名未另行查到）。集数：官方页仅能确认第1季至少到EP.07，总集数无官方口径，eps留null。截图口径：6集，截图口径未核实（官方已出EP.07，已超过截图数）。region：视频标签含#BLdramaKorea、#BL드라마，但无制作方所在地确证，按纪律留空。CLIFF/MyDramaList未检索到本剧。"
+    },
+    {
+      "id": 114,
+      "title": "来我家借住的弟弟 OFFSIDE",
+      "title_zh": "来我家借住的弟弟",
+      "title_en": "OFFSIDE",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "studio kiwi",
+      "eps": "7 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "重逢",
+        "初恋",
+        "同居",
+        "甜宠"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/114-offside.jpg",
+      "thumbnail": "covers/114-offside.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 214,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "本轮未核实到与中文名来我家借住的弟弟对应的作品页。CLIFF频道列表页（搜索结果已打开）确认CLIFF上确有名为studio kiwi的频道（2,718 followers · 1 series），但其唯一剧集标题未在已打开页面中出现，无法确认即为OFFSIDE，故studio留空。公开搜索到的其他OFFSIDE（如OFFSIDE: HOME ICE、Instagram账号AlisonGrim的OFFSIDE短片）为西方创作者的同名不同作品，与借住弟弟题材对不上，未合并。截图口径：12集，截图口径未核实；线索口径：CLIFF上studio kiwi出品7集，同样未核实（两个口径冲突，待CLIFF站内登录后按剧名/频道逐页核对，CLIFF优先）。region、platforms、poster、links均无确证，留空。 集数按 CLIFF 剧集页口径更新为 7（2026-12-08）。"
+    },
+    {
+      "id": 117,
+      "title": "近距离接触",
+      "title_zh": "近距离接触",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 217,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "查重结论：未找到证据表明与库内 #51《近到无法离开》Too Close to Leave 是同一部，暂按独立条目处理。#51 官方站 tctl.normvoyd.com（已打开）显示：英文名 Too Close to Leave、制作 NØRM + VØYD × SHU.STUDIO、主角 Victor Moretti 与 Eli Carter、Season One 共 33 集、英文竖屏犯罪爱情；其自然中文译名是「近到无法离开」而非「近距离接触」，剧情/人物/集数均无与「近距离接触」重合的已核证据。以「近距离接触 AI动漫/韩国/BL」多轮检索未打开到任何同名官方剧集页、CLIFF 页、MyDramaList 页或官方 YouTube 播放列表，故英文名/原名/制作方/地区/集数全部留空，未核实。证据链接：https://tctl.normvoyd.com/"
+    },
+    {
+      "id": 119,
+      "title": "红线",
+      "title_zh": "红线",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 219,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "几乎全空。以「红线 AI BL/韩国 2026/第13集」多轮检索，打开/检索到的均为同名异物：中国短剧《红线知我意》《红线预警》《红线不会说谎》（均为异能题材、集数 45-86 集，与本条不符）、英文短剧 Redline（13 集赛车题材）等，未找到与韩国 AI BL《红线》对应的官方页、CLIFF 页、MyDramaList 页或官方 YouTube。用户截图口径 13 集属截图口径未核实，不写入 eps。地区无法按制作方判断，故留空。"
+    },
+    {
+      "id": 120,
+      "title": "亲爱的 Darling",
+      "title_zh": "亲爱的",
+      "title_en": "Darling",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 220,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "核查 mydearest 是否同一部：结论为倾向不同一部。Bilibili 检索结果（粉丝搬运区，已检索）中亲爱的/Darling EP1 与《My Dearest》我最亲爱的 被并列为两个不同条目分别搬运，说明在搬运口径里 Darling 与 My Dearest 不是同一部；另 Facebook 2026-09-30 的 BLSFLIX 海报帖把 My Dearest (2026) 列为独立 AI BL 条目，亦未与 Darling 互指。故本条只保留 Darling，title_en 写 Darling，不并入 My Dearest。官方来源未找到：未打开到官方 YouTube/CLIFF/MyDramaList 页，制作方、原名、地区均留空。用户截图口径 12 集属截图口径未核实，不写入 eps；Bilibili 粉丝搬运只核到 EP1 标题存在，不作集数依据。links 不写 Bilibili 粉丝搬运链接（非官方）。"
+    },
+    {
+      "id": 121,
+      "title": "The Fated Pact",
+      "title_zh": "The Fated Pact",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 221,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "几乎全空，且有一个疑似对应但未坐实的候选：韩国 AI BL《Bound by Fate》韩文名〈결연〉，결연 本义即缔结/盟约，与 Fated Pact 语义接近。其官方 YouTube EP.01 页已打开（https://www.youtube.com/watch?v=rFTd45vAuhs）：主角 Yujin 与 Taeyoon、东方奇幻 AU、频道/标签为 Bittersweet Take，并已核到 EP.03 存在（YouTube 检索结果）。但没有任何已打开页面把该剧英文名写作 The Fated Pact，故不合并、不把 Bound by Fate 的资料写入本条字段，仅在此标注疑似。用户截图无集数；本条 eps、制作方、地区均无官方证据，留空。未找到 CLIFF/MyDramaList 对应页。"
+    },
+    {
+      "id": 122,
+      "title": "绿色夜曲 NOCTURNE IN GREEN",
+      "title_zh": "绿色夜曲",
+      "title_en": "NOCTURNE IN GREEN",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "studio rairai",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=VIpw2PAHzts"
+      },
+      "image": "covers/122-nocturne-in-green.jpg",
+      "thumbnail": "covers/122-nocturne-in-green.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 222,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源：官方 YouTube EP.1 页（已打开 https://www.youtube.com/watch?v=VIpw2PAHzts）简介明确写 © 2026 studio rairai、角色 Nathan Sterling 与 Noel Calloway、字幕含韩/英/日/中，并注明另在 YouArt Originals 播出。制作方 studio rairai 据此填入；但已打开页面未给出制作方所在地，region 按纪律留空（Instagram @studio_rairai_ 有该剧帖，但同样未标所在地）。去 CLIFF 核查结果：打开 CLIFF 简体中文首页 https://watchcliff.com/zh-Hans 未见该剧条目，站外检索 site:watchcliff.com 亦未返回该剧剧集页，故 links 不写 cliff，CLIFF 在架与否未核实。eps 留空：官方渠道只核到 EP.1，用户线索口径 CLIFF 3 集属截图口径未核实，不写入 eps。未打开到官方海报图直链，poster_url 留空。"
+    },
+    {
+      "id": 123,
+      "title": "契约",
+      "title_zh": "契约",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 223,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "几乎全空。唯一旁证为微博聚合更新帖（已检索）：标题「3部韩国AI影视剧更新：契约更7集 导火线等各集数更新」，摘要称《契约》更新至 7 集、同批含《导火线FUSE》《A Warm Cage》；该帖为粉丝/聚合口径，非官方来源，与用户截图口径 7 集一致但仍属未核实口径，不写入 eps。未找到该剧的官方 YouTube 播放列表、CLIFF 剧集页或 MyDramaList 页，英文名/原名/制作方均无证据留空；地区仅有上述聚合帖称韩国 AI 影视剧，证据不足以按制作方所在地判断，故 region 留空。"
+    },
+    {
+      "id": 124,
+      "title": "三生缘",
+      "title_zh": "三生缘",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 224,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "几乎全空。以「三生缘 AI/韩国/BL/2集」多轮检索，只检索到同名异物：中国 AI 短剧《予你三生缘》（48 集）、《一潭惊起三生缘》等，均与本条不符；未找到韩国 AI BL《三生缘》的官方页、CLIFF 页、MyDramaList 页或官方 YouTube。用户截图口径 2 集属截图口径未核实，不写入 eps。英文名/原名/制作方/地区全部无证据留空。"
+    },
+    {
+      "id": 125,
+      "title": "吻之间",
+      "title_zh": "吻之间",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 225,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "几乎全空，且地区存疑。唯一直接旁证为微博帖（已检索）：《吻之间》1-29集，帖内标注「AI短剧｜陆承月｜楚曜」，角色为中文名，提示该剧可能是中国制作而非韩国，但证据不足以定 region，故留空并在此标注存疑。集数方面：该微博帖口径为 1-29 集，与用户截图口径 29 集一致，但微博属粉丝口径未核实，不写入 eps。未找到官方 YouTube/CLIFF/MyDramaList 页，英文名/原名/制作方均留空。"
+    },
+    {
+      "id": 126,
+      "title": "糟糕的初恋",
+      "title_zh": "糟糕的初恋",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 226,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "来源（均为非官方聚合站，已打开详情页 https://www.arthetao.com/detail/2678274.html）：该页标注类型 AI动漫、地区韩国、上映 2026、对白韩语、资源至第8集；微博亦有 #糟糕的初恋# 观后讨论（攻受八年前暧昧、八年后重逢又消失等剧情讨论，已检索）。但聚合站不是官方来源：eps 按纪律留空，用户截图口径 8 集与聚合站「第8集」口径一致仍属未核实口径；region 仅有聚合站单方面称韩国制片，无制作方证据，故留空。未找到官方 YouTube/CLIFF/MyDramaList 页，英文名/原名/制作方留空；聚合站海报为搬运图非官方图，poster_url 留空。"
+    },
+    {
+      "id": 129,
+      "title": "请保持社交距离",
+      "title_zh": "请保持社交距离",
+      "title_en": "",
+      "title_orig": "请保持社交距离",
+      "date": null,
+      "status": "",
+      "region": "中国",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 229,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "来源:口袋盘页 https://kdpan.com/archives/ai-man-ju-qing-bao-chi-she-jiao-ju-chi-fu-hei-shang-si-vs-she-kong-da-gong-ren-wang-lian-fan-che-tian-ju-kua-ke 称「AI漫剧请保持社交距离」,主角韩时渊×程嘉鱼、中国人名与中文职场题材;Threads/Facebook搜索结果亦称Chinese drama/Chinese web drama,据此region=中国(非韩国)。同名原著小说为中文网文(95中文网等)。未找到官方YouTube/CLIFF/MyDramaList页面,platforms/links/studio留空。用户截图称5集:无官方来源核到,截图口径5集未核实,eps留空。"
+    },
+    {
+      "id": 130,
+      "title": "OFFSET",
+      "title_zh": "OFFSET",
+      "title_en": "",
+      "title_orig": "OFFSET",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=HitDLlWFCn8"
+      },
+      "image": "covers/130-offset.jpg",
+      "thumbnail": "covers/130-offset.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 230,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "来源:实际打开YouTube Ep.12页 https://www.youtube.com/watch?v=HitDLlWFCn8,标题OFFSET、SEASON 01 EPISODE 12 — SAY IT AGAIN、主角Theo和Rhett、背景为纽约娱乐业、Original story and characters; visuals made with AI。剧情设定在纽约且为英文名/英文简介,不能据此判断制作方所在地,故region留空待查。未见制作方署名,studio留空。仅见单集最高Ep.12,未在CLIFF/官方播放列表/MyDramaList核到总集数,eps留空。注意勿与韩国KWI的OFFSIDE(오프사이드)混淆,系不同剧。"
+    },
+    {
+      "id": 137,
+      "title": "狼与吸血鬼的混血继承人 The Mixed-Blood Heir of the Wolf and the Vampire",
+      "title_zh": "狼与吸血鬼的混血继承人",
+      "title_en": "The Mixed-Blood Heir of the Wolf and the Vampire",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 237,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "截图名「吸血鬼x狼人」为设定向描述名，查到的正式剧名为《狼与吸血鬼的混血继承人》：受欺凌的男孩尤里用鲜血救活吸血鬼布莱恩，狼人卢修斯是青梅竹马，三人血契纠葛（剧情据reelshorts.app预告页及哔咔短剧页，均已打开）。集数各聚合站口径冲突且均非官方来源：哔咔短剧与52sofa称全62集已完结，黄果短剧系页面却称共4集已完结，按规则不采信、eps留空。地区无法判定：聚合站有标「美剧」者、Bilibili搬运号名为Euro-decay，均不足以证明制作方所在地，故region留空。未找到CLIFF/官方YouTube/MyDramaList页面。"
+    },
+    {
+      "id": 140,
+      "title": "请求删除观看记录",
+      "title_zh": "请求删除观看记录",
+      "title_en": "",
+      "title_orig": "시청기록삭제요망",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 240,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "来源：创作者Instagram账号@sasil_molla（사실이것도어떻게될지몰라）2026-08-07发布的角色卡帖（已核对）。韩文原名《시청기록삭제요망》直译即「请求删除观看记录」；角色卡显示两位主角设定为演员：李成彬（이성빈，饰Woojin）与日本演员七濑莲（나나세 렌，饰Saeki Haru），属韩日跨国向BL企划。评论区已有粉丝催更第3集，说明2026年8月时至少已出2集，但未找到官方剧集页/播放列表核实，总集数不填。制作方国籍与所属工作室未确认（仅知创作者为韩文账号），故region与studio留空。英文名「Viewing Record Deletion Requested」仅为搜索摘要的机器翻译，非官方英文名，未采用。"
+    },
+    {
+      "id": 145,
+      "title": "刃之体温",
+      "title_zh": "刃之体温",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 245,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "只查到微博粉丝讨论，无任何官方页面：一条观后感帖称攻的建模特别、设定带感（提及nc戏），另有资源帖提到「刃之体温 04加长版」「刃之体温 4 加长版+番外」，显示粉丝流通版本至少到第4集并有番外（截图口径未核实，非官方来源，不填集数）。未找到CLIFF、官方YouTube、MyDramaList或制作方信息，地区与制作方无法判断，故其余字段留空。"
+    },
+    {
+      "id": 148,
+      "title": "健斗",
+      "title_zh": "健斗",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 248,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "未查到官方页面。browser.search以「健斗 AI BL 短剧」「健斗 BL 短剧 watchcliff」检索，命中的是无关漫画作品中名为健斗的角色；另有一条微博帖称《健斗》可取小名《我的死对头教练是万人迷》，但无官方来源、制作方、集数或平台信息可核，故除中文名外全部留空，只剩名字。"
+    },
+    {
+      "id": 149,
+      "title": "小偏星",
+      "title_zh": "小偏星",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "中国",
+      "studio": "今晚睡sofa",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/149-x.jpg",
+      "thumbnail": "covers/149-x.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 249,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "甜橘剧场"
+      ],
+      "research_note": "来源：甜橘剧场作品页 https://sweetshort.top/zh-HK/series/2114283125475483650（已打开）：创作者今晚睡sofa，内容语言中文（简体），分类校园，站内标签为纯爱/甜宠/暗恋（非CLIFF标签，按规则tags留空，仅记于此）；据中文简体与中文创作者判地区为中国。集数口径矛盾且非官方允许来源：该页一面称公开分集共3集，一面称更新至第50集、计划正片50集，故eps按规则留null，此为甜橘剧场口径未核实。B站亦有「小偏星」分集视频（up主今晚睡sofa）可佐证创作者。"
+    },
+    {
+      "id": 150,
+      "title": "落尘寰",
+      "title_zh": "落尘寰",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 250,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "未查实制作方与地区，按规则region留空。唯一线索为第三方站点cd6.com一篇介绍CyanApple青苹果短剧的文章（已在搜索结果中打开摘要）：其中列有《落尘寰》，剧情为陈国女子夕归被献入楚宫、与宫女青奴相知相伴、引楚王震怒酿成悲剧——主角为两名女性，与BL定位是否相符存疑，且该文不能证明制作方所在地，故未据此标中国。未查到集数、海报、官方账号，只剩名字与上述剧情线索。"
+    },
+    {
+      "id": 151,
+      "title": "生生契",
+      "title_zh": "生生契",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "中国",
+      "studio": "催到呀AI短剧",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 251,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "哔哩哔哩"
+      ],
+      "research_note": "来源：哔哩哔哩搜索结果（已打开）：可见《生生契》第一集（up主：催到呀AI短剧）与《生生契》第三集等视频，为中文AI短剧，据此判地区为中国、制作方记为B站up主催到呀AI短剧。B站不在eps允许的官方来源（CLIFF/官方YouTube播放列表/MyDramaList）之列，故eps留null；已见至少到第3集为B站口径未核实。"
+    },
+    {
+      "id": 154,
+      "title": "SANCTUARY",
+      "title_zh": "SANCTUARY",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 254,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "未查到任何官方页面。browser.search以「SANCTUARY AI BL watchcliff」「SANCTUARY CLIFF BL drama」等多组关键词检索，命中均为无关影视/漫画作品，未找到同名AI BL短剧的CLIFF、YouTube或MyDramaList页面。截图称1集，属截图口径未核实，故eps留null，只剩名字。"
+    },
+    {
+      "id": 155,
+      "title": "白侍卫总想以下犯上",
+      "title_zh": "白侍卫总想以下犯上",
+      "title_en": "",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "中国",
+      "studio": "白初南-",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 255,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "哔哩哔哩"
+      ],
+      "research_note": "来源：哔哩哔哩原作者「白初南-」视频页与新浪/微博转载（已打开）：原创剧本，设定为白侍卫穿越自带系统遇上读心王爷，角色为王爷攻凌衍×侍卫受白初南，与用户截图角色名凌衍×白初南一致；中文原创AI短剧，据此判地区为中国、制作方记为B站up主白初南-。集数各口径不一且均非允许的官方来源：B站合集可见至第22集以上、微博有28集/40集等说法，故eps留null，上述均为转载口径未核实。原作者自述没固定更新时间，故update_pattern为不定期。"
+    },
+    {
+      "id": 156,
+      "title": "全速宿敌 Full Throttle with My Rival",
+      "title_zh": "全速宿敌",
+      "title_en": "Full Throttle with My Rival",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "52 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "赛车",
+        "F1",
+        "宿敌"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/156-full-throttle-with-my-rival.jpg",
+      "thumbnail": "covers/156-full-throttle-with-my-rival.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 256,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "NetShort",
+        "DramaBox"
+      ],
+      "research_note": "参照站未收录此部。Dravyra详情页(已打开)载主角Julian Krause与Vinny Russo、52集,海报图即该页Images链接;Scenedia作NetShort BL剧同名同主角52集。另有异名版本Rival's Choice(VerticalVault,51集,TikTok)疑为同故事不同发行版,未合并。制作方未核实,region因舞台为国际F1巡回、未证欧洲制作留空。"
+    },
+    {
+      "id": 157,
+      "title": "嫁给我，我的敌人 Marry Me, My Enemy",
+      "title_zh": "嫁给我，我的敌人",
+      "title_en": "Marry Me, My Enemy",
+      "title_orig": "",
+      "date": null,
+      "status": "完结",
+      "region": "待查",
+      "studio": "",
+      "eps": "41 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "黑手党",
+        "卧底",
+        "宿敌"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=YJlCUnVOyJM"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 257,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "iQIYI",
+        "FlickReels",
+        "DramaBox",
+        "YourChannel"
+      ],
+      "research_note": "参照站未收录。iQIYI官方YouTube视频(已打开)标题Marry me, My enemy,简介主角Daniel与Louis,官方中文名《恋爱吧，警官先生》与榜单中文名不同,以角色名核对一致。集数41来自Corner-Cafe评测(2026-07-22上架FlickReels/iQIYI)与watch-aidramas的YourChannel条目(41集),非官方页直载,已标注来源。制作方未核实;故事含纽约黑手党版本说法,region留空。"
+    },
+    {
+      "id": 159,
+      "title": "绑定黑手党教父 Bound to the Don",
+      "title_zh": "绑定黑手党教父",
+      "title_en": "Bound to the Don",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "41 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "黑手党",
+        "教父",
+        "卧底",
+        "拳手"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 259,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "GoodShort",
+        "DramaBox"
+      ],
+      "research_note": "参照站未收录。hepdrama/shortdramabase/Scenedia均载Bound to the Don 41集,主角Axel(地下拳手、俄方卧底)与意大利教父Dante,与中文名绑定黑手党教父对应;microdramalist载平台DramaBox/GoodShort。完结状态各源未明示,故不标已完结。制作方未核实,region留空。"
+    },
+    {
+      "id": 160,
+      "title": "被卖给了暗恋多年的死对头 Sold to the Rival I Secretly Loved",
+      "title_zh": "被卖给了暗恋多年的死对头",
+      "title_en": "Sold to the Rival I Secretly Loved",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "死对头",
+        "暗恋",
+        "拳手",
+        "保镖契约"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 260,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "ReelShort"
+      ],
+      "research_note": "参照站未收录。ReelShort站内多页与Dramadex载Sold to the Rival I Secretly Loved,主角Jesse(前职业拳手)与Grant(高中死对头),剧情与中文名对应。集数冲突:ReelShort分类页注51集AI生成,VerticalVault载61集,无法定版故eps留null。制作方未核实,region留空。"
+    },
+    {
+      "id": 162,
+      "title": "敌我之间 Between Us & Our Enemies",
+      "title_zh": "敌我之间",
+      "title_en": "Between Us & Our Enemies",
+      "title_orig": "",
+      "date": null,
+      "status": "完结",
+      "region": "待查",
+      "studio": "",
+      "eps": "30 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "特工",
+        "宿敌",
+        "谍战"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 262,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "ReelShort",
+        "DramaBox"
+      ],
+      "research_note": "参照站未收录。Findrama载Between Us & Our Enemies 30集、2026-08-21、主角Felix与Dimitri(对立阵营特工);MyVerticalDrama作DramaBox 30集;ShortsBinge作ReelShort complete series 30集,故记30集已完结。candypie页仅免费预览6集为试看数,未采用。制作方未核实,region留空。"
+    },
+    {
+      "id": 164,
+      "title": "誓约之下九十天 Ninety Days Under Oath",
+      "title_zh": "誓约之下九十天",
+      "title_en": "Ninety Days Under Oath",
+      "title_orig": "",
+      "date": null,
+      "status": "",
+      "region": "待查",
+      "studio": "",
+      "eps": "68 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "律师",
+        "九十天",
+        "绝症",
+        "契约"
+      ],
+      "genres": [],
+      "links": {},
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 264,
+      "added_at": "2026-12-07T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "Generated Worlds"
+      ],
+      "research_note": "中文名直译对应Ninety Days Under Oath(Narto Drama):主角Ethan(律所调查员、地下拳手Wolf,余生三个月)与暗恋多年的男上司。同一故事在GeneratedWorlds作Terms of Attraction (BL):律师Alexander Sterling余生九十天、调查员Ethan暗恋其三年,第61集标题含Wolf与Ethan,确认两名为同剧不同译名/版本;68集来自GeneratedWorlds条目(1 of 68)。谁患绝症两版说法相反、制作方标注No Exit Studios与Serenade Films不一致,故studio留空并在此注明冲突。"
     }
   ]
 }

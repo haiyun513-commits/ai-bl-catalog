@@ -25,6 +25,11 @@ let filtered = [];
 let shown = 0;
 const pageSize = 18;
 let activeTag = null;
+let activeGenre = null;
+let showAllTags = false;
+const startParams = new URLSearchParams(location.search);
+activeTag = startParams.get('tag');
+activeGenre = startParams.get('genre');
 
 const mobileView = matchMedia('(max-width:600px)');
 const narrowView = matchMedia('(max-width:359px)');
@@ -73,9 +78,23 @@ function dramaUrl(item) {
   return 'drama.html?' + new URLSearchParams({ id: String(item.id) }).toString();
 }
 
+const SOURCE_SHORT = { 'MyDramaList': 'MDL', '原表观众评分': '原表' };
+
+// The score shown on cards: 大宝's own score first, then the first public score.
+function primaryRating(item) {
+  if (item.my_rating != null) return { score: item.my_rating, scale: 10, label: '大宝' };
+  const r = (item.ratings || []).find(x => x.score != null);
+  if (!r) return null;
+  return { score: r.score, scale: r.scale, label: SOURCE_SHORT[r.source] || r.source };
+}
 function ratingText(item) {
-  if (item.rating_num == null) return '☆ 暂无评分';
-  return `★ ${item.rating_num} / 5`;
+  const r = primaryRating(item);
+  if (!r) return '☆ 暂无评分';
+  return `★ ${r.score} / ${r.scale} · ${r.label}`;
+}
+function ratingValue(item) {
+  const r = primaryRating(item);
+  return r ? (r.score / r.scale) * 10 : -1;
 }
 
 function metaLine(item) {
@@ -112,9 +131,10 @@ function makeCard(item) {
   if (item.description) body.append(el('p', 'card-summary', item.description));
   body.append(el('p', 'rating rating-live', ratingText(item)));
 
-  if (item.tags?.length) {
+  if (item.genres?.length || item.tags?.length) {
     const tags = el('div', 'card-tags');
-    item.tags.slice(0, 6).forEach(t => tags.append(el('span', '', t)));
+    (item.genres || []).forEach(g => tags.append(chip(g, 'genre', () => { activeGenre = g; applyFilters(); scrollToList(); })));
+    (item.tags || []).slice(0, 5).forEach(t => tags.append(chip(t, 'tag', () => { activeTag = t; applyFilters(); scrollToList(); })));
     body.append(tags);
   }
 
@@ -160,26 +180,60 @@ function makeCard(item) {
   return art;
 }
 
-function uniqueTags(items) {
+function chip(text, kind, onClick) {
+  const b = el('button', 'drama-chip drama-chip-' + kind, text);
+  b.type = 'button';
+  b.title = kind === 'genre' ? `只看「${text}」类型` : `只看带「${text}」标签的剧`;
+  b.onclick = onClick;
+  return b;
+}
+function scrollToList() {
+  tagBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function countBy(items, key) {
   const map = new Map();
-  items.forEach(it => (it.tags || []).forEach(t => map.set(t, (map.get(t) || 0) + 1)));
+  items.forEach(it => (it[key] || []).forEach(t => map.set(t, (map.get(t) || 0) + 1)));
   return [...map.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh'));
+}
+
+function chipRow(title, entries, active, set, limit = Infinity) {
+  const row = el('div', 'tag-row');
+  row.append(el('span', 'tag-row-title', title));
+  const allBtn = el('button', 'tag-chip', '全部');
+  allBtn.type = 'button';
+  allBtn.setAttribute('aria-pressed', String(!active));
+  allBtn.onclick = () => { set(null); applyFilters(); };
+  row.append(allBtn);
+  const visible = entries.filter((e, i) => i < limit || e[0] === active);
+  visible.forEach(([name, n]) => {
+    const b = el('button', 'tag-chip', `${name} · ${n}`);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String(active === name));
+    b.onclick = () => { set(active === name ? null : name); applyFilters(); };
+    row.append(b);
+  });
+  if (entries.length > limit) {
+    const toggle = el('button', 'tag-chip tag-more', showAllTags ? '收起' : `更多 ${entries.length - limit} 个`);
+    toggle.type = 'button';
+    toggle.onclick = () => { showAllTags = !showAllTags; renderTagBar(); };
+    row.append(toggle);
+  }
+  return row;
 }
 
 function renderTagBar() {
   tagBar.innerHTML = '';
-  const allBtn = el('button', 'tag-chip', '全部标签');
-  allBtn.type = 'button';
-  allBtn.setAttribute('aria-pressed', String(!activeTag));
-  allBtn.onclick = () => { activeTag = null; applyFilters(); };
-  tagBar.append(allBtn);
-  uniqueTags(all).slice(0, 24).forEach(([tag, n]) => {
-    const b = el('button', 'tag-chip', `${tag} · ${n}`);
-    b.type = 'button';
-    b.setAttribute('aria-pressed', String(activeTag === tag));
-    b.onclick = () => { activeTag = activeTag === tag ? null : tag; applyFilters(); };
-    tagBar.append(b);
-  });
+  tagBar.append(chipRow('类型', countBy(all, 'genres'), activeGenre, v => { activeGenre = v; }));
+  tagBar.append(chipRow('标签', countBy(all, 'tags'), activeTag, v => { activeTag = v; }, showAllTags ? Infinity : 12));
+}
+
+function syncUrl() {
+  const p = new URLSearchParams();
+  if (activeGenre) p.set('genre', activeGenre);
+  if (activeTag) p.set('tag', activeTag);
+  const qs = p.toString();
+  history.replaceState(null, '', qs ? '?' + qs : location.pathname);
 }
 
 function applyFilters() {
@@ -189,9 +243,10 @@ function applyFilters() {
   filtered = all.filter(item => {
     if (region !== 'all' && item.region !== region) return false;
     if (status !== 'all' && item.status !== status) return false;
+    if (activeGenre && !(item.genres || []).includes(activeGenre)) return false;
     if (activeTag && !(item.tags || []).includes(activeTag)) return false;
     if (!query) return true;
-    const hay = [item.title_zh, item.title_en, item.title_orig, item.description, item.studio, ...(item.tags || [])]
+    const hay = [item.title_zh, item.title_en, item.title_orig, item.description, item.studio, ...(item.genres || []), ...(item.tags || [])]
       .join(' ').toLowerCase();
     return hay.includes(query);
   });
@@ -199,8 +254,8 @@ function applyFilters() {
   const mode = sortBy.value;
   filtered.sort((a, b) => {
     if (mode === 'rating') {
-      const ar = a.rating_num == null ? -1 : a.rating_num;
-      const br = b.rating_num == null ? -1 : b.rating_num;
+      const ar = ratingValue(a);
+      const br = ratingValue(b);
       if (br !== ar) return br - ar;
     } else if (mode === 'title') {
       return a.title_zh.localeCompare(b.title_zh, 'zh');
@@ -216,6 +271,7 @@ function applyFilters() {
   msg.textContent = filtered.length ? '' : '没有符合条件的剧集，换个关键词或筛选项试试。';
   renderMore();
   renderTagBar();
+  syncUrl();
 }
 
 function renderMore() {
