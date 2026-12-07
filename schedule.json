@@ -1,0 +1,1921 @@
+{
+  "checked": "2026-12-08",
+  "items": [
+    {
+      "id": 1,
+      "title_zh": "侵蚀",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/series/6abdf804602c5fa0c273569e",
+        "https://watchcliff.com/en/creator/rimo"
+      ]
+    },
+    {
+      "id": 2,
+      "title_zh": "来源不明的爱",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-30",
+      "next_expected": "",
+      "evidence": [
+        "https://mydramalist.com/814584-love-source-unknown",
+        "https://MYDRAMALIST.COM/814584-love-source-unknown/episodes",
+        "https://www.youtube.com/watch?v=iobf1ty0u8A"
+      ]
+    },
+    {
+      "id": 10,
+      "title_zh": "毒杯",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-10-30",
+      "next_expected": "",
+      "evidence": [
+        "https://mydramalist.com/814768-poisoned-chalice/recs",
+        "https://novelaplay.app/series/6a99024ead75dcbf6e8eb5b6",
+        "https://www.youtube.com/watch?v=d1iGkM8jLjE"
+      ]
+    },
+    {
+      "id": 11,
+      "title_zh": "收留了个大个子",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-13",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/i-took-in-a-big-man/",
+        "https://www.youtube.com/watch?v=oI_tWgVjkCQ"
+      ]
+    },
+    {
+      "id": 12,
+      "title_zh": "耳垂",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-09-26",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/earlobe/"
+      ]
+    },
+    {
+      "id": 13,
+      "title_zh": "獠牙",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "电影（单片，非连载）：Nocturne 官方宣布完整影片 2026-12-19 在其 YouTube 频道首映，带多语字幕；预告 2026-11-28 发布",
+      "last_ep_date": "",
+      "next_expected": "2026-12-19",
+      "evidence": [
+        "https://blglflix.com/?p=8797"
+      ]
+    },
+    {
+      "id": 14,
+      "title_zh": "逃跑的狗",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-10-06",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/the-runaway-hound/",
+        "https://www.theaiflix.com/title/the-runaway-hound-blueroom"
+      ]
+    },
+    {
+      "id": 15,
+      "title_zh": "替身",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方海报明示《대역》每周六 20:00 KST 更新、NovelaPlay 周六先行；S1 共7集 2026-09-19 至 11-07（周六，MDL），NovelaPlay 标 Ongoing 且已开 Season 2（已出2集），S2 单集日期未单独公布，下集按官方周六档期推算",
+      "last_ep_date": "",
+      "next_expected": "2026-12-12",
+      "evidence": [
+        "https://novelaplay.app/series/6ae806c914a7d894f50c28b1",
+        "https://mydramalist.com/814998-body-double/discussions",
+        "https://www.instagram.com/p/DejGmQaIyxn/"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 6,
+        "label": "每周六 20:00 KST"
+      }
+    },
+    {
+      "id": 20,
+      "title_zh": "虚张声势",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "每月7/17/27日更新，21:00 KST（官方YouTube EP.03说明原文：New episodes are released on the 7th, 17th, and 27th of every month，纽约时间7:00 EST/8:00 EDT）；CLIFF已出7集，下一集为官方档期",
+      "last_ep_date": "2026-12-07",
+      "next_expected": "2026-12-17",
+      "evidence": [
+        "https://www.youtube.com/watch?v=cMndHRl_bc0",
+        "https://watchcliff.com/en/creator/watchcliff",
+        "https://blglflix.com/titles/call-my-bluff/"
+      ],
+      "rule": {
+        "type": "monthly",
+        "days": [
+          7,
+          17,
+          27
+        ],
+        "label": "每月 7/17/27 日 21:00 KST"
+      }
+    },
+    {
+      "id": 21,
+      "title_zh": "越界",
+      "status": "连载",
+      "schedule_type": "节奏推算",
+      "schedule_detail": "最近4集CLIFF发布日期：EP.01 2026-11-02、EP.02 2026-11-12、EP.03 2026-11-22、EP.04 2026-12-02，间隔稳定10天；下一集为推算，非官方档期",
+      "last_ep_date": "2026-12-02",
+      "next_expected": "2026-12-12",
+      "evidence": [
+        "https://watchcliff.com/en/work/out-of-line",
+        "https://stringers.io/en/apps/play_com.netty.cliff.html"
+      ],
+      "rule": {
+        "type": "interval",
+        "every": 10,
+        "from": "2026-12-02",
+        "label": "约每 10 天（推算）",
+        "guess": true
+      }
+    },
+    {
+      "id": 22,
+      "title_zh": "漂流",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "NovelaPlay 标 Ongoing，页面列 3 集条目、已可看 EP.01-02；有观众评论称 EP.03 在 12 月 9 日，但未见官方档期公告，不作官方档期，样本不足不推算",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/series/6aebc6a785162a84d721b869",
+        "https://www.youtube.com/watch?v=OYqOpjl9F98"
+      ]
+    },
+    {
+      "id": 23,
+      "title_zh": "借口",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "Season 1 已完结：EP.01 2026-11-14、EP.02 11-21、EP.03 11-28，EP.03 官方标注 Season 1 finale 并称 Will be back with Season 2；S2 日期未公布，故整体记连载待 S2",
+      "last_ep_date": "2026-11-28",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=gtN09nVTCas",
+        "https://blglflix.com/titles/excuses-bad-habit/"
+      ]
+    },
+    {
+      "id": 24,
+      "title_zh": "夜曲",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-21",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/nocturne-ai-bl/",
+        "https://www.youtube.com/watch?v=bzcogxvjSvk"
+      ]
+    },
+    {
+      "id": 25,
+      "title_zh": "T台宝贝",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "竖屏短篇：官方预告称 EP.1 于 2026-11-19 在 YouTube 首播；官方 Instagram 12-01 发 EP.04、12-05 发 EP.05、12-06 发 EP.06，间隔不规律，无官方固定档期",
+      "last_ep_date": "2026-12-06",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=zjka3R-1qQ8",
+        "https://www.instagram.com/reel/DgmMehkhlrl/"
+      ]
+    },
+    {
+      "id": 26,
+      "title_zh": "禁果",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube 已出 EP.05（2026-11 下旬），未见官方更新日公告，总集数未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=W0oVXJBS1Ig"
+      ]
+    },
+    {
+      "id": 27,
+      "title_zh": "最后一曲之后",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方预告 2026-11-03 在 NOUB 频道首播，片尾称 2026 年 12 月上线、NOUB 独家；具体日期与集数未公布，故 next_expected 留空",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/after-the-last-song/"
+      ]
+    },
+    {
+      "id": 28,
+      "title_zh": "刹车一号",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 EP.06 视频公布 EP.07 档期：2026-12-09 Heavenly/iQIYI 抢先、12-11 YouTube 会员抢先、12-15 YouTube 公开；EP.01 预告原口径为隔周五 22:00 KST，实际以单集公告为准；iQIYI 标全剧 12 集。EP.06 已于 2026-12-01 在 YouTube 公开",
+      "last_ep_date": "2026-12-01",
+      "next_expected": "2026-12-09",
+      "evidence": [
+        "https://www.youtube.com/watch?v=g_vs0kWREcM",
+        "https://www.youtube.com/watch?v=Tsf3XDVkXYg",
+        "https://www.iq.com/wiki/en_us/album/brake-one-2026-1lzqp1bsg8x"
+      ]
+    },
+    {
+      "id": 29,
+      "title_zh": "残响",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "EP.01 已上线（2026-11 下旬，DAMGYEOL LAB 官方频道），仅 1 集样本，无官方更新日公告",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=twIVIkZUAEM"
+      ]
+    },
+    {
+      "id": 30,
+      "title_zh": "我们停留的季节",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-08",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/the-season-we-stayed-ai-bl/"
+      ]
+    },
+    {
+      "id": 31,
+      "title_zh": "结缘",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "EP.01 2026-11-13 上线，EP.03 约 2026-12-06 在 YouTube 上线；EP.02 确切日期未核到，间隔未成稳定规律，无官方档期",
+      "last_ep_date": "2026-12-06",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=sjrlvZ9whLo",
+        "https://aimoviectrl.com/series/bound-by-fate/s1e1/"
+      ]
+    },
+    {
+      "id": 32,
+      "title_zh": "这是我",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "平台口径不一：CLIFF正片8集（EP.08于2026-12-02发布，EP.01-04曾于11-02批量上线）；YouTube侧计入序章等，粉丝站记到EP.09于2026-12-03发布、状态Airing。批量与单集混杂，无固定档期",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/it-s-me",
+        "https://blglflix.com/titles/its-me-ai-bl/"
+      ]
+    },
+    {
+      "id": 33,
+      "title_zh": "反乌托邦爱丽丝",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-09-05",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/dystopian-alice-ai-bl/"
+      ]
+    },
+    {
+      "id": 34,
+      "title_zh": "哪有这种朋友",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "blglflix 标 On air；官方频道已出至少 EP.07（播放列表此前列至 EP.06，其后频道页可见 EP.07），未见 finale 标注与官方档期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "http://www.youtube.com/playlist?list=PLdDZACtPfuTU",
+        "https://blglflix.com/rankings/on-air/"
+      ]
+    },
+    {
+      "id": 35,
+      "title_zh": "降档",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 EP.01 简介明示隔周周日 21:00 KST 更新，Chapter 1 共 8 集、另有 Chapter 2；已出 EP.01 2026-10-25、EP.02 11-08、EP.03 11-22 与隔周节奏吻合。按节奏 EP.04 应在 12-06，但截至核查目录站仍列 EP.03 为最新、EP.04 日期 TBC，未确认上线，故 next_expected 留空待核",
+      "last_ep_date": "2026-11-22",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=OPyyvQhvo0A",
+        "https://blglflix.com/titles/level-off/"
+      ],
+      "rule": {
+        "type": "interval",
+        "every": 14,
+        "from": "2026-10-25",
+        "label": "隔周周日 21:00 KST"
+      }
+    },
+    {
+      "id": 36,
+      "title_zh": "标靶",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-18",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/mark-ai-bl/"
+      ]
+    },
+    {
+      "id": 37,
+      "title_zh": "未完的我们",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-14",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/our-unfinished-story-ai-bl/"
+      ]
+    },
+    {
+      "id": 38,
+      "title_zh": "员工通道",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 EP.02、EP.03 简介均明示 New episodes every Friday；EP.01 约 2026-11-07 上线、EP.03 约 11 月下旬，已出 3 集。下集按官方周五档期推算",
+      "last_ep_date": "",
+      "next_expected": "2026-12-11",
+      "evidence": [
+        "https://www.youtube.com/watch?v=4PAhfCK-LRU",
+        "https://www.youtube.com/watch?v=E78Mij3nKXI",
+        "https://www.youtube.com/watch?v=05YCERu7HLg"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 5,
+        "label": "每周五"
+      }
+    },
+    {
+      "id": 39,
+      "title_zh": "绕回来",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-01",
+      "next_expected": "",
+      "evidence": [
+        "https://aimoviectrl.com/series/come-around/s1e1/"
+      ]
+    },
+    {
+      "id": 40,
+      "title_zh": "和罪犯关在一起",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-17",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/stuck-with-a-criminal/"
+      ]
+    },
+    {
+      "id": 41,
+      "title_zh": "一起的夏天",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-10-26",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/summer-together-ai-bl/"
+      ]
+    },
+    {
+      "id": 42,
+      "title_zh": "我房里的蛇",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-20",
+      "next_expected": "",
+      "evidence": [
+        "https://blglflix.com/titles/the-snake-in-my-room/"
+      ]
+    },
+    {
+      "id": 43,
+      "title_zh": "真话、假话，还有",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "EP.05 已于 2026-12 月初在官方 YouTube 上线；NovelaPlay 评论区多名观众称其为双周更新，但未核到官方明示档期与最近 3 集确切日期，不作推算",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=2xpWkOlJf1g",
+        "https://novelaplay.app/watch/6ab66d6392da96ca5e0e9b01/6adb33a82a6139ceb1f3880e"
+      ]
+    },
+    {
+      "id": 44,
+      "title_zh": "直到你醒来",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方EP.01说明称后续档期将在频道Community tab公告，即无固定档期；CLIFF频道页现5集，EP.01于2026-10-23发布（YouTube侧）",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/creator/halflight_studio",
+        "https://www.youtube.com/watch?v=F640TzBDKpE",
+        "https://aimoviectrl.com/series/until-you-wake/s1e1/"
+      ]
+    },
+    {
+      "id": 45,
+      "title_zh": "余白",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://aimoviectrl.com/series/yeobaeg/s1e1/",
+        "https://blglflix.com/news/ongoing-bl-series/"
+      ]
+    },
+    {
+      "id": 46,
+      "title_zh": "救赎少年",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/watch/6a574231a1516fcc2e95fe03/6a5ca58ac3bea7b4dcc9fd32",
+        "https://www.youtube.com/channel/UCDCHAkkqniwNX_pFLcARyzw"
+      ]
+    },
+    {
+      "id": 47,
+      "title_zh": "救赎少年：1901 汉城",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "全剧在 NovelaPlay 先行上线；YouTube 已出第 1、2 章（2026-11 中下旬），NovelaPlay 页面列至第 4 章；无官方更新日公告。注意与原作《The Savior Boy》正篇（EP.01-08）区分，此为 1901 汉城篇",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/watch/6adf053c27dbb03528b1fef6/6adf0560311fcec49040ae96",
+        "https://www.youtube.com/watch?v=hPUTEySYEwI",
+        "https://www.youtube.com/watch?v=_6rHXf0H_Gs"
+      ]
+    },
+    {
+      "id": 50,
+      "title_zh": "我的假男友",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-24",
+      "next_expected": "",
+      "evidence": [
+        "https://www.totalshort.com/series/il-mio-finto-fidanzato/"
+      ]
+    },
+    {
+      "id": 51,
+      "title_zh": "近到无法离开",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://tctl.normvoyd.com/"
+      ]
+    },
+    {
+      "id": 52,
+      "title_zh": "侵蚀2",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "RIMO频道页先列3集、CLIFF发现页后列4集，集数仍在增加，无固定档期证据",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/work-5guuvs",
+        "https://watchcliff.com/en/creator/rimo",
+        "https://watchcliff.com/en"
+      ]
+    },
+    {
+      "id": 53,
+      "title_zh": "穿进耽美小说后，男主们都对我穷追不舍",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 54,
+      "title_zh": "秘密朋友",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-29",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/secretfriend"
+      ]
+    },
+    {
+      "id": 55,
+      "title_zh": "劳动契约关系",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/physical"
+      ]
+    },
+    {
+      "id": 56,
+      "title_zh": "UNSPOKEN : 3CM",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 57,
+      "title_zh": "MoonVow — The Main Universe Arc",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 58,
+      "title_zh": "你的律师",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/creator/narevefilm"
+      ]
+    },
+    {
+      "id": 59,
+      "title_zh": "DO or DIE（镜外：绯簪）",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "创作者在CLIFF频道页称Do or Die规划三季，未完结",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en?view=channels"
+      ]
+    },
+    {
+      "id": 60,
+      "title_zh": "LEON / NOEL",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 61,
+      "title_zh": "殿下，您被狐狸绑架了！",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "正片EP1 2026-12-02、EP2-16集中于12-03、EP17 2026-12-04，另有SPECIAL至12-06，属集中投放非稳定周期",
+      "last_ep_date": "2026-12-04",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/fox-hwanyeon1314"
+      ]
+    },
+    {
+      "id": 62,
+      "title_zh": "Sillage",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube EP1 2026-11-16、EP2 2026-11-29，仅2集不足以推算周期",
+      "last_ep_date": "2026-11-29",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/sillage",
+        "https://aifilmflix.com/watch/sillage-2"
+      ]
+    },
+    {
+      "id": 63,
+      "title_zh": "利爪出鞘",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-29",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/claws-out"
+      ]
+    },
+    {
+      "id": 64,
+      "title_zh": "当你走错房间时",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 65,
+      "title_zh": "AGAIN",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/again"
+      ]
+    },
+    {
+      "id": 66,
+      "title_zh": "他从冬天回来",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 67,
+      "title_zh": "Who Wants To Live Forever",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF共13集、Updated 12/6：前期多集2026-11-08批量上线，EP.11 2026-11-14，EP.13 2026-12-06，间隔不稳定且无完结标注",
+      "last_ep_date": "2026-12-06",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/wwtlf"
+      ]
+    },
+    {
+      "id": 68,
+      "title_zh": "出口EXIT",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集",
+      "last_ep_date": "2026-12-05",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/work-qcy47q"
+      ]
+    },
+    {
+      "id": 69,
+      "title_zh": "CRACK",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF发现页显示已增至6集且近期仍有新条目（EP.3 part.1），无固定档期证据",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/creator/nuoye-ii",
+        "https://watchcliff.com/en"
+      ]
+    },
+    {
+      "id": 70,
+      "title_zh": "神相爱的方式",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 71,
+      "title_zh": "春宫",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 72,
+      "title_zh": "双胞胎的恋人",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 73,
+      "title_zh": "未曾放你离去的罪",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 74,
+      "title_zh": "僵局",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 75,
+      "title_zh": "白色境界",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 76,
+      "title_zh": "顶楼：我只要你在我身边",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 77,
+      "title_zh": "心声",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 78,
+      "title_zh": "全熟",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF页标注All 9 episodes、Updated 12/2，但未见Final/完结标注，不敢判完结",
+      "last_ep_date": "2026-12-02",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/welldone"
+      ]
+    },
+    {
+      "id": 79,
+      "title_zh": "长河冻结之时",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 80,
+      "title_zh": "My Father's Favorite Is My Secret Lover",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 81,
+      "title_zh": "BARE",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en"
+      ]
+    },
+    {
+      "id": 82,
+      "title_zh": "亚当x夏娃",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 83,
+      "title_zh": "花梦",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 84,
+      "title_zh": "画员之夜",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 85,
+      "title_zh": "MY SEAT",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "CLIFF标注下一集条目（Episode 13）2026-12-08发布，为官方单集档期、无固定周期；该日期不晚于核查日，故next_expected按规则留空。CLIFF页显示Updated 12/3、共12集条目（S1+S2混合编号）",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/my-seat",
+        "https://watchcliff.com/en/creator/bellscene"
+      ]
+    },
+    {
+      "id": 86,
+      "title_zh": "NOCTIS",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF各集日期：EP.01 2026-11-10、EP.02 2026-11-13、EP.03 2026-11-19、EP.04 2026-11-26、EP.05 2026-12-02，间隔3/6/7/6天不稳定",
+      "last_ep_date": "2026-12-02",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/work-h1d4n7"
+      ]
+    },
+    {
+      "id": 87,
+      "title_zh": "NO WAY OUT",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/creator/rimo"
+      ]
+    },
+    {
+      "id": 88,
+      "title_zh": "Heavy Rain Warning",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en?view=channels",
+        "https://watchcliff.com/en/creator/watchcliff"
+      ]
+    },
+    {
+      "id": 89,
+      "title_zh": "I Only Want to Lose to Younger Ones",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en?view=channels"
+      ]
+    },
+    {
+      "id": 90,
+      "title_zh": "UNFINISHED",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "NovelaPlay官方系列页标注16 episodes total、Ongoing；YouTube官方仅EP.1-3（EP.2为2026-09-20），BLWeekly称EP.4起转NovelaPlay独家。未见固定更新日公告",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/s/6a9fa5ce5609b9d963884b5b?episodeId=6afea5f6160dfe30a4d898b1",
+        "https://blweekly.org/works/unfinished-musi/",
+        "https://aimoviectrl.com/series/unfinished/s1e2/"
+      ]
+    },
+    {
+      "id": 91,
+      "title_zh": "KISS YOUR JOKER",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "YouTube有EP.01（BadPM相关），NovelaPlay有官方系列页；2026-11-25已有EP.03 OST『STAY』、12-05仍有新OST/宣传物料，未见完结标注或固定更新公告，最新正片集数与日期未核实",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=XWdlI4bLxgU",
+        "https://novelaplay.app/series/6af2e7902a0d03cce72d0cd1",
+        "https://www.instagram.com/reel/DgLCiRjy23T/"
+      ]
+    },
+    {
+      "id": 92,
+      "title_zh": "驯服",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "BLEND《Taming》已进入Part 2（Save Me），YouTube最新核到Part 2 EP.6『Desire』，视频文案称新集在NovelaPlay抢先看；Part 2 EP.4曾预告NovelaPlay先行，未见固定星期公告",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=kGU1eWvK_6s",
+        "https://www.youtube.com/shorts/nCEGV1HkGRE"
+      ]
+    },
+    {
+      "id": 93,
+      "title_zh": "The Space Between",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube最新核到EP.04『Hold On to That Feeling』（EP.03、EP.01亦在），用户表原记2集已过时；未见完结标注或固定更新日。注意与id 45 표태일《余白》为同名不同剧",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=raPt4tB9f7E",
+        "https://www.youtube.com/watch?v=00o1H5qDn8M",
+        "https://www.youtube.com/watch?v=O-ITEQBQJVU"
+      ]
+    },
+    {
+      "id": 94,
+      "title_zh": "My Lovable Boy",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube最新核到EP.22（EP.21、EP.20及EP.13-20合集亦在），未见finale标注；SCENEDIA旧快照记NovelaPlay版17集、Ongoing、Every Thu（Next expected Nov 19，已过期），该星期口径未获近3集确切日期验证，故不作推算",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=vVR6pWoOkx8",
+        "https://www.youtube.com/watch?v=60D1gfiwsJY",
+        "https://scenedia.com/en/work/np-28-my-lovable-boy"
+      ]
+    },
+    {
+      "id": 95,
+      "title_zh": "坏朋友",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "NovelaPlay官方系列页标注33 episodes total、HD、Ongoing；第33条为Side Story 4『Still Spring』。官方评论区（约1周前）称Side Story 3/4因分级审查将暂时转私密、审查后重新上架，未见固定更新日；最新集发布日期平台页未显示",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/series/6a8fed702830f873f505d310",
+        "https://novelaplay.app/watch/6a8fed702830f873f505d310/6ae5d919956430d4e6a2b709"
+      ]
+    },
+    {
+      "id": 96,
+      "title_zh": "那年夏天的记忆",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "NovelaPlay官方系列页标注总66话、HD、连载中（연재중/Ongoing）；66条含正片、扩展版、特别篇与外传，非纯正片集数。未见固定更新日公告，最新条目日期平台页未显示",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/series/6a57379fa1516fcc2e95c346",
+        "https://novelaplay.app/ko/series/6a57379fa1516fcc2e95c346"
+      ]
+    },
+    {
+      "id": 97,
+      "title_zh": "泪之日",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "每周六 21:00（NovelaPlay各集说明原文：Released every Saturday at 9:00 PM）；CLIFF为周五抢先看（YouTube EP.04说明：Cliff: Friday early access），故周五/周六冲突实为两平台档期不同；下一集CLIFF标注2026-12-12发布，与周六档期一致——官方公布档期",
+      "last_ep_date": "2026-12-05",
+      "next_expected": "2026-12-12",
+      "evidence": [
+        "https://novelaplay.app/series/6acb7efe61817cd5b7f8b1f6",
+        "https://www.youtube.com/watch?v=K0vI582SuKw",
+        "https://watchcliff.com/en/work/work-a1c7fd"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 6,
+        "label": "每周六 21:00（CLIFF 周五抢先）"
+      }
+    },
+    {
+      "id": 98,
+      "title_zh": "我的哈姆雷特",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-08",
+      "next_expected": "",
+      "evidence": [
+        "https://kurve.gg/en/youtube/UCNj0gX4SbuR4ux4a1XawnxQ",
+        "https://ranktube.co.kr/channel/UCNj0gX4SbuR4ux4a1XawnxQ",
+        "https://www.youtube.com/watch?v=az_pH7oS3Z8"
+      ]
+    },
+    {
+      "id": 99,
+      "title_zh": "光停留的地方",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "OBLO官方公告（NovelaPlay，11-06发）：EP.14于2026-11-07 20:00在NovelaPlay上线；EP.15起因分级审查完成时间未定、暂停未过审集数新购，EP.15档期待审查后另行通知——官方未给日期，故next_expected留空",
+      "last_ep_date": "2026-11-07",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/series-announcements/6aedbbfd8d281e5424178f14",
+        "https://www.youtube.com/watch?v=lTZ3s5Njvoc"
+      ]
+    },
+    {
+      "id": 100,
+      "title_zh": "沉香",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "季状态：第一季与第二季均已出齐（TMDB口径共2季10集），第二季2026-11-01 12:00在Heavenly全集首播（官方预告）；TMDB类页面状态为Returning Series，未标注全剧完结、无第三季日期。MDL口径第一季8集、2026-06-04至06-11，与TMDB第一季2个长集口径不同，集数以播出平台拆分方式为准",
+      "last_ep_date": "2026-11-01",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=R7KBCk_VURw",
+        "https://mydramalist.com/815014-chimhyang-scent-of-the-needle",
+        "https://cinevo.us/tv/chimhyang-scent-of-the-needle-331516"
+      ]
+    },
+    {
+      "id": 101,
+      "title_zh": "出水",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "集数口径冲突，以官方平台为准：NovelaPlay（MOVEND）系列页标注8 Episodes、Ongoing，故不按用户表『已完结』认定；YouTube/iQIYI/NEUROWOOD仅列7集（与库里7集一致，应为YouTube公开集数）；MDL列10集并给EP.10日期2026-11-28，未获官方平台佐证，不采用",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/s/6a9c274d52b9420fa35d5a03",
+        "https://mydramalist.com/813608-out-of-the-water/episodes",
+        "https://www.iq.com/album/out-of-water-2026-29wtnvecgkl?lang=en_us",
+        "https://neurowd.com/t/out-of-the-water"
+      ]
+    },
+    {
+      "id": 102,
+      "title_zh": "破碎玩具",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.animeproject.com/1214793/",
+        "https://outoons.com/blog/best-ai-bl-dramas"
+      ]
+    },
+    {
+      "id": 103,
+      "title_zh": "朋友以上",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://iframely.net/aWBKn48Z?_limit=1&app=1"
+      ]
+    },
+    {
+      "id": 104,
+      "title_zh": "BUDDY, BLOODY, MY BUDDY",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/creator/primebeforedawn",
+        "https://novelaplay.app/watch/6affa4d5ff95481a130078d6/6b0046aa628ee196b9572d02"
+      ]
+    },
+    {
+      "id": 105,
+      "title_zh": "咬碎薄荷",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF现18集（任务口径19集，尚差1集）：EP.01 2026-11-26，EP.02-15大多2026-11-30批量上线，EP.16 2026-12-01，EP.17-18 2026-12-03，属批量投放",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/crunch-the-mint"
+      ]
+    },
+    {
+      "id": 106,
+      "title_zh": "难以承受的双份",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 107,
+      "title_zh": "夜之回响",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "MDL有页：15集、2026-08-14开播、结束日期为『?』，逐集日期未列；用户给的YouTube链接实为OST MV而非正片，未找到finale或完结标注，完结与否无法确认",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://mydramalist.com/814766-echoes-of-the-night/episodes",
+        "https://www.youtube.com/watch?v=pRQnIqwwO6Q"
+      ]
+    },
+    {
+      "id": 108,
+      "title_zh": "依然",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "用户表原记2集已过时：EP.2在2026-11-27已有观众讨论，EP.3在2026-12-06已有Threads推广帖，仍在更新；EP.1相关评测发布于2026-11-24。未见固定更新日公告，各集确切发布日未逐集核实",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.threads.com/@yolyolyyol/post/Dgl8vfqIKCv",
+        "https://www.threads.com/@yolyolyyol/post/DgOoef_o7Z3",
+        "https://www.bilibili.tv/en/video/4801726892349952"
+      ]
+    },
+    {
+      "id": 109,
+      "title_zh": "限时皇太子的执念",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "用户表『第二季完结、10集』未获官方佐证：NovelaPlay官方页标注总22话、连载中，其中第一季13话、第二季9话；aidrama.watch记第一季完结、第二季连载中（9话、最近回2026-11-12、平均13日间隔，间隔不稳定故不推算下一集）。第二季在NovelaPlay先行、YouTube后上；YouTube S2 EP.1-3曾为2026-09-17、09-24、10-01周更，后已放缓",
+      "last_ep_date": "2026-11-12",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/ko/series/6a574650a1516fcc2e962c0f",
+        "https://aidrama.watch/ko/?category_included=romancefantasy&category_included=bl&category_excluded=gl",
+        "https://aimoviectrl.com/series/sihanbu-hwangtaejaga-jibcaghabnida/s2e1/?season=2"
+      ]
+    },
+    {
+      "id": 110,
+      "title_zh": "反抗",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方EP.07视频文案明示『Episodes will be released on an irregular schedule』（独立制作、不定期发布）；S1副题ALMOST THERE，最新EP.07『THE CHOICE』，未标finale。用户表6集已过时，现为7集。aifilmflix列EP.1-4日期为2026-10-26、10-31、11-06、11-14，间隔不一",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=twsJBU-NYMQ",
+        "https://aifilmflix.com/series/defiance?ep=1"
+      ]
+    },
+    {
+      "id": 111,
+      "title_zh": "导火线",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube最新EP.6发布于2026-11-22（频道统计页时间戳），EP.5为2026-11-09，间隔约13天且样本不足，不作推算；未见EP.6为完结集或全剧集数的官方标注，故事另在Postype以小说连载，完结状态无法确认",
+      "last_ep_date": "2026-11-22",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=_sHNQz1MkiY",
+        "https://sns-rank.com/board/bbs/board.php?bo_table=youtube&wr_id=12692&sst=view_cnt&sod=desc&sop=and&page=9"
+      ]
+    },
+    {
+      "id": 112,
+      "title_zh": "温暖的笼子",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "aifilmflix收录：EP.1 2026-11-05、EP.2 11-07、EP.3-06合并版、EP.07 2026-11-20（EP.07曾预告11-20 15:00上传）；用户表9-10集总数未获官方标注，EP.07是否后续还有集数、是否完结均无法确认",
+      "last_ep_date": "2026-11-20",
+      "next_expected": "",
+      "evidence": [
+        "https://aifilmflix.com/watch/a-warm-cage-4",
+        "https://www.youtube.com/watch?v=AarXri0b_xA"
+      ]
+    },
+    {
+      "id": 113,
+      "title_zh": "吸入我",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "WILD SCENE官方频道已出EP.01-05（EP.05『SAVE ME』为最新，频道动态显示约2026-12-04前后上线；EP.04约11月末、EP.03约11月中下旬，相对时间来自频道索引、非确切发布日，故不作节奏推算）；用户表2-4集已过时，未见完结标注",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://tubemon.io/en/channel/UCqKwPBjUA_K4U7EkdrwgimA",
+        "https://crateh.com/en?period=7d"
+      ]
+    },
+    {
+      "id": 114,
+      "title_zh": "OFFSIDE",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 115,
+      "title_zh": "不合格监护人",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube最新EP.04发布于2026-11-26（EP.03为11-08）；CLIFF已上全6集：EP.01-03于11-18、EP.05于11-26、EP.06于12-03更新，另有番外短片。用户表4集为YouTube口径；EP.06未标finale，未见固定更新日",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "",
+      "evidence": [
+        "https://aifilmflix.com/watch/unfit-to-protect-2",
+        "https://watchcliff.com/en/work/work-18e4x6?utm_medium=creator&utm_source=youtube&utm_content=W0043_YT&utm_campaign=CLF_CRT_CR0031_W0043&lk=0e504u3a",
+        "https://www.youtube.com/watch?v=SuDpOb9cOXI"
+      ]
+    },
+    {
+      "id": 116,
+      "title_zh": "迟来的春天",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "2026-04-15",
+      "next_expected": "",
+      "evidence": [
+        "https://mydramalist.com/813978-finally-spring",
+        "https://clipzag.com/channel?id=UCX65UduvclTT2uW2tIuOEmw",
+        "https://novelaplay.app/watch/6a69ce49a13e3e5973a697f4/6a8d3a5cf799ae101c96a448"
+      ]
+    },
+    {
+      "id": 117,
+      "title_zh": "近距离接触",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 118,
+      "title_zh": "代价",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "YouTube最新核到EP.9『After the Settlement…』（一般版），未标finale；用户表9-10集+特别片的总数与特别片未获官方页面佐证，是否还有EP.10及完结状态无法确认，各集确切发布日未核实",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=9IXjaQC4NrM"
+      ]
+    },
+    {
+      "id": 119,
+      "title_zh": "红线",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 120,
+      "title_zh": "亲爱的",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "第三方SCENEFOLD称每月10/20/30日更新，未见官方原文，未按官方档期采信；已见EP.6",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://scenefold.tv/en/works/UCU1gSo2WBtlZelce4lrb2TQ-darling-NMa_9yoM",
+        "https://blaiva.com/magazine/en/new-2026-11-07.html",
+        "https://theaiflix.com/ai/genre/comedy"
+      ]
+    },
+    {
+      "id": 121,
+      "title_zh": "The Fated Pact",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "未找到The Fated Pact独立官方页，与id31《结缘》Bound by Fate是否同一部未坐实；按结缘口径：Bittersweet Take已出EP.01-EP.03，EP.03为近期新集，仍在连载",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=sjrlvZ9whLo",
+        "https://www.youtube.com/watch?v=rFTd45vAuhs",
+        "https://clipzag.com/channel?id=UCX65UduvclTT2uW2tIuOEmw"
+      ]
+    },
+    {
+      "id": 122,
+      "title_zh": "绿色夜曲",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube仅见EP.1（studio rairai）；用户线索称CLIFF有3集，未见finale或完结标注",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=VIpw2PAHzts"
+      ]
+    },
+    {
+      "id": 123,
+      "title_zh": "契约",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 124,
+      "title_zh": "三生缘",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 125,
+      "title_zh": "吻之间",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 126,
+      "title_zh": "糟糕的初恋",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 127,
+      "title_zh": "渴症",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "일이오125频道已见EP.1-EP.5及EP.8等编号（双线编号），近期仍有新集（EP.5约8天前），未见完结标注",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=4nbos2KYgR4",
+        "https://www.youtube.com/watch?v=ljE58NEPN5g",
+        "https://www.youtube.com/watch?v=5H2DEhpsta0"
+      ]
+    },
+    {
+      "id": 128,
+      "title_zh": "最后一次登机广播",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "FLOTCAT已见EP.01、EP.03；用户表口径共4集，未检索到EP.04或finale，不能确认已出齐",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=2C0dXXZsBKM",
+        "https://www.youtube.com/watch?v=QNn4lUewAhs"
+      ]
+    },
+    {
+      "id": 129,
+      "title_zh": "请保持社交距离",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "未检索到该中国AI漫剧的官方页或集数记录；用户表口径5集未获外部证据支持",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 130,
+      "title_zh": "OFFSET",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "已出至Season 1 EP.12（约4天前），未见finale标注",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=HitDLlWFCn8"
+      ]
+    },
+    {
+      "id": 131,
+      "title_zh": "我将救赎",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "无官方页线索，未检索到可核实记录",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 132,
+      "title_zh": "建宇家饭馆",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.dramadex.com/dramas/geonus-diner"
+      ]
+    },
+    {
+      "id": 133,
+      "title_zh": "深海",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "BLueLight已公开EP.01-EP.02（官方角色访谈视频注明EP.01-02公开中），未见完结标注",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=gEjl9d-LDu8",
+        "https://www.youtube.com/watch?v=2ItjXTK1Ass"
+      ]
+    },
+    {
+      "id": 134,
+      "title_zh": "逗你玩呢",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "已见EP.02（约14天前），未见后续完结证据",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=c5c4r1CER3o"
+      ]
+    },
+    {
+      "id": 135,
+      "title_zh": "朋友之间",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "RI studio已出EP.06及EP.6花絮Cookie（约9天前），未见finale标注",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=zVMKTkrTnmg",
+        "https://www.youtube.com/watch?v=IoA0Fsk-qDA"
+      ]
+    },
+    {
+      "id": 136,
+      "title_zh": "未确认的丑闻",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方EP.01与预告原文：매주 금요일 오후 6시 공개 / New episodes every Friday at 6 PM (KST)；EP.02定于11月20日(周五)18:00 KST。按此节奏下一集为2026-12-11(周五)",
+      "last_ep_date": "",
+      "next_expected": "2026-12-11",
+      "evidence": [
+        "https://www.youtube.com/watch?v=J7RAxPtEfps",
+        "https://www.youtube.com/watch?v=K6LsccDXnRw"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 5,
+        "label": "每周五 18:00 KST"
+      }
+    },
+    {
+      "id": 137,
+      "title_zh": "狼与吸血鬼的混血继承人",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "无线索，未检索到可核实官方页",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 138,
+      "title_zh": "丘比特之箭",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube版EP10已标final episode，官方称故事以扩展版在NovelaPlay与CLIFF继续，CLIFF现有4集扩展版，故CLIFF口径未完结",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=iLV0hOE2zvw",
+        "https://watchcliff.com/en/work/cupid-falls-in-love",
+        "https://watchcliff.com/en/creator/aeham-ent"
+      ]
+    },
+    {
+      "id": 139,
+      "title_zh": "另一半",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "OFFON FILM仅见EPISODE 01公开，未见后续或完结证据",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=0GLNRzkLQwU"
+      ]
+    },
+    {
+      "id": 140,
+      "title_zh": "请求删除观看记录",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "已见《시청기록삭제요망》EP.02（约100天前，2026年8月前后），粉丝当时在催EP.03，之后未见新集证据，无法确认连载或已停更",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=0US6el9Xy5I",
+        "https://www.instagram.com/p/Dbu8jQWlFqB/"
+      ]
+    },
+    {
+      "id": 141,
+      "title_zh": "303房间",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "YouTube有EP.1-10合集；官方预告提及Episodes 01-21，合集非finale，仍在连载口径",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=h2h8T5wCgTg",
+        "https://www.instagram.com/reel/DfRh6aEsvqG/"
+      ]
+    },
+    {
+      "id": 142,
+      "title_zh": "身体游戏",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "第一季6集已完结：EP.06标Season 1 Finale，另有EP.01-06 완결合集，ifscene标S1 complete；第二季预告已出（2026-11-28），ifscene标S2 ongoing，故整体连载",
+      "last_ep_date": "2026-10-23",
+      "next_expected": "",
+      "evidence": [
+        "https://blweekly.org/works/body-game/",
+        "https://ifscene.com/en/works/ff47abc4-b38a-4f61-af71-3a2084e43a91",
+        "https://aidramatube.com/watch-body-game-qkwp-s1-e6"
+      ]
+    },
+    {
+      "id": 143,
+      "title_zh": "生死簿错误报告",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "BLOOP STUDIO仅见EP.01公开（约24天前），未见后续完结证据",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=5UirC39waYQ"
+      ]
+    },
+    {
+      "id": 144,
+      "title_zh": "咬痕",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "STUDIO VEILED仅见EP.01（含CLEAN Ver.重制，约9天前），未见完结证据",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=ArkTSCFRFIo",
+        "https://www.youtube.com/watch?v=UPHJhyErfuA"
+      ]
+    },
+    {
+      "id": 145,
+      "title_zh": "刃之体温",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 146,
+      "title_zh": "KEEPSAKE",
+      "status": "未知",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-11-30",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/keepsake"
+      ]
+    },
+    {
+      "id": 147,
+      "title_zh": "MISSING LINK",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "第一季EP.01-EP.06已完结（官方Season 1 Full Marathon全集版）；官方Season 2预告原文：S2 EP.01 — 2026.12.11 22:00 KST。另S1官方节奏为每月3/13/23日22:00 KST",
+      "last_ep_date": "",
+      "next_expected": "2026-12-11",
+      "evidence": [
+        "https://www.youtube.com/watch?v=FDTugsrFerg",
+        "https://www.youtube.com/watch?v=fd7aAxX98_Y",
+        "https://www.youtube.com/shorts/ZS1LumTyZF4"
+      ]
+    },
+    {
+      "id": 148,
+      "title_zh": "健斗",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 149,
+      "title_zh": "小偏星",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "甜橘剧场目录标：3集 连载中（校园·纯爱甜宠暗恋）",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.tianjuchang.com/tag/2093155958986657793.html"
+      ]
+    },
+    {
+      "id": 150,
+      "title_zh": "落尘寰",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 151,
+      "title_zh": "生生契",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "B站仅检索到催到呀AI短剧《生生契》第一集，未见总集数或完结/连载标注",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.bilibili.com/video/BV1DcaS6qEMi"
+      ]
+    },
+    {
+      "id": 152,
+      "title_zh": "IN TOO DEEP",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "制作方CLIFF频道自述：Currently publishing irregularly；制作动态公告在X，未核",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en?view=channels",
+        "https://watchcliff.com/en/creator/nd"
+      ]
+    },
+    {
+      "id": 153,
+      "title_zh": "Ash and Gold",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方EP.9及短视频原文：Release Schedule 7th·17th·27th each month (KST)，且预告EP.10于December 7；EP.9于2026-11-27发布，按官方档期EP.10为2026-12-07，下一集2026-12-17",
+      "last_ep_date": "2026-12-07",
+      "next_expected": "2026-12-17",
+      "evidence": [
+        "https://www.youtube.com/watch?v=uhvHxkQD6z8",
+        "https://www.youtube.com/shorts/P5k9bRZGHJU",
+        "https://www.youtube.com/watch?v=JTqWs5qwvW4"
+      ],
+      "rule": {
+        "type": "monthly",
+        "days": [
+          7,
+          17,
+          27
+        ],
+        "label": "每月 7/17/27 日 KST"
+      }
+    },
+    {
+      "id": 154,
+      "title_zh": "SANCTUARY",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "无线索；用户表口径1集未获外部证据",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": []
+    },
+    {
+      "id": 155,
+      "title_zh": "白侍卫总想以下犯上",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "作者白初南-在B站简介自述：没大纲，没脚本，没固定更新时间，想到什么做什么（官方自述不定期）；合集已见至少到第28集，EP.18发布于2026-08-20",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.bilibili.com/video/BV1bk8A6TE13/",
+        "https://www.bilibili.com/video/BV12GYq6vEqm/"
+      ]
+    },
+    {
+      "id": 156,
+      "title_zh": "全速宿敌",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "DramaBox/NetShort整季上线：52集出齐（DramaBox官方页标52 Episodes，目录称All 52 episodes）",
+      "last_ep_date": "2026-10-05",
+      "next_expected": "",
+      "evidence": [
+        "https://www.dramabox.com/drama/42000029560/Full-Throttle-with-My-Rival",
+        "https://microdramalist.com/drama/full-throttle-with-my-rival"
+      ]
+    },
+    {
+      "id": 157,
+      "title_zh": "嫁给我，我的敌人",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.dramaboxdb.com/movie/42000021723/marry-me-my-enemy",
+        "http://directdrama.com/series/marry-me-my-enemy",
+        "https://corner-cafe.org/2026/08/19/random-ramblings-on-bl-dramas-marry-me-my-enemy/"
+      ]
+    },
+    {
+      "id": 158,
+      "title_zh": "王子的黑手党骑士",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "第一季52集已出齐（TikTok/YourChannel，2026年8月上线）；第二季被单一二手来源报道为52集、2026-10-29首播，TikTok官方集数未能核实，故整体按连载、S2数字未坐实处理",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Royal_Blood_%26_Mafia_Knight",
+        "https://shortdrama.guide/en/ai-short-dramas/royal-blood-and-mafia-knight/",
+        "https://hepdrama.com/en/series/royal-blood-mafia-knight"
+      ]
+    },
+    {
+      "id": 159,
+      "title_zh": "绑定黑手党教父",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "GoodShort标41 Full Episodes，WatchDex标Status Completed，整季出齐",
+      "last_ep_date": "2026-08-22",
+      "next_expected": "",
+      "evidence": [
+        "https://scenedia.com/en/work/gs-33-bound-to-the-don",
+        "https://short.watchdex.cc/t/28781/bound-to-the-don"
+      ]
+    },
+    {
+      "id": 160,
+      "title_zh": "被卖给了暗恋多年的死对头",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "ReelShort官方页原文：completed series，All 61 episodes are available now；2026-10-16上线",
+      "last_ep_date": "2026-10-16",
+      "next_expected": "",
+      "evidence": [
+        "https://www.reelshort.com/movie/sold-to-the-rival-i-secretly-loved-6acd99897b9c9a1185016582",
+        "https://havedrama.com/drama/sold-to-the-rival-i-secretly-loved-hdhoroqr"
+      ]
+    },
+    {
+      "id": 161,
+      "title_zh": "迷失在那不勒斯",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=5baEloblxeM",
+        "https://www.youtube.com/watch?v=OJtBfmnOcNo"
+      ]
+    },
+    {
+      "id": 162,
+      "title_zh": "敌我之间",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.neatdramabox.com/drama/between-us-our-enemies",
+        "https://freeaidrama.com/dramas/between-us-our-enemies",
+        "https://plotmoon.com/drama/between-us-our-enemies-3-yvr56a"
+      ]
+    },
+    {
+      "id": 163,
+      "title_zh": "被黑手党老大吃干抹净",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "LoveShots目录：第一季15集、Season 2共16集均已列齐（第三方目录DramaDünyam/ReelFren口径），按整季出齐判完结",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://dramadunyam.com/en/series/swallowed-whole-by-the-mafia-boss",
+        "https://reelfren.net/explore?provider=loveshots&category=foryou&lang=it"
+      ]
+    },
+    {
+      "id": 164,
+      "title_zh": "誓约之下九十天",
+      "status": "未知",
+      "schedule_type": "未知",
+      "schedule_detail": "集数口径冲突：用户表68集，VerticalVault/Dramadex目录为47集；未找到Completed标注或整季出齐的官方证据，不下完结结论",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://verticalvault.app/dramas/ninety-days-under-oath-vv-299583"
+      ]
+    },
+    {
+      "id": 165,
+      "title_zh": "心对心",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.reelshort.com/movie/man-to-man-6a518fa8ec18ba91eb0fdb8b",
+        "https://app.reelshort.com/app-video-share/6a518fa8ec18ba91eb0fdb8b",
+        "https://www.dramadex.com/dramas/man-to-man"
+      ]
+    }
+  ]
+}
