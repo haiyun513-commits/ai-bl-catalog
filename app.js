@@ -7,7 +7,7 @@ const STORAGE_VIEW = 'aibl-catalog-view-v1';
 const grid = document.querySelector('#grid');
 const count = document.querySelector('#count');
 const msg = document.querySelector('#message');
-const more = document.querySelector('#more');
+const pager = document.querySelector('#pager');
 const q = document.querySelector('#q');
 const regionFilter = document.querySelector('#region-filter');
 const statusFilter = document.querySelector('#status-filter');
@@ -22,14 +22,16 @@ const updated = document.querySelector('#updated');
 
 let all = [];
 let filtered = [];
-let shown = 0;
-const pageSize = 18;
+let page = 1;
+let keepPage = false;
+const pageSize = 20;
 let activeTag = null;
 let activeGenre = null;
 let showAllTags = false;
 const startParams = new URLSearchParams(location.search);
 activeTag = startParams.get('tag');
 activeGenre = startParams.get('genre');
+page = Number(startParams.get('page')) || 1;
 
 const mobileView = matchMedia('(max-width:600px)');
 const narrowView = matchMedia('(max-width:359px)');
@@ -232,6 +234,7 @@ function syncUrl() {
   const p = new URLSearchParams();
   if (activeGenre) p.set('genre', activeGenre);
   if (activeTag) p.set('tag', activeTag);
+  if (page > 1) p.set('page', String(page));
   const qs = p.toString();
   history.replaceState(null, '', qs ? '?' + qs : location.pathname);
 }
@@ -264,21 +267,57 @@ function applyFilters() {
     return (a.sort || 0) - (b.sort || 0);
   });
 
-  shown = 0;
-  grid.innerHTML = '';
+  if (!keepPage) page = 1;
+  keepPage = false;
   count.textContent = `${filtered.length} 部剧集`;
   msg.hidden = filtered.length > 0;
   msg.textContent = filtered.length ? '' : '没有符合条件的剧集，换个关键词或筛选项试试。';
-  renderMore();
+  renderPage();
   renderTagBar();
   syncUrl();
 }
 
-function renderMore() {
-  const next = filtered.slice(shown, shown + pageSize);
-  next.forEach(item => grid.append(makeCard(item)));
-  shown += next.length;
-  more.hidden = shown >= filtered.length;
+function pageCount() { return Math.max(1, Math.ceil(filtered.length / pageSize)); }
+
+function renderPage() {
+  page = Math.min(Math.max(1, page), pageCount());
+  grid.innerHTML = '';
+  filtered.slice((page - 1) * pageSize, page * pageSize).forEach(item => grid.append(makeCard(item)));
+  renderPager();
+}
+
+function goPage(n) {
+  page = n;
+  renderPage();
+  syncUrl();
+  tagBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// Page buttons: previous, numbers (with … for long ranges), next.
+function renderPager() {
+  pager.innerHTML = '';
+  const total = pageCount();
+  pager.hidden = total <= 1;
+  if (total <= 1) return;
+  const btn = (label, n, opts = {}) => {
+    const b = el('button', 'page-btn' + (opts.current ? ' is-current' : ''), label);
+    b.type = 'button';
+    if (opts.current) b.setAttribute('aria-current', 'page');
+    if (opts.disabled) b.disabled = true;
+    else if (!opts.current) b.onclick = () => goPage(n);
+    if (opts.aria) b.setAttribute('aria-label', opts.aria);
+    return b;
+  };
+  pager.append(btn('‹ 上一页', page - 1, { disabled: page === 1, aria: '上一页' }));
+  const nums = new Set([1, total, page - 1, page, page + 1].filter(n => n >= 1 && n <= total));
+  let last = 0;
+  [...nums].sort((a, b) => a - b).forEach(n => {
+    if (n - last > 1) pager.append(el('span', 'page-gap', '…'));
+    pager.append(btn(String(n), n, { current: n === page, aria: `第 ${n} 页` }));
+    last = n;
+  });
+  pager.append(btn('下一页 ›', page + 1, { disabled: page === total, aria: '下一页' }));
+  pager.append(el('span', 'page-info', `第 ${page} / ${total} 页`));
 }
 
 function renderLibrary() {
@@ -306,6 +345,7 @@ async function boot() {
     if (data.generated && updated) {
       updated.textContent = `数据生成于 ${data.generated} · 共 ${all.length} 部`;
     }
+    keepPage = true;
     applyFilters();
     renderLibrary();
   } catch (e) {
@@ -322,7 +362,6 @@ q?.addEventListener('input', () => applyFilters());
 regionFilter?.addEventListener('change', applyFilters);
 statusFilter?.addEventListener('change', applyFilters);
 sortBy?.addEventListener('change', applyFilters);
-more?.addEventListener('click', renderMore);
 
 window.addEventListener('scroll', () => {
   if (!backTop) return;

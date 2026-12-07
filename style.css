@@ -378,3 +378,12 @@ a.rating-source{color:var(--accent)}
 .rating-extra{grid-column:2;font-size:12px;color:var(--muted)}
 :where(html[data-theme="dark"]) .rating-score strong{color:#f0c670}
 .tag-more{border-style:dashed;color:var(--accent)}
+
+/* Pagination: 20 dramas per page. */
+.pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin:32px 0 8px}
+.page-btn{min-width:40px;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font-size:14px;cursor:pointer}
+.page-btn:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.page-btn.is-current{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700;cursor:default}
+.page-btn:disabled{opacity:.4;cursor:default}
+.page-gap{color:var(--muted);padding:0 2px}
+.page-info{width:100%;text-align:center;font-size:13px;color:var(--muted)}
