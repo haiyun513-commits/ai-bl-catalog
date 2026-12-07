@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<script src="theme.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>追更日历 · AI BL 韩欧目录</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./">🎬 <span>AI BL 韩欧目录</span></a>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换日夜模式">🌙 夜间</button>
+      <a class="navlink" href="./">← 返回目录</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap cal-shell">
+  <p class="eyebrow">UPDATE CALENDAR</p>
+  <h1 class="cal-h1">追更日历 <span>📅</span></h1>
+  <p class="hint" id="cal-checked"></p>
+
+  <div class="cal-toolbar">
+    <button type="button" class="page-btn" id="cal-prev" aria-label="上个月">‹</button>
+    <h2 id="cal-title" aria-live="polite"></h2>
+    <button type="button" class="page-btn" id="cal-next" aria-label="下个月">›</button>
+    <button type="button" class="page-btn" id="cal-today">本月</button>
+  </div>
+  <div class="cal-legend">
+    <span><i class="dot dot-next"></i>预计更新（官方档期）</span>
+    <span><i class="dot dot-guess"></i>预计更新（按节奏推算）</span>
+    <span><i class="dot dot-done"></i>已更新</span>
+  </div>
+
+  <div id="cal-grid" class="cal-grid" role="grid" aria-label="月历"></div>
+
+  <section class="cal-agenda">
+    <h2>本月日程</h2>
+    <ol id="cal-agenda"></ol>
+    <p id="cal-agenda-empty" class="message" hidden>这个月还没有已知的更新日期。</p>
+  </section>
+
+  <section class="cal-lists">
+    <h2>追更清单</h2>
+    <div id="cal-lists"></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>预计日期来自官方公告或按最近几集的间隔推算，以官方频道为准。</p>
+</footer>
+<script src="calendar.js"></script>
+</body>
+</html>

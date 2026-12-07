@@ -73,6 +73,29 @@ function ratingBlock(item) {
   return box;
 }
 
+// Update status from the calendar data, with a link to the calendar month.
+function scheduleBlock(sc) {
+  const box = el('section', 'drama-sched');
+  box.setAttribute('aria-label', '追更信息');
+  const rows = [
+    ['追更状态', sc.status && sc.status !== '未知' ? sc.status : '待查'],
+    ['更新档期', sc.rule ? sc.rule.label : (sc.schedule_type && sc.schedule_type !== '未知' ? sc.schedule_type : null)],
+    ['上次更新', sc.last_ep_date],
+    ['下次预计', sc.next_expected],
+  ];
+  rows.forEach(([k, v]) => { if (v) { const p = el('p'); p.append(el('strong', '', k + '：'), v); box.append(p); } });
+  const month = (sc.next_expected || sc.last_ep_date || '').slice(0, 7);
+  const a = el('a', 'navlink', '📅 在追更日历里看');
+  a.href = 'calendar.html' + (month ? '?m=' + month : '');
+  box.append(a);
+  if (sc.schedule_detail) {
+    const d = el('details');
+    d.append(el('summary', '', '核查说明'), el('p', '', sc.schedule_detail));
+    box.append(d);
+  }
+  return box;
+}
+
 async function boot() {
   const id = new URLSearchParams(location.search).get('id');
   const res = await fetch('data.json', { cache: 'no-store' });
@@ -125,6 +148,9 @@ async function boot() {
   }
 
   if (item.description) panel.append(el('p', 'drama-desc', item.description));
+  const sched = await fetch('schedule.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null);
+  const sc = sched && (sched.items || []).find(x => String(x.id) === String(item.id));
+  if (sc) panel.append(scheduleBlock(sc));
   if (item.bili) panel.append(el('p', 'card-meta', '中文版：' + item.bili));
 
   const links = el('div', 'card-links links');
