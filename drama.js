@@ -151,6 +151,13 @@ async function boot() {
   const sched = await fetch('schedule.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null);
   const sc = sched && (sched.items || []).find(x => String(x.id) === String(item.id));
   if (sc) panel.append(scheduleBlock(sc));
+  const rk = await fetch('ranking.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null);
+  const hot = rk && (rk.board || []).find(x => String(x.id) === String(item.id));
+  if (hot) {
+    const a = el('a', 'navlink rank-badge', `🔥 热度榜第 ${hot.rank} 名 · ${hot.total} 热度`);
+    a.href = 'rank.html';
+    panel.insertBefore(a, panel.querySelector('.rating-box'));
+  }
   if (item.bili) panel.append(el('p', 'card-meta', '中文版：' + item.bili));
 
   const links = el('div', 'card-links links');
