@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "site": {
     "name": "AI BL 韩欧目录",
     "tagline": "韩国与欧洲人工智能男男短剧第一版",
@@ -1403,7 +1403,8 @@
       ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=UQf7NRcOi_0",
-        "CLIFF": "https://watchcliff.com/zh-Hans/work/work-5guuvs"
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/work-5guuvs",
+        "作者动态": "https://x.com/rimo_mov"
       },
       "image": "covers/52-erosion-2.jpg",
       "thumbnail": "covers/52-erosion-2.jpg",
@@ -1760,7 +1761,8 @@
       ],
       "links": {
         "正片入口": "https://www.youtube.com/@rimomov",
-        "CLIFF": "https://watchcliff.com/zh-Hans/work/no-way-out"
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/no-way-out",
+        "作者动态": "https://x.com/rimo_mov"
       },
       "image": "covers/87-no-way-out.jpg",
       "thumbnail": "covers/87-no-way-out.jpg",
@@ -3316,14 +3318,17 @@
       "date": null,
       "status": "",
       "region": "待查",
-      "studio": "",
+      "studio": "STUDIO_MOSOU",
       "eps": "1 集",
       "rating": "",
       "rating_num": null,
       "description": "",
       "tags": [],
       "genres": [],
-      "links": {},
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=iKFlMSk4Rjo",
+        "作者动态": "https://x.com/studio_mosou"
+      },
       "image": "covers/53-i-transmigrated-into-a-bl-novel-and-the-.jpg",
       "thumbnail": "covers/53-i-transmigrated-into-a-bl-novel-and-the-.jpg",
       "bili": "",
@@ -3335,7 +3340,7 @@
       "platforms": [
         "CLIFF"
       ],
-      "research_note": "据CLIFF首页「最新集数」：EP.01于2026-12-08凌晨刚上线。缺：制作方、地区（剧名为中文，制作方待核）。海报为EP.01剧集图，非正式海报。"
+      "research_note": "据CLIFF首页「最新集数」：EP.01于2026-12-08凌晨刚上线。缺：制作方、地区（剧名为中文，制作方待核）。海报为EP.01剧集图，非正式海报。 制作方据CLIFF作品页 https://watchcliff.com/zh-Hans/work/studio-mosou ；正片入口为STUDIO_MOSOU官方频道EP.01；作者动态据官方YouTube频道链接栏（啵啵 2026-12-08 X巡逻交件，欧珩核对。）"
     },
     {
       "id": 54,
@@ -5053,6 +5058,341 @@
         "Generated Worlds"
       ],
       "research_note": "中文名直译对应Ninety Days Under Oath(Narto Drama):主角Ethan(律所调查员、地下拳手Wolf,余生三个月)与暗恋多年的男上司。同一故事在GeneratedWorlds作Terms of Attraction (BL):律师Alexander Sterling余生九十天、调查员Ethan暗恋其三年,第61集标题含Wolf与Ethan,确认两名为同剧不同译名/版本;68集来自GeneratedWorlds条目(1 of 68)。谁患绝症两版说法相反、制作方标注No Exit Studios与Serenade Films不一致,故studio留空并在此注明冲突。"
+    },
+    {
+      "id": 166,
+      "title": "鬼怪书院来了个光棍鬼 도깨비서원에 몽달귀신이 왔다",
+      "title_zh": "鬼怪书院来了个光棍鬼",
+      "title_en": "",
+      "title_orig": "도깨비서원에 몽달귀신이 왔다",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "이오디 스튜디오",
+      "eps": "已出 1 集（总集数未核实）",
+      "rating": "",
+      "rating_num": null,
+      "description": "光棍鬼初入月影鬼怪书院，第一天就被一群帅气鬼怪的刁钻问题问得晕头转向。",
+      "tags": [
+        "鬼怪",
+        "鬼魂",
+        "一受多攻",
+        "美人攻"
+      ],
+      "genres": [
+        "奇幻",
+        "校园",
+        "喜剧"
+      ],
+      "aired": "2026-12-08",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=dtbxHN1ZVyk",
+        "作者动态": "https://x.com/edge_ofdreams"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 266,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。EP.01于2026-12-08上线（官方X帖+YouTube）。类型据官方「학원 로맨스」#FantasyBL #RomanticComedy；标签据视频简介 #다공일수 #미인공。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 167,
+      "title": "OFF TARGET",
+      "title_zh": "OFF TARGET",
+      "title_en": "OFF TARGET",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "STUDIO GG",
+      "eps": "已出 1 集（总集数未核实）",
+      "rating": "",
+      "rating_num": null,
+      "description": "他通过恋人认识了对方的双胞胎弟弟，同一张脸、不同的眼神，三个人的关系开始错位。",
+      "tags": [
+        "双胞胎",
+        "三角关系"
+      ],
+      "genres": [],
+      "aired": "2026-12-06",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=GqcklU1fx30",
+        "作者动态": "https://x.com/ggggmp4"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 267,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "官方只有英文名。EP.01于2026-12-06（上海/首尔时间）上线。X帖链接预览曾显示「PARALLAX EP.01」，现YouTube标题为OFF TARGET，可能改过名。类型官方未写。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 168,
+      "title": "再见面的理由 A Reason to Meet Again",
+      "title_zh": "再见面的理由",
+      "title_en": "A Reason to Meet Again",
+      "title_orig": "다시 만날 이유",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "HOWII STUDIO（호위스튜디오）",
+      "eps": "已出 1 集（总集数未核实）",
+      "rating": "",
+      "rating_num": null,
+      "description": "明星律师醉后吻了初次见面的男人，酒醒之后，他有了再见对方的理由。",
+      "tags": [
+        "酒后吻",
+        "律师"
+      ],
+      "genres": [],
+      "aired": "2026-12-05",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=3fCeNsNW53k",
+        "作者动态": "https://x.com/howii_studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 268,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。EP.01于2026-12-05首播（YouTube）。视频简介写每周至少更新一集。类型官方未写。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 169,
+      "title": "深红之翼 Crimson Wings",
+      "title_zh": "深红之翼",
+      "title_en": "Crimson Wings",
+      "title_orig": "크림슨 윙스",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Sweetie BLover",
+      "eps": "已出 1 集（总集数未核实）",
+      "rating": "",
+      "rating_num": null,
+      "description": "一个总在身边出现的神秘男人，两个人的命运在深红羽翼下纠缠到一起。",
+      "tags": [],
+      "genres": [
+        "悬疑"
+      ],
+      "aired": "2026-12-07",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=nKiwAld5qAs",
+        "作者动态": "https://x.com/SweetieBLover"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 269,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。EP.01于2026-12-07上线。类型据官方频道「Mystery BL drama」「미스터리, 심리 스릴러」。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 170,
+      "title": "疏导只是借口 가이딩은 핑계일 뿐",
+      "title_zh": "疏导只是借口",
+      "title_en": "",
+      "title_orig": "가이딩은 핑계일 뿐",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "자급자족 취향과다",
+      "eps": "竖屏短剧，已出 9 集（总集数未核实）",
+      "rating": "",
+      "rating_num": null,
+      "description": "濒临暴走的时候，能让他平静下来的向导只有那一个人。全剧是竖屏短片。",
+      "tags": [
+        "向导哨兵"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@toomuchtaste_bl/shorts",
+        "作者动态": "https://x.com/TooMuchTaste_BL"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 270,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。只在YouTube Shorts更新，频道列表已到EP.09；X上EP.07发于2026-12-06。首播日期查不到。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 171,
+      "title": "一脉相通 One Pulse Between Us",
+      "title_zh": "一脉相通",
+      "title_en": "One Pulse Between Us",
+      "title_orig": "일맥상통",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "EPRIS STUDIO",
+      "eps": "未公布（首播先出第 1～2 集）",
+      "rating": "",
+      "rating_num": null,
+      "description": "前来毒杀国王的御医，国王的脉搏却只在他手下加快。",
+      "tags": [
+        "宫廷",
+        "御医"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@epris_bl",
+        "作者动态": "https://x.com/epris_bl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 271,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。官方预告标「사극 BL」，第1～2集定于2026-12-13 21:00 KST首播。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 172,
+      "title": "我尊敬的X 존경하는 나의 X",
+      "title_zh": "我尊敬的X",
+      "title_en": "",
+      "title_orig": "존경하는 나의 X",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "크럼블 스튜디오",
+      "eps": "已出 2 集（总集数未核实）",
+      "rating": "",
+      "rating_num": null,
+      "description": "四年前被英国首相甩掉的前男友，以在野党党首的身份回到了议会。",
+      "tags": [
+        "前任重逢",
+        "对手",
+        "政坛"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@crumble_bl",
+        "作者动态": "https://x.com/earlgrey_pd"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 272,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。第2集于2026-12-06宣布上线；首播日期查不到。简介据官方Shorts标题「4년 전 버린 전 남친이 야당 당수로 돌아왔다」；「对手」对应官方「혐관」。类型官方未写。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 173,
+      "title": "从那天起 그날부터",
+      "title_zh": "从那天起",
+      "title_en": "",
+      "title_orig": "그날부터",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Lalidola",
+      "eps": "已出 1 集（竖屏，总集数未核实）",
+      "rating": "",
+      "rating_num": null,
+      "description": "心动的第一次见面，青涩的青春恋爱。",
+      "tags": [],
+      "genres": [],
+      "aired": "2026-12-07",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=Lsa2kKTirNI",
+        "作者动态": "https://x.com/Lalidola_studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 273,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。EP 1于2026-12-07（上海/首尔时间）上线，竖屏短片；官方信息很少，类型官方未写。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
+    },
+    {
+      "id": 174,
+      "title": "Layover",
+      "title_zh": "Layover",
+      "title_en": "Layover",
+      "title_orig": "",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "Quiet Hours Studio",
+      "eps": "未公布",
+      "rating": "",
+      "rating_num": null,
+      "description": "把生活排得满满、好让自己什么都不必感受的男人，被一场暴风雨困住。",
+      "tags": [
+        "重逢",
+        "只剩一张床"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@QuietHoursOriginals",
+        "作者动态": "https://x.com/QuietHoursStud"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 274,
+      "added_at": "2026-12-08T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "官方只有英文名，写「new AI Korean BL ... Coming soon」。频道目前只有角色和预告短片。标签据官方短片标题「He left 7 years ago」「One room left. One bed.」。 海报待补。啵啵 2026-12-08 X巡逻交件，欧珩核对。"
     }
   ]
 }
