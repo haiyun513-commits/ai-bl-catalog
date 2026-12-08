@@ -13,13 +13,13 @@
       "title_en": "Corrosion",
       "title_orig": "침식",
       "date": null,
-      "status": "混合",
+      "status": "完结",
       "region": "韩国",
       "studio": "RIMO / RIMOmov",
-      "eps": "第一季 7 集；第二季进行中",
+      "eps": "第一季 7 集",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
-      "description": "向导与哨兵设定。死刑哨兵 RED 与向导权泰夏被迫相处，互相看不顺眼又越缠越紧。",
+      "description": "向导与哨兵设定。死刑哨兵 RED 与向导权泰河被迫相处，互相看不顺眼又越缠越紧。",
       "tags": [
         "向导哨兵",
         "对手",
@@ -53,10 +53,10 @@
       "title_en": "Love, Source Unknown",
       "title_orig": "출처 미상의 사랑",
       "date": null,
-      "status": "完结",
+      "status": "连载",
       "region": "韩国",
       "studio": "XEFTLAS",
-      "eps": "第一季 7 集",
+      "eps": "第一季已更新 7 集",
       "rating": "⭐ 观众评分：3.5/5",
       "rating_num": 3.5,
       "description": "记忆可以买卖的世界。韩道一移植记忆后，不断看见陌生人车伊丹的脸，随后在现实里遇见他。",
@@ -1384,21 +1384,25 @@
       "title_en": "Erosion 2",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "RIMO",
       "eps": "4 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "哨兵 RED 逃离异能管理局半年后。两个人都知道，靠近彼此只会把对方拖进危险。",
       "tags": [
         "救赎",
         "向导宇宙",
         "狡黠攻",
         "能干受"
       ],
-      "genres": [],
+      "genres": [
+        "奇幻",
+        "动作"
+      ],
       "links": {
+        "正片入口": "https://www.youtube.com/watch?v=UQf7NRcOi_0",
         "CLIFF": "https://watchcliff.com/zh-Hans/work/work-5guuvs"
       },
       "image": "covers/52-erosion-2.jpg",
@@ -2101,11 +2105,19 @@
       "eps": "8 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "为查清父亲遇害的真相，他潜进黑帮的夜总会，却和两个男人纠缠不清。",
+      "tags": [
+        "三角关系",
+        "复仇",
+        "黑帮"
+      ],
+      "genres": [
+        "犯罪",
+        "悬疑"
+      ],
       "links": {
-        "正片入口": "https://www.youtube.com/watch?v=fzQ0VxwaCqs"
+        "正片入口": "https://www.youtube.com/watch?v=3ARSuibB4Xg",
+        "NovelaPlay": "https://novelaplay.app/s/6acf11c0ff9da4477bd74a2d?episodeId=6acf44baff9da4477be44b7b"
       },
       "image": "covers/98-my-hamlet.jpg",
       "thumbnail": "covers/98-my-hamlet.jpg",
@@ -2159,16 +2171,26 @@
       "title_en": "Chimhyang: Scent of the Needle",
       "title_orig": "침향",
       "date": null,
-      "status": "",
+      "status": "完结",
       "region": "韩国",
       "studio": "Late Blue Night",
-      "eps": "",
+      "eps": "第一季 8 集；第二季 8 集（FOD 版）",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "朝鲜时代，隐居多年的贵族少爷遇上为他裁衣的针线匠，不知对方藏着秘密。",
+      "tags": [
+        "身份差",
+        "裁缝",
+        "身世秘密"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "links": {
+        "正片入口": "https://www.heavenly.tv/detail/1189/침향-시즌2",
+        "FOD 第一季": "https://fod.fujitv.co.jp/title/817h",
+        "FOD 第二季": "https://fod.fujitv.co.jp/title/30ng"
+      },
       "image": "covers/100-chimhyang-scent-of-the-needle.jpg",
       "thumbnail": "covers/100-chimhyang-scent-of-the-needle.jpg",
       "bili": "",
