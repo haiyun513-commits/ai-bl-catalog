@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-08",
- "source_note": "综合指数，非任何平台官方榜。YouTube 播放量为 2026-12-08 上午官方代表视频（预告>EP.1>整合本）快照；CLIFF 名次为 2026-12-08 00:41 快照；MDL 为 2026-12-08 抓取。",
+ "source_note": "综合指数，非任何平台官方榜。YouTube 播放量为 2026-12-08 上午官方代表视频（预告>EP.1>整合本）快照；CLIFF 名次为 2026-12-08 00:41 快照；MDL 为 2026-12-08 抓取。 侵蚀、侵蚀2 播放量为当日补采，页面万位取整显示。",
  "recipe": "总分 = YouTube分 + CLIFF分 + MDL分。YouTube分 = round(10×log10(官方代表视频播放量))；CLIFF分 = 今日榜(11-名次) + 周榜(11-名次)，未进前十记 0；MDL分 = round(评分×评分人数/100, 1)，无评分记 0。",
  "board": [
   {
@@ -18,6 +18,20 @@
   },
   {
    "rank": 2,
+   "id": 52,
+   "title_zh": "侵蚀2",
+   "total": 74,
+   "youtube_views": 290000,
+   "youtube_video": null,
+   "youtube_score": 55,
+   "cliff_daily": 1,
+   "cliff_weekly": 2,
+   "cliff_score": 19,
+   "mdl": null,
+   "note": "YouTube 播放量为页面万位取整显示（26万/29万），2026-12-08 补采"
+  },
+  {
+   "rank": 3,
    "id": 20,
    "title_zh": "虚张声势",
    "total": 64,
@@ -30,7 +44,21 @@
    "mdl": null
   },
   {
-   "rank": 3,
+   "rank": 4,
+   "id": 1,
+   "title_zh": "侵蚀",
+   "total": 63,
+   "youtube_views": 260000,
+   "youtube_video": null,
+   "youtube_score": 54,
+   "cliff_daily": 6,
+   "cliff_weekly": 7,
+   "cliff_score": 9,
+   "mdl": null,
+   "note": "YouTube 播放量为页面万位取整显示（26万/29万），2026-12-08 补采"
+  },
+  {
+   "rank": 5,
    "id": 98,
    "title_zh": "我的哈姆雷特",
    "total": 60,
@@ -43,7 +71,7 @@
    "mdl": null
   },
   {
-   "rank": 4,
+   "rank": 6,
    "id": 28,
    "title_zh": "刹车一号",
    "total": 59,
@@ -56,7 +84,7 @@
    "mdl": null
   },
   {
-   "rank": 5,
+   "rank": 7,
    "id": 161,
    "title_zh": "迷失在那不勒斯",
    "total": 59,
@@ -69,7 +97,7 @@
    "mdl": null
   },
   {
-   "rank": 6,
+   "rank": 8,
    "id": 100,
    "title_zh": "沉香",
    "total": 59,
@@ -82,7 +110,7 @@
    "mdl": null
   },
   {
-   "rank": 7,
+   "rank": 9,
    "id": 11,
    "title_zh": "收留了个大个子",
    "total": 56,
@@ -95,7 +123,7 @@
    "mdl": null
   },
   {
-   "rank": 8,
+   "rank": 10,
    "id": 32,
    "title_zh": "这是我",
    "total": 56,
@@ -108,7 +136,7 @@
    "mdl": null
   },
   {
-   "rank": 9,
+   "rank": 11,
    "id": 108,
    "title_zh": "依然",
    "total": 55,
@@ -121,7 +149,7 @@
    "mdl": null
   },
   {
-   "rank": 10,
+   "rank": 12,
    "id": 2,
    "title_zh": "来源不明的爱",
    "total": 54,
@@ -134,7 +162,7 @@
    "mdl": null
   },
   {
-   "rank": 11,
+   "rank": 13,
    "id": 102,
    "title_zh": "破碎玩具",
    "total": 54,
@@ -147,7 +175,7 @@
    "mdl": null
   },
   {
-   "rank": 12,
+   "rank": 14,
    "id": 111,
    "title_zh": "导火线",
    "total": 54,
@@ -160,7 +188,7 @@
    "mdl": null
   },
   {
-   "rank": 13,
+   "rank": 15,
    "id": 133,
    "title_zh": "深海",
    "total": 53,
@@ -173,7 +201,7 @@
    "mdl": null
   },
   {
-   "rank": 14,
+   "rank": 16,
    "id": 90,
    "title_zh": "UNFINISHED",
    "total": 53,
@@ -186,7 +214,7 @@
    "mdl": null
   },
   {
-   "rank": 15,
+   "rank": 17,
    "id": 112,
    "title_zh": "温暖的笼子",
    "total": 53,
@@ -199,7 +227,7 @@
    "mdl": null
   },
   {
-   "rank": 16,
+   "rank": 18,
    "id": 101,
    "title_zh": "出水",
    "total": 52.1,
@@ -216,7 +244,7 @@
    }
   },
   {
-   "rank": 17,
+   "rank": 19,
    "id": 128,
    "title_zh": "最后一次登机广播",
    "total": 52,
@@ -229,7 +257,7 @@
    "mdl": null
   },
   {
-   "rank": 18,
+   "rank": 20,
    "id": 103,
    "title_zh": "朋友以上",
    "total": 52,
@@ -242,7 +270,7 @@
    "mdl": null
   },
   {
-   "rank": 19,
+   "rank": 21,
    "id": 113,
    "title_zh": "吸入我",
    "total": 52,
@@ -255,7 +283,7 @@
    "mdl": null
   },
   {
-   "rank": 20,
+   "rank": 22,
    "id": 135,
    "title_zh": "朋友之间",
    "total": 51,
@@ -268,7 +296,7 @@
    "mdl": null
   },
   {
-   "rank": 21,
+   "rank": 23,
    "id": 141,
    "title_zh": "303房间",
    "total": 51,
@@ -281,7 +309,7 @@
    "mdl": null
   },
   {
-   "rank": 22,
+   "rank": 24,
    "id": 153,
    "title_zh": "Ash and Gold",
    "total": 51,
@@ -294,7 +322,7 @@
    "mdl": null
   },
   {
-   "rank": 23,
+   "rank": 25,
    "id": 127,
    "title_zh": "渴症",
    "total": 51,
@@ -307,7 +335,7 @@
    "mdl": null
   },
   {
-   "rank": 24,
+   "rank": 26,
    "id": 134,
    "title_zh": "逗你玩呢",
    "total": 49,
@@ -320,7 +348,7 @@
    "mdl": null
   },
   {
-   "rank": 25,
+   "rank": 27,
    "id": 94,
    "title_zh": "My Lovable Boy",
    "total": 49,
@@ -333,7 +361,7 @@
    "mdl": null
   },
   {
-   "rank": 26,
+   "rank": 28,
    "id": 97,
    "title_zh": "泪之日",
    "total": 49,
@@ -346,7 +374,7 @@
    "mdl": null
   },
   {
-   "rank": 27,
+   "rank": 29,
    "id": 99,
    "title_zh": "光停留的地方",
    "total": 49,
@@ -359,7 +387,7 @@
    "mdl": null
   },
   {
-   "rank": 28,
+   "rank": 30,
    "id": 122,
    "title_zh": "绿色夜曲",
    "total": 49,
@@ -372,7 +400,7 @@
    "mdl": null
   },
   {
-   "rank": 29,
+   "rank": 31,
    "id": 109,
    "title_zh": "限时皇太子的执念",
    "total": 48,
@@ -385,7 +413,7 @@
    "mdl": null
   },
   {
-   "rank": 30,
+   "rank": 32,
    "id": 92,
    "title_zh": "驯服",
    "total": 47,
@@ -398,7 +426,7 @@
    "mdl": null
   },
   {
-   "rank": 31,
+   "rank": 33,
    "id": 139,
    "title_zh": "另一半",
    "total": 46,
@@ -411,7 +439,7 @@
    "mdl": null
   },
   {
-   "rank": 32,
+   "rank": 34,
    "id": 110,
    "title_zh": "反抗",
    "total": 46,
@@ -424,7 +452,7 @@
    "mdl": null
   },
   {
-   "rank": 33,
+   "rank": 35,
    "id": 115,
    "title_zh": "不合格监护人",
    "total": 45,
@@ -437,7 +465,7 @@
    "mdl": null
   },
   {
-   "rank": 34,
+   "rank": 36,
    "id": 96,
    "title_zh": "那年夏天的记忆",
    "total": 44,
@@ -450,7 +478,7 @@
    "mdl": null
   },
   {
-   "rank": 35,
+   "rank": 37,
    "id": 91,
    "title_zh": "KISS YOUR JOKER",
    "total": 42,
@@ -463,20 +491,7 @@
    "mdl": null
   },
   {
-   "rank": 36,
-   "id": 52,
-   "title_zh": "侵蚀2",
-   "total": 19,
-   "youtube_views": null,
-   "youtube_video": null,
-   "youtube_score": 0,
-   "cliff_daily": 1,
-   "cliff_weekly": 2,
-   "cliff_score": 19,
-   "mdl": null
-  },
-  {
-   "rank": 37,
+   "rank": 38,
    "id": 87,
    "title_zh": "NO WAY OUT",
    "total": 16,
@@ -489,7 +504,7 @@
    "mdl": null
   },
   {
-   "rank": 38,
+   "rank": 39,
    "id": 82,
    "title_zh": "亚当x夏娃",
    "total": 12,
@@ -502,7 +517,7 @@
    "mdl": null
   },
   {
-   "rank": 39,
+   "rank": 40,
    "id": 116,
    "title_zh": "迟来的春天",
    "total": 9.4,
@@ -517,19 +532,6 @@
     "votes": 141,
     "points": 9.4
    }
-  },
-  {
-   "rank": 40,
-   "id": 1,
-   "title_zh": "侵蚀",
-   "total": 9,
-   "youtube_views": null,
-   "youtube_video": null,
-   "youtube_score": 0,
-   "cliff_daily": 6,
-   "cliff_weekly": 7,
-   "cliff_score": 9,
-   "mdl": null
   },
   {
    "rank": 41,
