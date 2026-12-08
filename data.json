@@ -33,8 +33,8 @@
         "正片入口": "https://www.youtube.com/@rimomov",
         "作者动态": "https://x.com/rimo_mov"
       },
-      "image": "covers/01-corrosion.jpg",
-      "thumbnail": "covers/01-corrosion.jpg",
+      "image": "covers/01-corrosion-poster.jpg",
+      "thumbnail": "covers/01-corrosion-poster.jpg",
       "bili": "未找到官方中文版；YouTube 有多语字幕（以频道为准）",
       "pin": true,
       "sort": 1,
@@ -410,8 +410,8 @@
       "links": {
         "正片入口": "https://www.youtube.com/@watchcliff.official"
       },
-      "image": "covers/20-call_my_bluff.jpg",
-      "thumbnail": "covers/20-call_my_bluff.jpg",
+      "image": "covers/20-call_my_bluff-poster.jpg",
+      "thumbnail": "covers/20-call_my_bluff-poster.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 20,
@@ -448,8 +448,8 @@
         "正片入口": "https://www.youtube.com/@watchcliff.official",
         "CLIFF": "https://watchcliff.com/zh-Hans/work/out-of-line"
       },
-      "image": "covers/21-out_of_line.jpg",
-      "thumbnail": "covers/21-out_of_line.jpg",
+      "image": "covers/21-out_of_line-poster.jpg",
+      "thumbnail": "covers/21-out_of_line-poster.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 21,
@@ -828,8 +828,8 @@
         "正片入口": "https://www.youtube.com/@lulalula_bl",
         "CLIFF": "https://watchcliff.com/zh-Hans/work/it-s-me"
       },
-      "image": "covers/32-it_s_me.jpg",
-      "thumbnail": "covers/32-it_s_me.jpg",
+      "image": "covers/32-it_s_me-poster.jpg",
+      "thumbnail": "covers/32-it_s_me-poster.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 32,
@@ -1204,8 +1204,8 @@
       "links": {
         "正片入口": "https://www.youtube.com/@halflight.studio.k"
       },
-      "image": "covers/44-until_you_wake.jpg",
-      "thumbnail": "covers/44-until_you_wake.jpg",
+      "image": "covers/44-until_you_wake-poster.jpg",
+      "thumbnail": "covers/44-until_you_wake-poster.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 44,
@@ -1236,8 +1236,8 @@
       "links": {
         "正片入口": "https://www.youtube.com/@drama.pyotail"
       },
-      "image": "covers/45-yeobaek.jpg",
-      "thumbnail": "covers/45-yeobaek.jpg",
+      "image": "covers/45-yeobaek-poster.jpg",
+      "thumbnail": "covers/45-yeobaek-poster.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 45,
@@ -1269,8 +1269,8 @@
       "links": {
         "正片入口": "https://www.youtube.com/@lobecat_studio"
       },
-      "image": "covers/46-the_savior_boy.jpg",
-      "thumbnail": "covers/46-the_savior_boy.jpg",
+      "image": "covers/46-the_savior_boy-poster.jpg",
+      "thumbnail": "covers/46-the_savior_boy-poster.jpg",
       "bili": "未核实",
       "pin": false,
       "sort": 46,
