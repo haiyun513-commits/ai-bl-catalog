@@ -918,13 +918,16 @@
     {
       "id": 87,
       "title_zh": "NO WAY OUT",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "",
+      "schedule_detail": "官方简介标注每周四在YouTube/CLIFF更新，但作者发过改期公告（原定周四改为短特别篇），实际以作者公告为准；下集日期未确认",
       "last_ep_date": "",
       "next_expected": "",
       "evidence": [
-        "https://watchcliff.com/en/creator/rimo"
+        "https://watchcliff.com/en/creator/rimo",
+        "https://www.youtube.com/@rimomov",
+        "https://watchcliff.com/zh-Hans/work/no-way-out",
+        "https://x.com/rimo_mov/status/2127739475715633413"
       ]
     },
     {
@@ -1132,7 +1135,9 @@
       "next_expected": "",
       "evidence": [
         "https://www.animeproject.com/1214793/",
-        "https://outoons.com/blog/best-ai-bl-dramas"
+        "https://outoons.com/blog/best-ai-bl-dramas",
+        "https://www.youtube.com/watch?v=M4H_9xi0IpA",
+        "https://www.youtube.com/watch?v=7M8zqu7fy3Q"
       ]
     },
     {
@@ -1501,12 +1506,14 @@
       "title_zh": "深海",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "BLueLight已公开EP.01-EP.02（官方角色访谈视频注明EP.01-02公开中），未见完结标注",
+      "schedule_detail": "BLueLight官方频道已公开EP.01-EP.04（2026-12-08核），未见完结标注",
       "last_ep_date": "",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=gEjl9d-LDu8",
-        "https://www.youtube.com/watch?v=2ItjXTK1Ass"
+        "https://www.youtube.com/watch?v=2ItjXTK1Ass",
+        "https://www.youtube.com/watch?v=ShE902l86Ho",
+        "https://www.youtube.com/@Rest_in_BLueLight"
       ]
     },
     {

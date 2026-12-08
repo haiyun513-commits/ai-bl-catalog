@@ -1742,19 +1742,26 @@
       "title_en": "",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "RIMO",
-      "eps": "5 集",
+      "eps": "已更新 5 集，另有 1 集特别篇",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "韩宰熙为接近心理学教授李泰新考进研究生院，一段危险的迷恋在大学实验室里展开。",
       "tags": [
         "强气受",
         "年上受"
       ],
-      "genres": [],
-      "links": {},
+      "genres": [
+        "校园",
+        "惊悚",
+        "喜剧"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@rimomov",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/no-way-out"
+      },
       "image": "covers/87-no-way-out.jpg",
       "thumbnail": "covers/87-no-way-out.jpg",
       "bili": "",
@@ -2314,16 +2321,22 @@
       "title_en": "STILL",
       "title_orig": "스틸",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
-      "studio": "",
-      "eps": "",
+      "studio": "ONGI",
+      "eps": "已更新 3 集",
       "rating": "",
       "rating_num": null,
       "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "tags": [
+        "向导宇宙"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@dusk6pm"
+      },
       "image": "covers/108-still.jpg",
       "thumbnail": "covers/108-still.jpg",
       "bili": "",
@@ -2380,14 +2393,15 @@
       "status": "",
       "region": "韩国",
       "studio": "MUTUT",
-      "eps": "",
+      "eps": "已更新 6 集",
       "rating": "",
       "rating_num": null,
       "description": "",
       "tags": [],
       "genres": [],
       "links": {
-        "正片入口": "https://www.youtube.com/watch?v=_sHNQz1MkiY"
+        "正片入口": "https://www.youtube.com/watch?v=_J_gxTbxv8Y",
+        "Postype": "https://www.postype.com/en/@mutut-studio"
       },
       "image": "covers/111-fuse.jpg",
       "thumbnail": "covers/111-fuse.jpg",
@@ -2693,13 +2707,13 @@
       "title_en": "DEEP SEA",
       "title_orig": "심해",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "BLueLight",
-      "eps": "",
+      "eps": "已更新 4 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "Taeju 想守住距离，Suan 却越来越坦然面对自己的心意，两人的关系在越界边缘摇晃。",
       "tags": [],
       "genres": [],
       "links": {
@@ -3196,14 +3210,16 @@
       "eps": "6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "那不勒斯的黑帮世界里，习惯低调自保的 Dante，遇见试图靠权力获得安全感的 Nico。",
       "tags": [
         "黑手党",
         "那不勒斯",
         "意大利",
         "救赎"
       ],
-      "genres": [],
+      "genres": [
+        "犯罪"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=OJtBfmnOcNo"
       },
@@ -4052,16 +4068,22 @@
       "title_en": "Broken Toy",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "完结",
       "region": "待查",
       "studio": "Yoryn Author",
       "eps": "12 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
+      "description": "钢琴家 Yuan Xiu 渐渐成了 Leo Din 危险世界的中心，迷恋一步步走向失控。",
+      "tags": [
+        "钢琴家",
+        "执念",
+        "权力拉扯"
+      ],
       "genres": [],
-      "links": {},
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=M4H_9xi0IpA"
+      },
       "image": "covers/102-broken-toy.jpg",
       "thumbnail": "covers/102-broken-toy.jpg",
       "bili": "",
