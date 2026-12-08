@@ -324,18 +324,19 @@
       "title_zh": "降档",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 EP.01 简介明示隔周周日 21:00 KST 更新，Chapter 1 共 8 集、另有 Chapter 2；已出 EP.01 2026-10-25、EP.02 11-08、EP.03 11-22 与隔周节奏吻合。按节奏 EP.04 应在 12-06，但截至核查目录站仍列 EP.03 为最新、EP.04 日期 TBC，未确认上线，故 next_expected 留空待核",
+      "schedule_detail": "官方社区帖（约2026-12-04发布，已编辑）宣布延期：EP.04 Layover 改为 2026-12-25 20:00 KST 上线，此后改为隔周周五 20:00 KST；另 12-18 20:00 KST 上线 EP.01-EP.03 合集。原隔周周日 21:00 KST 档期已作废。EP.01 2026-10-25、EP.02 11-08、EP.03 11-22，EP.04 截至 2026-12-08 早仍未上线。",
       "last_ep_date": "2026-11-22",
-      "next_expected": "",
+      "next_expected": "2026-12-25",
       "evidence": [
-        "https://www.youtube.com/watch?v=OPyyvQhvo0A",
+        "https://www.youtube.com/@yoeejoo/videos",
+        "https://www.youtube.com/watch?v=zCNLRdI_ioA",
         "https://blglflix.com/titles/level-off/"
       ],
       "rule": {
         "type": "interval",
         "every": 14,
-        "from": "2026-10-25",
-        "label": "隔周周日 21:00 KST"
+        "from": "2026-12-25",
+        "label": "隔周周五 20:00 KST（12 月 25 日起）"
       }
     },
     {
@@ -460,14 +461,21 @@
       "id": 45,
       "title_zh": "余白",
       "status": "连载",
-      "schedule_type": "未知",
-      "schedule_detail": "",
-      "last_ep_date": "",
-      "next_expected": "",
+      "schedule_type": "节奏推算",
+      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03（周四）；官方 EP.04 简介与社区帖只写“每周四更新”，未点名 EP.05 或 12 月 10 日，故下一集 2026-12-10 为按周四节奏推算，非官方点名日期。另注意：CLIFF 与 NovelaPlay 同步周四更新。",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "2026-12-10",
       "evidence": [
-        "https://aimoviectrl.com/series/yeobaeg/s1e1/",
-        "https://blglflix.com/news/ongoing-bl-series/"
-      ]
+        "https://www.youtube.com/@drama.pyotail/videos",
+        "https://www.youtube.com/watch?v=raPt4tB9f7E",
+        "https://www.youtube.com/watch?v=O-ITEQBQJVU",
+        "https://aimoviectrl.com/series/yeobaeg/s1e1/"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 4,
+        "label": "每周四"
+      }
     },
     {
       "id": 46,
