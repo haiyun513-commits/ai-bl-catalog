@@ -1,0 +1,69 @@
+'use strict';
+// Hot ranking page built from ranking.json (board) and data.json (titles, posters).
+const $ = s => document.querySelector(s);
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+const dramaUrl = id => 'drama.html?' + new URLSearchParams({ id: String(id) });
+function views(n) {
+  if (n >= 1e8) return (n / 1e8).toFixed(1).replace(/\.0$/, '') + ' 亿';
+  if (n >= 1e4) return (n / 1e4).toFixed(1).replace(/\.0$/, '') + ' 万';
+  return String(n);
+}
+
+function row(b, d, max) {
+  const li = el('li', 'rank-row' + (b.rank <= 3 ? ' is-top top-' + b.rank : ''));
+  li.append(el('span', 'rank-no', String(b.rank)));
+  const a = el('a', 'rank-poster');
+  a.href = dramaUrl(b.id);
+  const img = document.createElement('img');
+  img.src = (d && (d.thumbnail || d.image)) || 'covers/placeholder.svg';
+  img.alt = ''; img.loading = 'lazy';
+  a.append(img);
+  li.append(a);
+
+  const body = el('div', 'rank-body');
+  const t = el('a', 'rank-title', (d && d.title_zh) || b.title_zh);
+  t.href = dramaUrl(b.id);
+  body.append(t);
+  const sub = [d && d.title_en, d && d.region, d && d.studio].filter(Boolean).join(' · ');
+  if (sub) body.append(el('p', 'rank-sub', sub));
+  const parts = el('div', 'rank-parts');
+  if (b.youtube_views) parts.append(el('span', 'rank-part yt', `YouTube ${views(b.youtube_views)} 播放 · ${b.youtube_score} 分`));
+  if (b.cliff_score) {
+    const bits = [b.cliff_daily ? `今日第 ${b.cliff_daily}` : null, b.cliff_weekly ? `本周第 ${b.cliff_weekly}` : null].filter(Boolean).join('、');
+    parts.append(el('span', 'rank-part cliff', `CLIFF ${bits} · ${b.cliff_score} 分`));
+  }
+  if (b.mdl) parts.append(el('span', 'rank-part mdl', `MDL ${b.mdl.score} 分（${b.mdl.votes} 人）· ${b.mdl.points} 分`));
+  body.append(parts);
+  const bar = el('span', 'rank-bar');
+  const fill = el('span');
+  fill.style.width = Math.max(2, (b.total / max) * 100) + '%';
+  bar.append(fill);
+  body.append(bar);
+  li.append(body);
+
+  const total = el('div', 'rank-total');
+  total.append(el('strong', '', String(b.total)), el('small', '', '热度'));
+  li.append(total);
+  return li;
+}
+
+async function boot() {
+  const [r, d] = await Promise.all([
+    fetch('ranking.json', { cache: 'no-store' }).then(x => x.json()),
+    fetch('data.json', { cache: 'no-store' }).then(x => x.json()),
+  ]);
+  const dramas = new Map((d.items || []).map(x => [x.id, x]));
+  const board = (r.board || []).slice().sort((a, b) => a.rank - b.rank);
+  const max = Math.max(...board.map(b => b.total), 1);
+  $('#rank-checked').textContent = `榜单更新于 ${r.checked} · 共 ${board.length} 部上榜 · 点剧名看详情`;
+  $('#rank-recipe').textContent = r.recipe || '';
+  $('#rank-source').textContent = r.source_note || '';
+  const list = $('#rank-list');
+  board.forEach(b => list.append(row(b, dramas.get(b.id), max)));
+}
+boot().catch(() => { $('#rank-list').replaceChildren(el('p', 'message', '热度榜加载失败，请稍后刷新。')); });

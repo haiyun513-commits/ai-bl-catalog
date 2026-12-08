@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<script src="theme.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>热度榜 · AI BL 韩欧目录</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="./">🎬 <span>AI BL 韩欧目录</span></a>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换日夜模式">🌙 夜间</button>
+      <a class="navlink" href="calendar.html">📅 追更日历</a>
+      <a class="navlink" href="./">← 返回目录</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap rank-shell">
+  <p class="eyebrow">HOT RANKING</p>
+  <h1 class="cal-h1">全网热度榜 <span>🔥</span></h1>
+  <p class="hint" id="rank-checked"></p>
+  <details class="rank-recipe">
+    <summary>热度怎么算</summary>
+    <p id="rank-recipe"></p>
+    <p id="rank-source"></p>
+  </details>
+  <ol id="rank-list" class="rank-list"></ol>
+</main>
+
+<footer class="wrap">
+  <p>综合指数，不是任何平台的官方榜。</p>
+</footer>
+<script src="rank.js"></script>
+</body>
+</html>
