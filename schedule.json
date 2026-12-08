@@ -1931,6 +1931,123 @@
         "https://app.reelshort.com/app-video-share/6a518fa8ec18ba91eb0fdb8b",
         "https://www.dramadex.com/dramas/man-to-man"
       ]
+    },
+    {
+      "id": 166,
+      "title_zh": "鬼怪书院来了个光棍鬼",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-12-08",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/edge_ofdreams/status/2130300576613179585",
+        "https://www.youtube.com/watch?v=dtbxHN1ZVyk"
+      ]
+    },
+    {
+      "id": 167,
+      "title_zh": "OFF TARGET",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-12-06",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/ggggmp4/status/2130286013675377138",
+        "https://www.youtube.com/watch?v=GqcklU1fx30"
+      ]
+    },
+    {
+      "id": 168,
+      "title_zh": "再见面的理由",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方YouTube简介：每周至少公开一集（未定具体星期）",
+      "last_ep_date": "2026-12-05",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/howii_studio/status/2129608089544614187",
+        "https://www.youtube.com/watch?v=3fCeNsNW53k"
+      ]
+    },
+    {
+      "id": 169,
+      "title_zh": "深红之翼",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-12-07",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/SweetieBLover/status/2129900047529591257",
+        "https://www.youtube.com/watch?v=nKiwAld5qAs"
+      ]
+    },
+    {
+      "id": 170,
+      "title_zh": "疏导只是借口",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "只发Shorts，官方说通常先发YouTube、约一小时后发X",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/TooMuchTaste_BL/status/2129503772636582377",
+        "https://www.youtube.com/@toomuchtaste_bl/shorts"
+      ]
+    },
+    {
+      "id": 171,
+      "title_zh": "一脉相通",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方公布第1～2集 2026-12-13（周日）21:00 KST 首播",
+      "last_ep_date": "",
+      "next_expected": "2026-12-13",
+      "evidence": [
+        "https://x.com/epris_bl/status/2129772904925774189",
+        "https://www.youtube.com/@epris_bl/shorts"
+      ]
+    },
+    {
+      "id": 172,
+      "title_zh": "我尊敬的X",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-12-06",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/earlgrey_pd/status/2129519216709808180",
+        "https://www.youtube.com/@crumble_bl/shorts"
+      ]
+    },
+    {
+      "id": 173,
+      "title_zh": "从那天起",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "",
+      "last_ep_date": "2026-12-07",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/Lalidola_studio/status/2129841431850410153",
+        "https://www.youtube.com/watch?v=Lsa2kKTirNI"
+      ]
+    },
+    {
+      "id": 174,
+      "title_zh": "Layover",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方只写 Coming soon，未公布首播日期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://x.com/QuietHoursStud/status/2129378917228126504",
+        "https://www.youtube.com/shorts/ts0xJrscqPQ"
+      ]
     }
   ]
 }
