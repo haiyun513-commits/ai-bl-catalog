@@ -19,3 +19,8 @@
 4. **铁律：查不到就留空，绝不编造分数、人数、日期。** 每个分数都要有来源链接。
 5. 本地跑 `python3 -m http.server` 打开首页和详情页确认没有报错。
 6. 开 PR 到 main，用中文写清楚：新增了哪几部、哪些分数变了（旧→新）、补了哪些标签、哪些没查到。没有任何变化就不开 PR。
+
+## 热度榜（ranking.json）
+- **YouTube 播放量每天自动更新**：`.github/workflows/youtube-views.yml` 每天美东早上跑 `scripts/update_youtube.py`，用仓库 secret `YT_API_KEY` 查每部剧 `youtube_video`（11 位视频 id）的播放量，重算 `youtube_score`、`total` 和名次，有变化就直接提交到 main。CLIFF、MDL 分项不动。播放量比原来少 5% 以上时认为可能换了视频，保留旧数并在日志里警告。
+- **CLIFF 名次和 MDL 评分每周人工巡逻**：提示词在项目文件 `ai-bl-catalog/热度榜巡逻提示词.md`，交回的 JSON 按里面的「合并说明」写进 ranking.json，用 `rerank()` 重算，开 PR 给大宝确认后再合并。
+- 改了 rank.js 或 style.css，要把各 html 里的 `?v=` 版本号一起改掉，不然浏览器会用旧缓存。

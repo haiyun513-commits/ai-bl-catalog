@@ -60,7 +60,7 @@ async function boot() {
   const dramas = new Map((d.items || []).map(x => [x.id, x]));
   const board = (r.board || []).slice().sort((a, b) => a.rank - b.rank);
   const max = Math.max(...board.map(b => b.total), 1);
-  $('#rank-checked').textContent = `榜单更新于 ${r.checked} · 共 ${board.length} 部上榜 · 点剧名看详情`;
+  $('#rank-checked').textContent = `榜单更新于 ${r.checked}${r.youtube_checked && r.youtube_checked !== r.checked ? `（YouTube 播放量 ${r.youtube_checked}）` : ''} · 共 ${board.length} 部上榜 · 点剧名看详情`;
   $('#rank-recipe').textContent = r.recipe || '';
   $('#rank-source').textContent = r.source_note || '';
   const list = $('#rank-list');
