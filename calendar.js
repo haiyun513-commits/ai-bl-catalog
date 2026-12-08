@@ -50,7 +50,9 @@ function events(from, to) {
   };
   sched.forEach(it => {
     if (it.last_ep_date) push(it.last_ep_date, 'done', it);
-    if (it.next_expected) push(it.next_expected, it.schedule_type === '节奏推算' ? 'guess' : 'next', it);
+    // A date that falls on an official recurring schedule counts as official even if the file calls it inferred.
+    const nextGuess = it.schedule_type === '节奏推算' && !(it.rule && !it.rule.guess);
+    if (it.next_expected) push(it.next_expected, nextGuess ? 'guess' : 'next', it);
     if (it.rule && it.status === '连载') {
       const start = [checked, it.last_ep_date ? addDays(it.last_ep_date, 1) : checked].sort().pop();
       const end = addDays(checked, PROJECT_DAYS);
