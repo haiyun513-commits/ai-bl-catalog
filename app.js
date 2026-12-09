@@ -24,6 +24,7 @@ const updated = $('#updated');
 let all = [];
 let filtered = [];
 let schedById = new Map();
+let audience = new Map();
 let page = 1;
 let keepPage = false;
 const pageSize = 24;
@@ -194,6 +195,8 @@ function makeCard(item) {
   if (last) body.append(el('p', 'card-last', `上次更新 ${md(last)}`));
   if (item.description) body.append(el('p', 'card-summary', item.description));
   body.append(el('p', 'rating', ratingText(item)));
+  const au = audience.get(item.id);
+  if (au && au.votes) body.append(el('p', 'rating rating-audience', `观众 ★ ${au.avg5} / 5 · ${au.votes} 人`));
 
   if (item.genres?.length || item.tags?.length) {
     const tags = el('div', 'card-tags');
@@ -480,6 +483,7 @@ async function boot() {
       getJSON('schedule.json').catch(() => ({ items: [] })),
       getJSON('ranking.json').catch(() => ({ board: [] })),
     ]);
+
     all = Array.isArray(data.items) ? data.items : [];
     schedById = new Map((sched.items || []).map(s => [s.id, s]));
     const board = (rank.board || []).slice().sort((a, b) => a.rank - b.rank);
@@ -496,6 +500,10 @@ async function boot() {
     keepPage = true;
     applyFilters();
     renderLibrary();
+    // 观众评分后到：不挡页面，拿到了再把卡片刷新一遍
+    if (window.AIBL_RATINGS?.enabled) {
+      window.AIBL_RATINGS.allStats().then(m => { audience = m; renderPage(); renderLibrary(); }).catch(() => {});
+    }
     if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
   } catch (e) {
     $('#hero').hidden = true;
