@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0d12">
+<title>片单 · AI BL 韩欧目录</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=20261210L">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="./">AI BL <b>韩欧</b>目录</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="./">首页</a>
+      <a href="rank.html">热度榜</a>
+      <a href="calendar.html">追更日历</a>
+      <a href="lists.html" aria-current="page">片单</a>
+      <a href="./#all">全部剧集</a>
+      <a href="./#library">我的收藏</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page-shell lists-shell">
+  <div class="lists-top">
+    <div>
+      <h1 class="page-h1">片单</h1>
+      <p class="page-sub">大家整理的追剧清单。点进去看，喜欢就收藏，也可以自己建一个分享出去。</p>
+    </div>
+    <div class="lists-actions">
+      <button type="button" class="btn btn-main" id="new-list">新建片单</button>
+      <button type="button" class="btn" id="claim-list">用编辑码找回</button>
+    </div>
+  </div>
+  <div id="migrate" hidden></div>
+  <section id="mine" class="lists-sec" hidden><h2>我的片单</h2><div class="list-grid" id="mine-grid"></div></section>
+  <section id="saved" class="lists-sec" hidden><h2>我收藏的片单</h2><div class="list-grid" id="saved-grid"></div></section>
+  <section class="lists-sec"><h2>大家的片单</h2><div class="list-grid" id="public-grid"></div>
+    <p class="message" id="public-empty" hidden>还没有人公开片单，来建第一个。</p>
+    <button type="button" class="pill-btn review-more" id="public-more" hidden>看更多</button>
+  </section>
+  <p class="message" id="off" hidden>片单功能暂时连不上，稍后刷新。</p>
+</main>
+<footer class="wrap site-foot">
+  <p>片单由观众自己整理，满 3 人举报会自动隐藏。编辑码只给片单作者看，换手机时用它找回。</p>
+</footer>
+<script src="site-config.js?v=20261210L"></script>
+<script src="ratings.js?v=20261210L"></script>
+<script src="lists-api.js?v=20261210L"></script>
+<script src="lists-ui.js?v=20261210L"></script>
+<script src="lists-page.js?v=20261210L"></script>
+</body>
+</html>

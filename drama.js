@@ -312,6 +312,51 @@ async function audienceSection(item, box) {
   return sec;
 }
 
+// 「加入片单」：列出我的片单，勾选就加进去 / 取消就移出；也能当场新建一个
+async function addToListDialog(item) {
+  const L = window.AIBL_LISTS, U = window.LUI;
+  const box = el('div', 'sheet-form');
+  const msg = el('p', 'form-msg', '加载中…');
+  const ul = el('ul', 'pick-lists');
+  const neu = el('button', 'btn', '新建一个片单');
+  neu.type = 'button';
+  box.append(ul, neu, msg);
+  const close = U.dialog(`加入片单 · ${item.title_zh}`, box);
+  async function draw() {
+    const [mine, has] = await Promise.all([L.myLists(), L.listsWith(item.id)]);
+    ul.innerHTML = '';
+    msg.textContent = mine.length ? '' : '你还没有片单，先建一个。';
+    mine.forEach(l => {
+      const li = el('li');
+      const lab = el('label', 'check');
+      const cb = el('input'); cb.type = 'checkbox'; cb.checked = has.has(l.id);
+      cb.onchange = async () => {
+        cb.disabled = true;
+        try {
+          if (cb.checked) { await L.addItem(l.id, item.id); msg.textContent = `加进了「${l.title}」`; }
+          else { await L.removeItem(l.id, item.id); msg.textContent = `从「${l.title}」移出了`; }
+        } catch (e) { msg.textContent = e.message; cb.checked = !cb.checked; }
+        finally { cb.disabled = false; }
+      };
+      lab.append(cb, el('span', '', `${l.title}（${l.item_count} 部${l.is_public ? '' : '，私密'}）`));
+      const go = el('a', 'pick-open', '去看'); go.href = U.listUrl(l.id);
+      li.append(lab, go);
+      ul.append(li);
+    });
+  }
+  neu.onclick = () => {
+    const f = U.newListForm(async ({ list }) => {
+      try { await L.addItem(list.id, item.id); } catch {}
+      f.replaceWith(neu);
+      msg.textContent = `建好「${list.title}」，已经把这部加进去了。`;
+      await draw();
+    });
+    neu.replaceWith(f);
+  };
+  try { await draw(); } catch { msg.textContent = '片单加载失败，稍后再试。'; }
+  return close;
+}
+
 async function boot() {
   const id = new URLSearchParams(location.search).get('id');
   const res = await fetch('data.json', { cache: 'no-store' });
@@ -397,6 +442,12 @@ async function boot() {
   const favBtn = mk(favs, STORAGE_FAV, '已收藏', '收藏');
   const seenBtn = mk(seen, STORAGE_SEEN, '已看过', '看过');
   actions.append(favBtn, seenBtn);
+  if (window.AIBL_LISTS?.enabled) {
+    const addBtn = el('button', 'pill-btn', '加入片单');
+    addBtn.type = 'button';
+    addBtn.onclick = () => addToListDialog(item);
+    actions.append(addBtn);
+  }
   panel.append(actions);
 
   root.append(posterWrap, panel);

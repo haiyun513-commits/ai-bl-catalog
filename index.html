@@ -8,7 +8,7 @@
 <title>AI BL 韩欧目录</title>
 <meta name="description" content="韩国与欧洲人工智能男男短剧目录：海报、评分、标签、更新时间、热度榜、官方观看入口。">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261209r">
+<link rel="stylesheet" href="style.css?v=20261210L">
 </head>
 <body>
 <header class="topbar">
@@ -18,6 +18,7 @@
       <a href="./" aria-current="page">首页</a>
       <a href="rank.html">热度榜</a>
       <a href="calendar.html">追更日历</a>
+      <a href="lists.html">片单</a>
       <a href="#all">全部剧集</a>
       <a href="#library">我的收藏</a>
     </nav>
@@ -53,6 +54,15 @@
       <a class="shelf-more" href="rank.html">完整榜单</a>
     </div>
     <div class="row rank-row-shelf" id="rank-row"></div>
+  </section>
+
+  <section class="wrap shelf" id="lists-shelf" aria-labelledby="lists-h" hidden>
+    <div class="shelf-head">
+      <h2 id="lists-h">大家的片单</h2>
+      <p class="shelf-note">观众自己整理的追剧清单</p>
+      <a class="shelf-more" href="lists.html">全部片单</a>
+    </div>
+    <div class="row list-row" id="lists-row"></div>
   </section>
 
   <section class="wrap listings" id="all" aria-labelledby="all-h">
@@ -120,8 +130,10 @@
 </footer>
 
 <button type="button" id="back-to-top" class="back-to-top" hidden>回到顶部</button>
-<script src="site-config.js?v=20261209r"></script>
-<script src="ratings.js?v=20261209r"></script>
-<script src="app.js?v=20261209r"></script>
+<script src="site-config.js?v=20261210L"></script>
+<script src="ratings.js?v=20261210L"></script>
+<script src="lists-api.js?v=20261210L"></script>
+<script src="lists-ui.js?v=20261210L"></script>
+<script src="app.js?v=20261210L"></script>
 </body>
 </html>
