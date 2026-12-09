@@ -4,27 +4,29 @@ const STORAGE_FAV = 'aibl-fav-v1';
 const STORAGE_SEEN = 'aibl-seen-v1';
 const STORAGE_VIEW = 'aibl-catalog-view-v1';
 
-const grid = document.querySelector('#grid');
-const count = document.querySelector('#count');
-const msg = document.querySelector('#message');
-const pager = document.querySelector('#pager');
-const q = document.querySelector('#q');
-const regionFilter = document.querySelector('#region-filter');
-const statusFilter = document.querySelector('#status-filter');
-const sortBy = document.querySelector('#sort-by');
-const tagBar = document.querySelector('#tag-bar');
-const libraryList = document.querySelector('#library-list');
-const libraryEmpty = document.querySelector('#library-empty');
-const viewList = document.querySelector('#view-list');
-const viewGrid = document.querySelector('#view-grid');
-const backTop = document.querySelector('#back-to-top');
-const updated = document.querySelector('#updated');
+const $ = s => document.querySelector(s);
+const grid = $('#grid');
+const count = $('#count');
+const msg = $('#message');
+const pager = $('#pager');
+const q = $('#q');
+const regionFilter = $('#region-filter');
+const statusFilter = $('#status-filter');
+const sortBy = $('#sort-by');
+const tagBar = $('#tag-bar');
+const libraryList = $('#library-list');
+const libraryEmpty = $('#library-empty');
+const viewList = $('#view-list');
+const viewGrid = $('#view-grid');
+const backTop = $('#back-to-top');
+const updated = $('#updated');
 
 let all = [];
 let filtered = [];
+let schedById = new Map();
 let page = 1;
 let keepPage = false;
-const pageSize = 20;
+const pageSize = 24;
 let activeTag = null;
 let activeGenre = null;
 let showAllTags = false;
@@ -33,7 +35,9 @@ activeTag = startParams.get('tag');
 activeGenre = startParams.get('genre');
 page = Number(startParams.get('page')) || 1;
 
-const mobileView = matchMedia('(max-width:600px)');
+// "Today" in Beijing time, which is the time zone every date in the data uses.
+const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());
+
 const narrowView = matchMedia('(max-width:359px)');
 let savedView = null;
 try { savedView = localStorage.getItem(STORAGE_VIEW); } catch {}
@@ -61,13 +65,11 @@ function setView(mode, persist = false) {
     try { localStorage.setItem(STORAGE_VIEW, mode); } catch {}
   }
 }
-function autoView() { if (!savedView) setView(mobileView.matches ? 'list' : 'grid'); }
 viewList?.addEventListener('click', () => setView('list', true));
 viewGrid?.addEventListener('click', () => setView('grid', true));
-if (mobileView.addEventListener) mobileView.addEventListener('change', autoView);
-const restoreWidthView = () => setView(savedView || (mobileView.matches ? 'list' : 'grid'));
-if (narrowView.addEventListener) narrowView.addEventListener('change', restoreWidthView);
-restoreWidthView();
+const restoreView = () => setView(savedView || 'grid');
+if (narrowView.addEventListener) narrowView.addEventListener('change', restoreView);
+restoreView();
 
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -78,6 +80,50 @@ function el(tag, cls, text) {
 
 function dramaUrl(item) {
   return 'drama.html?' + new URLSearchParams({ id: String(item.id) }).toString();
+}
+
+// ---------- dates ----------
+function daysAgo(s) {
+  if (!s) return null;
+  return Math.round((Date.parse(TODAY) - Date.parse(s)) / 864e5);
+}
+function agoText(s) {
+  const n = daysAgo(s);
+  if (n == null) return '';
+  if (n < 0) return n === -1 ? '明天' : `${-n} 天后`;
+  if (n === 0) return '今天';
+  if (n === 1) return '昨天';
+  return `${n} 天前`;
+}
+function md(s) { return s ? `${+s.slice(5, 7)}月${+s.slice(8, 10)}日` : ''; }
+const WEEK = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+function weekday(s) { return WEEK[new Date(s + 'T00:00:00Z').getUTCDay()]; }
+
+// ---------- covers ----------
+function hasPoster(item) {
+  const src = item.thumbnail || item.image || '';
+  return src && !src.endsWith('placeholder.svg');
+}
+// Poster box. Portrait posters fill it; wide stills sit on a blurred copy of themselves;
+// dramas without a poster get a lettered cover with the title.
+function cover(item, cls = 'cover') {
+  const box = el('div', cls);
+  if (!hasPoster(item)) {
+    box.classList.add('is-text');
+    box.append(el('span', 'text-cover-zh', item.title_zh || item.title_en || ''));
+    if (item.title_en && item.title_en !== item.title_zh) box.append(el('span', 'text-cover-en', item.title_en));
+    return box;
+  }
+  const src = item.thumbnail || item.image;
+  box.style.setProperty('--art', `url("${src}")`);
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = `${item.title_zh} 海报`;
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  img.onload = () => box.classList.toggle('portrait', img.naturalHeight / img.naturalWidth > 1.3);
+  box.append(img);
+  return box;
 }
 
 const SOURCE_SHORT = { 'MyDramaList': 'MDL', '原表观众评分': '原表' };
@@ -91,7 +137,7 @@ function primaryRating(item) {
 }
 function ratingText(item) {
   const r = primaryRating(item);
-  if (!r) return '☆ 暂无评分';
+  if (!r) return '暂无评分';
   return `★ ${r.score} / ${r.scale} · ${r.label}`;
 }
 function ratingValue(item) {
@@ -99,39 +145,55 @@ function ratingValue(item) {
   return r ? (r.score / r.scale) * 10 : -1;
 }
 
+function statusLabel(s) { return { 连载: '连载中', 完结: '已完结', 即将: '即将上线' }[s] || '状态待查'; }
 function metaLine(item) {
-  const bits = [item.region, item.status, item.studio].filter(Boolean);
-  return bits.join(' · ');
+  return [item.region && item.region !== '待查' ? item.region : null, statusLabel(item.status)].filter(Boolean).join(' · ');
+}
+function lastEp(item) { return schedById.get(item.id)?.last_ep_date || ''; }
+
+function toggleBtn(set, key, id, on, off) {
+  const b = el('button', 'pill-btn');
+  b.type = 'button';
+  const paint = () => {
+    b.textContent = set.has(id) ? on : off;
+    b.setAttribute('aria-pressed', String(set.has(id)));
+  };
+  paint();
+  b.onclick = e => {
+    e.preventDefault();
+    if (set.has(id)) set.delete(id); else set.add(id);
+    writeSet(key, set);
+    paint();
+    renderLibrary();
+  };
+  return b;
 }
 
 function makeCard(item) {
+  const id = String(item.id);
   const art = el('article', 'card');
   const poster = el('a', 'poster-link');
   poster.href = dramaUrl(item);
   poster.setAttribute('aria-label', `查看 ${item.title_zh} 的详情`);
-  const cover = el('div', 'cover');
-  const img = document.createElement('img');
-  img.src = item.thumbnail || item.image;
-  img.alt = `${item.title_zh} 海报`;
-  img.loading = 'lazy';
-  img.decoding = 'async';
-  img.onload = () => cover.classList.toggle('portrait', img.naturalHeight > img.naturalWidth);
-  cover.append(img);
-  poster.append(cover);
+  const box = cover(item);
+  const last = lastEp(item);
+  const n = daysAgo(last);
+  if (last && n != null && n >= 0 && n <= 14) box.append(el('span', 'when', agoText(last) + '更新'));
+  else if (item.status === '即将') box.append(el('span', 'when is-soon', '即将上线'));
+  poster.append(box);
 
   const body = el('div', 'cardbody');
-  body.append(el('p', 'card-meta', metaLine(item) || '信息待补'));
-
   const h3 = document.createElement('h3');
   const titleLink = el('a', 'drama-title-link');
   titleLink.href = dramaUrl(item);
   titleLink.append(el('span', 'title-main', item.title_zh));
-  if (item.title_en) titleLink.append(el('span', 'title-en', item.title_en));
+  if (item.title_en && item.title_en !== item.title_zh) titleLink.append(el('span', 'title-en', item.title_en));
   h3.append(titleLink);
   body.append(h3);
-
+  body.append(el('p', 'card-meta', metaLine(item)));
+  if (last) body.append(el('p', 'card-last', `上次更新 ${md(last)}`));
   if (item.description) body.append(el('p', 'card-summary', item.description));
-  body.append(el('p', 'rating rating-live', ratingText(item)));
+  body.append(el('p', 'rating', ratingText(item)));
 
   if (item.genres?.length || item.tags?.length) {
     const tags = el('div', 'card-tags');
@@ -153,29 +215,7 @@ function makeCard(item) {
   if (links.childNodes.length) body.append(links);
 
   const actions = el('div', 'local-actions');
-  const favBtn = el('button', '', favs.has(String(item.id)) ? '★ 已收藏' : '☆ 收藏');
-  favBtn.type = 'button';
-  favBtn.setAttribute('aria-pressed', String(favs.has(String(item.id))));
-  favBtn.onclick = () => {
-    const id = String(item.id);
-    if (favs.has(id)) favs.delete(id); else favs.add(id);
-    writeSet(STORAGE_FAV, favs);
-    favBtn.textContent = favs.has(id) ? '★ 已收藏' : '☆ 收藏';
-    favBtn.setAttribute('aria-pressed', String(favs.has(id)));
-    renderLibrary();
-  };
-  const seenBtn = el('button', '', seen.has(String(item.id)) ? '✓ 已看过' : '○ 看过');
-  seenBtn.type = 'button';
-  seenBtn.setAttribute('aria-pressed', String(seen.has(String(item.id))));
-  seenBtn.onclick = () => {
-    const id = String(item.id);
-    if (seen.has(id)) seen.delete(id); else seen.add(id);
-    writeSet(STORAGE_SEEN, seen);
-    seenBtn.textContent = seen.has(id) ? '✓ 已看过' : '○ 看过';
-    seenBtn.setAttribute('aria-pressed', String(seen.has(id)));
-    renderLibrary();
-  };
-  actions.append(favBtn, seenBtn);
+  actions.append(toggleBtn(favs, STORAGE_FAV, id, '已收藏', '收藏'), toggleBtn(seen, STORAGE_SEEN, id, '已看过', '看过'));
   body.append(actions);
 
   art.append(poster, body);
@@ -190,7 +230,7 @@ function chip(text, kind, onClick) {
   return b;
 }
 function scrollToList() {
-  tagBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  $('#all').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function countBy(items, key) {
@@ -209,7 +249,8 @@ function chipRow(title, entries, active, set, limit = Infinity) {
   row.append(allBtn);
   const visible = entries.filter((e, i) => i < limit || e[0] === active);
   visible.forEach(([name, n]) => {
-    const b = el('button', 'tag-chip', `${name} · ${n}`);
+    const b = el('button', 'tag-chip');
+    b.append(name, el('small', '', String(n)));
     b.type = 'button';
     b.setAttribute('aria-pressed', String(active === name));
     b.onclick = () => { set(active === name ? null : name); applyFilters(); };
@@ -236,7 +277,7 @@ function syncUrl() {
   if (activeTag) p.set('tag', activeTag);
   if (page > 1) p.set('page', String(page));
   const qs = p.toString();
-  history.replaceState(null, '', qs ? '?' + qs : location.pathname);
+  history.replaceState(null, '', (qs ? '?' + qs : location.pathname) + location.hash);
 }
 
 function applyFilters() {
@@ -262,6 +303,9 @@ function applyFilters() {
       if (br !== ar) return br - ar;
     } else if (mode === 'title') {
       return a.title_zh.localeCompare(b.title_zh, 'zh');
+    } else if (mode === 'updated') {
+      const c = lastEp(b).localeCompare(lastEp(a));
+      if (c) return c;
     }
     if (a.pin !== b.pin) return a.pin ? -1 : 1;
     return (a.sort || 0) - (b.sort || 0);
@@ -269,7 +313,7 @@ function applyFilters() {
 
   if (!keepPage) page = 1;
   keepPage = false;
-  count.textContent = `${filtered.length} 部剧集`;
+  count.textContent = filtered.length === all.length ? `共 ${all.length} 部` : `找到 ${filtered.length} 部 / 共 ${all.length} 部`;
   msg.hidden = filtered.length > 0;
   msg.textContent = filtered.length ? '' : '没有符合条件的剧集，换个关键词或筛选项试试。';
   renderPage();
@@ -290,7 +334,7 @@ function goPage(n) {
   page = n;
   renderPage();
   syncUrl();
-  tagBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  scrollToList();
 }
 
 // Page buttons: previous, numbers (with … for long ranges), next.
@@ -308,7 +352,7 @@ function renderPager() {
     if (opts.aria) b.setAttribute('aria-label', opts.aria);
     return b;
   };
-  pager.append(btn('‹ 上一页', page - 1, { disabled: page === 1, aria: '上一页' }));
+  pager.append(btn('上一页', page - 1, { disabled: page === 1, aria: '上一页' }));
   const nums = new Set([1, total, page - 1, page, page + 1].filter(n => n >= 1 && n <= total));
   let last = 0;
   [...nums].sort((a, b) => a - b).forEach(n => {
@@ -316,8 +360,7 @@ function renderPager() {
     pager.append(btn(String(n), n, { current: n === page, aria: `第 ${n} 页` }));
     last = n;
   });
-  pager.append(btn('下一页 ›', page + 1, { disabled: page === total, aria: '下一页' }));
-  pager.append(el('span', 'page-info', `第 ${page} / ${total} 页`));
+  pager.append(btn('下一页', page + 1, { disabled: page === total, aria: '下一页' }));
 }
 
 function renderLibrary() {
@@ -325,36 +368,143 @@ function renderLibrary() {
   const ids = new Set([...favs, ...seen]);
   const items = all.filter(x => ids.has(String(x.id)));
   libraryEmpty.hidden = items.length > 0;
-  items.forEach(item => {
-    const card = makeCard(item);
-    const note = el('p', 'card-meta', [
-      favs.has(String(item.id)) ? '已收藏' : null,
-      seen.has(String(item.id)) ? '已看过' : null,
-    ].filter(Boolean).join(' · '));
-    card.querySelector('.cardbody')?.prepend(note);
-    libraryList.append(card);
-  });
+  items.forEach(item => libraryList.append(makeCard(item)));
+}
+
+// ---------- shelves above the catalogue ----------
+function shelfCard(item, badge, sub, cls = '') {
+  const a = el('a', 'shelf-card ' + cls);
+  a.href = dramaUrl(item);
+  const box = cover(item);
+  if (badge) box.append(el('span', 'when' + (badge.soon ? ' is-soon' : ''), badge.text));
+  a.append(box, el('span', 'shelf-title', item.title_zh));
+  if (sub) a.append(el('span', 'shelf-sub', sub));
+  return a;
+}
+
+function renderHero(board) {
+  const hero = $('#hero');
+  hero.classList.remove('is-loading');
+  const top = board[0] && all.find(x => x.id === board[0].id);
+  if (!top) { hero.hidden = true; return; }
+  const b = board[0];
+  hero.innerHTML = '';
+  if (hasPoster(top)) hero.style.setProperty('--art', `url("${top.image || top.thumbnail}")`);
+  const inner = el('div', 'hero-in');
+  if (hasPoster(top)) {
+    const pa = el('a', 'hero-poster');
+    pa.href = dramaUrl(top);
+    pa.append(cover(top, 'cover portrait'));
+    inner.append(pa);
+  }
+  const txt = el('div', 'hero-text');
+  txt.append(el('span', 'badge', '热度第 1'));
+  const h = el('h1');
+  const ha = el('a', '', top.title_zh);
+  ha.href = dramaUrl(top);
+  h.append(ha);
+  txt.append(h);
+  if (top.title_en && top.title_en !== top.title_zh) txt.append(el('p', 'hero-en', top.title_en));
+  if (top.description) txt.append(el('p', 'hero-desc', top.description));
+  const meta = el('p', 'hero-meta');
+  const views = b.youtube_views ? `YouTube ${b.youtube_views >= 1e4 ? (b.youtube_views / 1e4).toFixed(0) + ' 万' : b.youtube_views} 次播放` : null;
+  const last = lastEp(top);
+  [top.region !== '待查' ? top.region : null, statusLabel(top.status), last ? `${md(last)}更新` : null, views]
+    .filter(Boolean).forEach(t => meta.append(el('span', '', t)));
+  txt.append(meta);
+  const acts = el('div', 'hero-actions');
+  const watch = Object.values(top.links || {}).find(Boolean);
+  if (watch) {
+    const w = el('a', 'btn btn-main', '去看正片');
+    w.href = watch; w.target = '_blank'; w.rel = 'noopener noreferrer';
+    acts.append(w);
+  }
+  const more = el('a', 'btn', '看详情');
+  more.href = dramaUrl(top);
+  acts.append(more);
+  txt.append(acts);
+  inner.append(txt);
+  hero.append(inner);
+}
+
+function renderShelves(sched, board) {
+  const byId = new Map(all.map(x => [x.id, x]));
+
+  // Recently updated: last episode within the past 30 days, newest first.
+  const recent = sched
+    .filter(s => s.last_ep_date && byId.has(s.id) && daysAgo(s.last_ep_date) >= 0 && daysAgo(s.last_ep_date) <= 30)
+    .sort((a, b) => b.last_ep_date.localeCompare(a.last_ep_date))
+    .slice(0, 18);
+  if (recent.length) {
+    const row = $('#recent-row');
+    recent.forEach(s => row.append(shelfCard(byId.get(s.id), { text: agoText(s.last_ep_date) }, `${md(s.last_ep_date)} · ${statusLabel(byId.get(s.id).status)}`)));
+    $('#recent-shelf').hidden = false;
+  }
+
+  // Coming up: the next expected date from today on.
+  const next = sched
+    .filter(s => s.next_expected && byId.has(s.id) && s.next_expected >= TODAY)
+    .sort((a, b) => a.next_expected.localeCompare(b.next_expected))
+    .slice(0, 18);
+  if (next.length) {
+    const row = $('#next-row');
+    next.forEach(s => row.append(shelfCard(byId.get(s.id), { text: `${md(s.next_expected)} ${weekday(s.next_expected)}`, soon: true },
+      s.schedule_type === '节奏推算' ? '按节奏推算' : (s.rule?.label || '官方档期'))));
+    $('#next-shelf').hidden = false;
+  }
+
+  // Top ten of the hot ranking with big outlined numbers.
+  if (board.length) {
+    const row = $('#rank-row');
+    board.slice(0, 10).forEach(b => {
+      const item = byId.get(b.id);
+      if (!item) return;
+      const a = shelfCard(item, null, `${b.total} 热度`, 'rank-card');
+      a.prepend(el('span', 'rank-num', String(b.rank)));
+      row.append(a);
+    });
+    $('#rank-shelf').hidden = false;
+  }
+}
+
+async function getJSON(url) {
+  const res = await fetch(url, { cache: 'no-store' });
+  if (!res.ok) throw new Error('bad status');
+  return res.json();
 }
 
 async function boot() {
   try {
-    const res = await fetch('data.json', { cache: 'no-store' });
-    if (!res.ok) throw new Error('bad status');
-    const data = await res.json();
+    const [data, sched, rank] = await Promise.all([
+      getJSON('data.json'),
+      getJSON('schedule.json').catch(() => ({ items: [] })),
+      getJSON('ranking.json').catch(() => ({ board: [] })),
+    ]);
     all = Array.isArray(data.items) ? data.items : [];
-    if (data.generated && updated) {
-      updated.textContent = `数据生成于 ${data.generated} · 共 ${all.length} 部`;
+    schedById = new Map((sched.items || []).map(s => [s.id, s]));
+    const board = (rank.board || []).slice().sort((a, b) => a.rank - b.rank);
+    if (updated) {
+      const bits = [
+        sched.checked ? `更新时间核查于 ${sched.checked}` : null,
+        rank.checked ? `热度榜 ${rank.checked}` : null,
+        `共 ${all.length} 部`,
+      ].filter(Boolean);
+      updated.textContent = '数据截至：' + bits.join(' · ') + '（北京时间）';
     }
+    renderHero(board);
+    renderShelves(sched.items || [], board);
     keepPage = true;
     applyFilters();
     renderLibrary();
+    if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
   } catch (e) {
+    $('#hero').hidden = true;
     msg.hidden = false;
     msg.textContent = '目录加载失败，请稍后刷新。';
   }
 }
 
-document.querySelector('#search-form')?.addEventListener('submit', e => {
+$('#search-form')?.addEventListener('submit', e => {
   e.preventDefault();
   applyFilters();
 });
@@ -365,8 +515,8 @@ sortBy?.addEventListener('change', applyFilters);
 
 window.addEventListener('scroll', () => {
   if (!backTop) return;
-  backTop.hidden = window.scrollY < 600;
-});
+  backTop.hidden = window.scrollY < 900;
+}, { passive: true });
 backTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
 boot();

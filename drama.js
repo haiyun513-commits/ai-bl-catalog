@@ -19,6 +19,33 @@ function el(tag, cls, text) {
   return e;
 }
 
+const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());
+function agoText(s) {
+  if (!s) return '';
+  const n = Math.round((Date.parse(TODAY) - Date.parse(s)) / 864e5);
+  if (n < 0) return n === -1 ? '明天' : `${-n} 天后`;
+  return n === 0 ? '今天' : n === 1 ? '昨天' : `${n} 天前`;
+}
+function md(s) { return s ? `${+s.slice(0, 4)}年${+s.slice(5, 7)}月${+s.slice(8, 10)}日` : ''; }
+function hasPoster(item) { const s = item.image || item.thumbnail || ''; return s && !s.endsWith('placeholder.svg'); }
+function cover(item) {
+  const box = el('div', 'cover');
+  if (!hasPoster(item)) {
+    box.classList.add('is-text');
+    box.append(el('span', 'text-cover-zh', item.title_zh || ''));
+    if (item.title_en && item.title_en !== item.title_zh) box.append(el('span', 'text-cover-en', item.title_en));
+    return box;
+  }
+  const src = item.image || item.thumbnail;
+  box.style.setProperty('--art', `url("${src}")`);
+  const img = document.createElement('img');
+  img.src = src;
+  img.alt = `${item.title_zh} 海报`;
+  img.onload = () => box.classList.toggle('portrait', img.naturalHeight / img.naturalWidth > 1.3);
+  box.append(img);
+  return box;
+}
+
 function chipLink(text, kind) {
   const a = el('a', 'drama-chip drama-chip-' + kind, text);
   a.href = './?' + new URLSearchParams({ [kind]: text }).toString();
@@ -77,15 +104,24 @@ function ratingBlock(item) {
 function scheduleBlock(sc) {
   const box = el('section', 'drama-sched');
   box.setAttribute('aria-label', '追更信息');
+  box.append(el('h2', '', '更新情况'));
+  if (sc.last_ep_date) {
+    const p = el('p');
+    p.append(el('strong', '', '上次更新'), el('span', 'big', md(sc.last_ep_date)), ` （${agoText(sc.last_ep_date)}）`);
+    box.append(p);
+  }
+  if (sc.next_expected) {
+    const p = el('p');
+    p.append(el('strong', '', '下次预计'), el('span', 'big', md(sc.next_expected)), sc.schedule_type === '节奏推算' ? ' （按节奏推算）' : '');
+    box.append(p);
+  }
   const rows = [
     ['追更状态', sc.status && sc.status !== '未知' ? sc.status : '待查'],
     ['更新档期', sc.rule ? sc.rule.label : (sc.schedule_type && sc.schedule_type !== '未知' ? sc.schedule_type : null)],
-    ['上次更新', sc.last_ep_date],
-    ['下次预计', sc.next_expected],
   ];
-  rows.forEach(([k, v]) => { if (v) { const p = el('p'); p.append(el('strong', '', k + '：'), v); box.append(p); } });
+  rows.forEach(([k, v]) => { if (v) { const p = el('p'); p.append(el('strong', '', k), v); box.append(p); } });
   const month = (sc.next_expected || sc.last_ep_date || '').slice(0, 7);
-  const a = el('a', 'navlink', '📅 在追更日历里看');
+  const a = el('a', '', '在追更日历里看');
   a.href = 'calendar.html' + (month ? '?m=' + month : '');
   box.append(a);
   if (sc.schedule_detail) {
@@ -113,15 +149,13 @@ async function boot() {
 
   root.innerHTML = '';
   const posterWrap = el('div', 'drama-poster');
-  const img = document.createElement('img');
-  img.src = item.image;
-  img.alt = `${item.title_zh} 海报`;
-  posterWrap.append(img);
+  posterWrap.append(cover(item));
+  if (hasPoster(item)) document.querySelector('#drama-backdrop')?.style.setProperty('--art', `url("${item.image || item.thumbnail}")`);
 
   const panel = el('div', 'drama-panel');
   panel.append(el('h1', '', item.title_zh));
   if (item.title_en) panel.append(el('p', 'drama-en', item.title_en));
-  if (item.title_orig) panel.append(el('p', 'card-meta', item.title_orig));
+  if (item.title_orig) panel.append(el('p', 'drama-orig', item.title_orig));
   panel.append(ratingBlock(item));
 
   const facts = el('div', 'drama-facts');
@@ -154,11 +188,11 @@ async function boot() {
   const rk = await fetch('ranking.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null);
   const hot = rk && (rk.board || []).find(x => String(x.id) === String(item.id));
   if (hot) {
-    const a = el('a', 'navlink rank-badge', `🔥 热度榜第 ${hot.rank} 名 · ${hot.total} 热度`);
+    const a = el('a', 'rank-badge', `热度榜第 ${hot.rank} 名 · ${hot.total} 热度`);
     a.href = 'rank.html';
     panel.insertBefore(a, panel.querySelector('.rating-box'));
   }
-  if (item.bili) panel.append(el('p', 'card-meta', '中文版：' + item.bili));
+  if (item.bili) panel.append(el('p', 'drama-foot-note', '中文版：' + item.bili));
 
   const links = el('div', 'card-links links');
   Object.entries(item.links || {}).forEach(([name, url]) => {
@@ -171,22 +205,17 @@ async function boot() {
   if (links.childNodes.length) panel.append(links);
 
   const actions = el('div', 'local-actions');
-  const favBtn = el('button', '', favs.has(String(item.id)) ? '★ 已收藏' : '☆ 收藏');
-  favBtn.type = 'button';
-  favBtn.onclick = () => {
+  const mk = (set, key, on, off) => {
+    const b = el('button', 'pill-btn');
+    b.type = 'button';
     const sid = String(item.id);
-    if (favs.has(sid)) favs.delete(sid); else favs.add(sid);
-    writeSet(STORAGE_FAV, favs);
-    favBtn.textContent = favs.has(sid) ? '★ 已收藏' : '☆ 收藏';
+    const paint = () => { b.textContent = set.has(sid) ? on : off; b.setAttribute('aria-pressed', String(set.has(sid))); };
+    paint();
+    b.onclick = () => { if (set.has(sid)) set.delete(sid); else set.add(sid); writeSet(key, set); paint(); };
+    return b;
   };
-  const seenBtn = el('button', '', seen.has(String(item.id)) ? '✓ 已看过' : '○ 看过');
-  seenBtn.type = 'button';
-  seenBtn.onclick = () => {
-    const sid = String(item.id);
-    if (seen.has(sid)) seen.delete(sid); else seen.add(sid);
-    writeSet(STORAGE_SEEN, seen);
-    seenBtn.textContent = seen.has(sid) ? '✓ 已看过' : '○ 看过';
-  };
+  const favBtn = mk(favs, STORAGE_FAV, '已收藏', '收藏');
+  const seenBtn = mk(seen, STORAGE_SEEN, '已看过', '看过');
   actions.append(favBtn, seenBtn);
   panel.append(actions);
 
