@@ -2,109 +2,124 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<script src="theme.js?v=20261208"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0d12">
 <title>AI BL 韩欧目录</title>
-<meta name="description" content="韩国与欧洲人工智能男男短剧目录：海报、评分、标签、官方观看入口。">
+<meta name="description" content="韩国与欧洲人工智能男男短剧目录：海报、评分、标签、更新时间、热度榜、官方观看入口。">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20261208">
+<link rel="stylesheet" href="style.css?v=20261209n">
 </head>
 <body>
-<header>
+<header class="topbar">
   <div class="wrap nav">
-    <a class="brand" href="./">🎬 <span>AI BL 韩欧目录</span></a>
-    <div class="nav-actions">
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换日夜模式">🌙 夜间</button>
-      <a class="navlink" href="rank.html">🔥 热度榜</a>
-      <a class="navlink" href="calendar.html">📅 追更日历</a>
-      <a class="navlink" href="#library">我的收藏</a>
-    </div>
+    <a class="brand" href="./">AI BL <b>韩欧</b>目录</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="./" aria-current="page">首页</a>
+      <a href="rank.html">热度榜</a>
+      <a href="calendar.html">追更日历</a>
+      <a href="#all">全部剧集</a>
+      <a href="#library">我的收藏</a>
+    </nav>
   </div>
 </header>
 
-<section class="hero wrap">
-  <p class="eyebrow">AI BL · 韩欧目录</p>
-  <h1>AI BL 韩欧目录<span>🎬</span></h1>
-  <form id="search-form" role="search">
-    <label class="sr-only" for="q">搜索剧名、简介或标签</label>
-    <div class="search">
-      <span aria-hidden="true">⌕</span>
-      <input id="q" type="search" placeholder="搜索剧名、简介或标签" autocomplete="off">
-      <button type="submit">搜索</button>
+<main>
+  <section class="wrap" aria-label="热度第一">
+    <div id="hero" class="hero is-loading"></div>
+  </section>
+
+  <section class="wrap shelf" id="recent-shelf" aria-labelledby="recent-h" hidden>
+    <div class="shelf-head">
+      <h2 id="recent-h">最近更新</h2>
+      <p class="shelf-note" id="recent-note">按最近一集的上线日期排</p>
+      <a class="shelf-more" href="calendar.html">追更日历</a>
     </div>
-  </form>
-  <p class="hint">点击海报或剧名，查看简介、官方入口和标签</p>
-</section>
+    <div class="row" id="recent-row"></div>
+  </section>
 
-<section class="wrap listings" aria-label="剧集列表">
-  <div class="sectionhead">
-    <div>
-      <p class="eyebrow">EXPLORE THE STORIES</p>
-      <h2>剧集目录</h2>
+  <section class="wrap shelf" id="next-shelf" aria-labelledby="next-h" hidden>
+    <div class="shelf-head">
+      <h2 id="next-h">接下来更新</h2>
+      <p class="shelf-note">官方公布或按档期推算，以官方频道为准</p>
     </div>
-    <p id="count" aria-live="polite">0 部剧集</p>
-  </div>
+    <div class="row" id="next-row"></div>
+  </section>
 
-  <div class="date-controls filters-bar">
-    <label for="region-filter">
-      <svg class="filter-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-      地区
-    </label>
-    <select id="region-filter">
-      <option value="all">全部地区</option>
-      <option value="韩国">韩国</option>
-      <option value="欧洲">欧洲</option>
-      <option value="欧美联合">欧美联合</option>
-      <option value="中国">中国</option>
-      <option value="待查">地区待查</option>
-    </select>
-
-    <label for="status-filter">状态</label>
-    <select id="status-filter">
-      <option value="all">全部状态</option>
-      <option value="完结">完结</option>
-      <option value="连载">连载</option>
-      <option value="即将">即将</option>
-    </select>
-
-    <label for="sort-by">排序</label>
-    <select id="sort-by">
-      <option value="default">默认（置顶优先）</option>
-      <option value="rating">按评分</option>
-      <option value="title">按剧名</option>
-    </select>
-
-    <div class="view-controls" role="group" aria-label="视图">
-      <button type="button" id="view-list" class="view-switch" aria-pressed="false">列表</button>
-      <button type="button" id="view-grid" class="view-switch" aria-pressed="true">卡片</button>
+  <section class="wrap shelf" id="rank-shelf" aria-labelledby="rank-h" hidden>
+    <div class="shelf-head">
+      <h2 id="rank-h">热度榜</h2>
+      <p class="shelf-note" id="rank-note">综合 YouTube 播放、CLIFF 排名、MDL 评分</p>
+      <a class="shelf-more" href="rank.html">完整榜单</a>
     </div>
-  </div>
+    <div class="row rank-row-shelf" id="rank-row"></div>
+  </section>
 
-  <div id="tag-bar" class="tag-bar" aria-label="标签筛选"></div>
-
-  <div id="grid" class="grid" data-view="grid"></div>
-  <p id="message" class="message" hidden></p>
-  <nav id="pager" class="pager" aria-label="分页" hidden></nav>
-</section>
-
-<section class="wrap listings" id="library" aria-label="本机收藏与看过">
-  <div class="sectionhead">
-    <div>
-      <p class="eyebrow">ON THIS DEVICE</p>
-      <h2>我的收藏 / 看过</h2>
+  <section class="wrap listings" id="all" aria-labelledby="all-h">
+    <div class="shelf-head">
+      <h2 id="all-h">全部剧集</h2>
+      <p class="shelf-note" id="count" aria-live="polite"></p>
     </div>
-    <p class="hint" style="margin:0">只存在你这台设备的浏览器里，不会同步到全站。</p>
-  </div>
-  <div id="library-list" class="grid" data-view="list"></div>
-  <p id="library-empty" class="message">还没有收藏或标记看过的剧。在详情页点一下就行。</p>
-</section>
 
-<footer class="wrap">
-  <p>AI BL 韩欧目录 · 第一版</p>
-  <p id="updated">整理于 2026-12-06（上海时区）· 《侵蚀》《来源不明的爱》置顶</p>
+    <form id="search-form" role="search" class="search">
+      <label class="sr-only" for="q">搜索剧名、简介或标签</label>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="搜剧名、简介或标签" autocomplete="off">
+    </form>
+
+    <div class="filters-bar">
+      <label class="sr-only" for="region-filter">地区</label>
+      <select id="region-filter">
+        <option value="all">全部地区</option>
+        <option value="韩国">韩国</option>
+        <option value="欧洲">欧洲</option>
+        <option value="欧美联合">欧美联合</option>
+        <option value="中国">中国</option>
+        <option value="待查">地区待查</option>
+      </select>
+      <label class="sr-only" for="status-filter">状态</label>
+      <select id="status-filter">
+        <option value="all">全部状态</option>
+        <option value="连载">连载中</option>
+        <option value="完结">已完结</option>
+        <option value="即将">即将上线</option>
+      </select>
+      <label class="sr-only" for="sort-by">排序</label>
+      <select id="sort-by">
+        <option value="default">默认排序</option>
+        <option value="updated">按最近更新</option>
+        <option value="rating">按评分</option>
+        <option value="title">按剧名</option>
+      </select>
+      <div class="view-controls" role="group" aria-label="视图">
+        <button type="button" id="view-grid" class="view-switch" aria-pressed="true">海报</button>
+        <button type="button" id="view-list" class="view-switch" aria-pressed="false">列表</button>
+      </div>
+    </div>
+
+    <div id="tag-bar" class="tag-bar" aria-label="标签筛选"></div>
+
+    <div id="grid" class="grid" data-view="grid"></div>
+    <p id="message" class="message" hidden></p>
+    <nav id="pager" class="pager" aria-label="分页" hidden></nav>
+  </section>
+
+  <section class="wrap listings" id="library" aria-labelledby="lib-h">
+    <div class="shelf-head">
+      <h2 id="lib-h">我的收藏 / 看过</h2>
+      <p class="shelf-note">只存在这台设备的浏览器里，不会同步</p>
+    </div>
+    <div id="library-list" class="grid" data-view="grid"></div>
+    <p id="library-empty" class="message">还没有收藏或看过的剧。在剧集卡片或详情页点一下就行。</p>
+  </section>
+</main>
+
+<footer class="wrap site-foot">
+  <p id="updated">数据加载中</p>
+  <p>链接只放官方入口 · 每小时自动巡查官方 YouTube 频道</p>
 </footer>
 
-<button type="button" id="back-to-top" class="back-to-top" hidden>↑ 顶部</button>
-<script src="app.js?v=20261208"></script>
+<button type="button" id="back-to-top" class="back-to-top" hidden>回到顶部</button>
+<script src="app.js?v=20261209n"></script>
 </body>
 </html>

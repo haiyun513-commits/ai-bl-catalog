@@ -19,10 +19,18 @@ function row(b, d, max) {
   li.append(el('span', 'rank-no', String(b.rank)));
   const a = el('a', 'rank-poster');
   a.href = dramaUrl(b.id);
-  const img = document.createElement('img');
-  img.src = (d && (d.thumbnail || d.image)) || 'covers/placeholder.svg';
-  img.alt = ''; img.loading = 'lazy';
-  a.append(img);
+  const box = el('div', 'cover');
+  const src = d && (d.thumbnail || d.image);
+  if (src && !src.endsWith('placeholder.svg')) {
+    box.style.setProperty('--art', `url("${src}")`);
+    const img = document.createElement('img');
+    img.src = src; img.alt = ''; img.loading = 'lazy';
+    img.onload = () => box.classList.toggle('portrait', img.naturalHeight / img.naturalWidth > 1.3);
+    box.append(img);
+  } else {
+    box.classList.add('is-text');
+  }
+  a.append(box);
   li.append(a);
 
   const body = el('div', 'rank-body');
@@ -60,7 +68,7 @@ async function boot() {
   const dramas = new Map((d.items || []).map(x => [x.id, x]));
   const board = (r.board || []).slice().sort((a, b) => a.rank - b.rank);
   const max = Math.max(...board.map(b => b.total), 1);
-  $('#rank-checked').textContent = `榜单更新于 ${r.checked}${r.youtube_checked && r.youtube_checked !== r.checked ? `（YouTube 播放量 ${r.youtube_checked}）` : ''} · 共 ${board.length} 部上榜 · 点剧名看详情`;
+  $('#rank-checked').textContent = `数据截至 ${r.checked}${r.youtube_checked && r.youtube_checked !== r.checked ? `（YouTube 播放量 ${r.youtube_checked}）` : ''} · 共 ${board.length} 部上榜 · 点剧名看详情`;
   $('#rank-recipe').textContent = r.recipe || '';
   $('#rank-source').textContent = r.source_note || '';
   const list = $('#rank-list');
