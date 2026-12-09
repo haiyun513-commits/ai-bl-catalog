@@ -63,9 +63,10 @@
     try { data = text ? JSON.parse(text) : null; } catch {}
     if (!res.ok) {
       const m = (data && (data.message || data.hint)) || text || '';
-      if (/duplicate key/.test(m)) throw new Error('你已经评过这部了');
-      if (/链接|操作太快/.test(m)) throw new Error(m);
-      throw new Error('没保存成功，稍后再试');
+      const fail = msg => { const e = new Error(msg); e.raw = m; e.status = res.status; return e; };
+      if (/duplicate key/.test(m)) throw fail('你已经评过这部了');
+      if (/链接|太快|最多|太短|请先登录/.test(m)) throw fail(m);
+      throw fail('没保存成功，稍后再试');
     }
     return data;
   }
@@ -114,5 +115,7 @@
       }
     },
   };
+  api.rest = rest;
+  api.session = session;
   window.AIBL_RATINGS = api;
 })();

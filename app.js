@@ -500,6 +500,18 @@ async function boot() {
     keepPage = true;
     applyFilters();
     renderLibrary();
+    // 大家的片单：有公开片单才显示这一排
+    if (window.AIBL_LISTS?.enabled) {
+      (async () => {
+        const L = window.AIBL_LISTS, U = window.LUI;
+        const rows = await L.publicLists(0, 10);
+        if (!rows.length) return;
+        const covers = await L.covers(rows.map(l => l.id)).catch(() => new Map());
+        const dmap = new Map(all.map(x => [x.id, x]));
+        rows.forEach(l => $('#lists-row').append(U.listCard(l, covers.get(l.id), dmap)));
+        $('#lists-shelf').hidden = false;
+      })().catch(() => {});
+    }
     // 观众评分后到：不挡页面，拿到了再把卡片刷新一遍
     if (window.AIBL_RATINGS?.enabled) {
       window.AIBL_RATINGS.allStats().then(m => { audience = m; renderPage(); renderLibrary(); }).catch(() => {});
