@@ -366,15 +366,16 @@
     {
       "id": 38,
       "title_zh": "员工通道",
-      "status": "连载",
+      "status": "完结",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 EP.02、EP.03 简介均明示 New episodes every Friday；EP.01 约 2026-11-07 上线、EP.03 约 11 月下旬，已出 3 集。下集按官方周五档期推算",
-      "last_ep_date": "",
-      "next_expected": "2026-12-11",
+      "schedule_detail": "官方 EP.02、EP.03 简介均明示 New episodes every Friday；EP.06 标题注明「시즌1 최종화」（第一季最终话），2026-12-10 上线，第一季共 6 集，第二季未见官宣",
+      "last_ep_date": "2026-12-10",
+      "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=4PAhfCK-LRU",
         "https://www.youtube.com/watch?v=E78Mij3nKXI",
-        "https://www.youtube.com/watch?v=05YCERu7HLg"
+        "https://www.youtube.com/watch?v=05YCERu7HLg",
+        "https://www.youtube.com/watch?v=5TdVVBxo9FE"
       ],
       "rule": {
         "type": "weekly",
