@@ -863,12 +863,14 @@
     {
       "id": 82,
       "title_zh": "亚当x夏娃",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-10",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://www.youtube.com/watch?v=QDn60ZLQTeo"
+      ]
     },
     {
       "id": 83,
