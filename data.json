@@ -339,10 +339,10 @@
       "title_en": "BODY DOUBLE",
       "title_orig": "대역",
       "date": null,
-      "status": "完结",
+      "status": "连载",
       "region": "韩国",
       "studio": "BAD HABIT",
-      "eps": "7 集",
+      "eps": "第一季 7 集，第二季已更新 2 集",
       "rating": "⭐ 观众评分：3.9/5",
       "rating_num": 3.9,
       "description": "长得像顶流的大学生，签下苛刻合同当替身，两人距离越来越近。",
@@ -592,7 +592,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Beluluga Film",
-      "eps": "未核实",
+      "eps": "已更新 7 集（YouTube 竖屏版，总集数未核实）",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "《夜曲》角色的现代时装平行短篇。",
@@ -698,7 +698,8 @@
         "执着"
       ],
       "links": {
-        "正片入口": "https://www.youtube.com/@dirtyplay_bl"
+        "正片入口": "https://www.youtube.com/@dirtyplay_bl",
+        "iQIYI 国际站": "https://www.iq.com/album/brake-one-2026-1lzqp1bsg8x"
       },
       "image": "covers/28-brake_one.jpg",
       "thumbnail": "covers/v/28-brake_one.jpg",
@@ -722,7 +723,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "DAMGYEOL LAB",
-      "eps": "已出 2 集（总集数未核实），另有特别篇",
+      "eps": "已出 3 集（总集数未核实），另有特别篇",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "DAMGYEOL LAB 连载短剧。",
@@ -986,7 +987,7 @@
       "status": "完结",
       "region": "韩国",
       "studio": "BETWEEN US",
-      "eps": "12 集",
+      "eps": "12 集，另有特别篇",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "未说完的感情。",
@@ -1237,7 +1238,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "표태일 (Pyo Tae-il)",
-      "eps": "已出约 3 集（总集数未核实）",
+      "eps": "已更新 5 集（总集数未核实）",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "留白与关系之间的故事。",
@@ -1688,18 +1689,22 @@
       "title": "全熟 Well-Done",
       "title_zh": "全熟",
       "title_en": "Well-Done",
-      "title_orig": "",
+      "title_orig": "웰던",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "MTYT STUDIO",
-      "eps": "9 集",
+      "eps": "已更新 10 集",
       "rating": "",
       "rating_num": null,
       "description": "",
       "tags": [],
       "genres": [],
-      "links": {},
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hant/work/welldone",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b12963d605f41ef50d6d866",
+        "作者动态": "https://x.com/mtyt_studio"
+      },
       "image": "covers/78-well-done.jpg",
       "thumbnail": "covers/78-well-done.jpg",
       "bili": "",
@@ -1711,7 +1716,7 @@
       "platforms": [
         "CLIFF"
       ],
-      "research_note": "集数9据CLIFF首页卡片。缺：原名、标签、剧集页链接。"
+      "research_note": "状态、集数、入口据 CLIFF（All 10 episodes, Updated 12/10）和 NovelaPlay（连载中），2026-12-12 川儿查、欧珩核。缺：标签、简介。"
     },
     {
       "id": 86,
