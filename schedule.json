@@ -97,13 +97,15 @@
       "title_zh": "替身",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方海报明示《대역》每周六 20:00 KST 更新、NovelaPlay 周六先行；S1 共7集 2026-09-19 至 11-07（周六，MDL），NovelaPlay 标 Ongoing 且已开 Season 2（已出2集），S2 单集日期未单独公布，下集按官方周六档期推算",
-      "last_ep_date": "",
-      "next_expected": "2026-12-12",
+      "schedule_detail": "官方海报明示《대역》每周六 20:00 KST 更新、NovelaPlay 周六先行；S1 共 7 集 2026-09-19 至 11-07；S2 EP.01 2026-12-05、EP.02 2026-12-12 在官方 YouTube 上线（周六），下集按官方周六档期",
+      "last_ep_date": "2026-12-12",
+      "next_expected": "2026-12-19",
       "evidence": [
         "https://novelaplay.app/series/6ae806c914a7d894f50c28b1",
         "https://mydramalist.com/814998-body-double/discussions",
-        "https://www.instagram.com/p/DejGmQaIyxn/"
+        "https://www.instagram.com/p/DejGmQaIyxn/",
+        "https://www.youtube.com/watch?v=N_hczKVsJxg",
+        "https://www.youtube.com/watch?v=BODRxQ4XGbI"
       ],
       "rule": {
         "type": "weekly",
@@ -139,20 +141,14 @@
       "title_zh": "越界",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "最近4集CLIFF发布日期：EP.01 2026-11-02、EP.02 2026-11-12、EP.03 2026-11-22、EP.04 2026-12-02，间隔稳定10天；下一集为推算，非官方档期",
+      "schedule_detail": "CLIFF 发布日期：EP.01 2026-11-02、EP.02 11-12、EP.03 11-22、EP.04 12-02，原先间隔 10 天；但 2026-12-12 CLIFF 仍只有 4 集（Updated 12/2），当天官方 YouTube 公开的是 EP.04，不是新一集。下一集日期未知",
       "last_ep_date": "2026-12-02",
-      "next_expected": "2026-12-12",
+      "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/out-of-line",
-        "https://stringers.io/en/apps/play_com.netty.cliff.html"
-      ],
-      "rule": {
-        "type": "interval",
-        "every": 10,
-        "from": "2026-12-02",
-        "label": "约每 10 天（推算）",
-        "guess": true
-      }
+        "https://stringers.io/en/apps/play_com.netty.cliff.html",
+        "https://www.youtube.com/watch?v=6XFR_dc0Vvk"
+      ]
     },
     {
       "id": 22,
@@ -198,12 +194,13 @@
       "title_zh": "T台宝贝",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "竖屏短篇：官方预告称 EP.1 于 2026-11-19 在 YouTube 首播；官方 Instagram 12-01 发 EP.04、12-05 发 EP.05、12-06 发 EP.06，间隔不规律，无官方固定档期",
-      "last_ep_date": "2026-12-06",
+      "schedule_detail": "竖屏短篇：官方预告称 EP.1 于 2026-11-19 在 YouTube 首播；官方 Instagram 12-01 发 EP.04、12-05 发 EP.05、12-06 发 EP.06，YouTube 12-12 发 EP.7，间隔不规律，无官方固定档期",
+      "last_ep_date": "2026-12-12",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=zjka3R-1qQ8",
-        "https://www.instagram.com/reel/DgmMehkhlrl/"
+        "https://www.instagram.com/reel/DgmMehkhlrl/",
+        "https://www.youtube.com/watch?v=MnqHy7tkHDs"
       ]
     },
     {
@@ -235,13 +232,15 @@
       "title_zh": "刹车一号",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 EP.06 视频公布 EP.07 档期：2026-12-09 Heavenly/iQIYI 抢先、12-11 YouTube 会员抢先、12-15 YouTube 公开；EP.01 预告原口径为隔周五 22:00 KST，实际以单集公告为准；iQIYI 标全剧 12 集。EP.06 已于 2026-12-01 在 YouTube 公开",
-      "last_ep_date": "2026-12-08",
-      "next_expected": "2026-12-09",
+      "schedule_detail": "EP.07 已于 2026-12-09 12:00（北京时间）在 iQIYI 国际版 / Heavenly / YouTube 会员先行上线（iQIYI 标已更新 7 集、全剧 12 集）；2026-12-15 12:00 YouTube 向所有观众公开的仍是 EP.07 剪辑版，不是 EP.08。EP.08 未见官方档期。EP.01 预告原口径为隔周五 22:00 KST，实际以单集公告为准",
+      "last_ep_date": "2026-12-09",
+      "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=g_vs0kWREcM",
         "https://www.youtube.com/watch?v=Tsf3XDVkXYg",
-        "https://www.iq.com/wiki/en_us/album/brake-one-2026-1lzqp1bsg8x"
+        "https://www.iq.com/wiki/en_us/album/brake-one-2026-1lzqp1bsg8x",
+        "https://www.iq.com/play/brake-one-episode-7-nbt9ym713s?lang=en_us",
+        "https://www.youtube.com/channel/UChyYdwXPBYeFm_2x6MhfKNg"
       ]
     },
     {
@@ -249,11 +248,13 @@
       "title_zh": "残响",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "EP.01 已上线（2026-11 下旬，DAMGYEOL LAB 官方频道），仅 1 集样本，无官方更新日公告",
-      "last_ep_date": "",
+      "schedule_detail": "DAMGYEOL LAB 官方频道：EP.01 2026-11-20、EP.02 11-28、EP.03 12-08（北京时间），间隔不固定，无官方更新日公告",
+      "last_ep_date": "2026-12-08",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=twIVIkZUAEM"
+        "https://www.youtube.com/watch?v=twIVIkZUAEM",
+        "https://www.youtube.com/watch?v=8n8bjqfjlQo",
+        "https://www.youtube.com/watch?v=316rHsR5Npg"
       ]
     },
     {
@@ -463,14 +464,16 @@
       "title_zh": "余白",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03（周四）；官方 EP.04 简介与社区帖只写“每周四更新”，未点名 EP.05 或 12 月 10 日，故下一集 2026-12-10 为按周四节奏推算，非官方点名日期。另注意：CLIFF 与 NovelaPlay 同步周四更新。",
-      "last_ep_date": "2026-12-03",
-      "next_expected": "2026-12-10",
+      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03、EP.05 12-10（周四）；官方 EP.04 简介与社区帖写「每周四更新」，12-12 已发 EP.06 预告，下一集 2026-12-17 按周四节奏推算。CLIFF 与 NovelaPlay 同步周四更新。",
+      "last_ep_date": "2026-12-10",
+      "next_expected": "2026-12-17",
       "evidence": [
         "https://www.youtube.com/@drama.pyotail/videos",
         "https://www.youtube.com/watch?v=raPt4tB9f7E",
         "https://www.youtube.com/watch?v=O-ITEQBQJVU",
-        "https://aimoviectrl.com/series/yeobaeg/s1e1/"
+        "https://aimoviectrl.com/series/yeobaeg/s1e1/",
+        "https://www.youtube.com/watch?v=Yeq8rOt-29Y",
+        "https://www.youtube.com/watch?v=kbtHvgqyrqQ"
       ],
       "rule": {
         "type": "weekly",
@@ -820,14 +823,22 @@
     {
       "id": 78,
       "title_zh": "全熟",
-      "status": "未知",
-      "schedule_type": "不定期",
-      "schedule_detail": "CLIFF页标注All 9 episodes、Updated 12/2，但未见Final/完结标注，不敢判完结",
-      "last_ep_date": "2026-12-02",
-      "next_expected": "",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "制作方 MTYT STUDIO 2026-12-11 在 X 宣布：之后到完结，每周四 22:00 KST（北京时间 21:00）更新。EP.10 于 2026-12-10 上线（CLIFF 标 12/10 更新，YouTube EP.10 同日 21:00 北京时间）。EP.10 扩展版另行审核，不算新一集",
+      "last_ep_date": "2026-12-10",
+      "next_expected": "2026-12-17",
       "evidence": [
-        "https://watchcliff.com/en/work/welldone"
-      ]
+        "https://watchcliff.com/en/work/welldone",
+        "https://novelaplay.app/zh/series/6b12963d605f41ef50d6d866",
+        "https://x.com/mtyt_studio/status/2131252566252228722",
+        "https://www.youtube.com/watch?v=AtNOMcx4SHw"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 4,
+        "label": "每周四 22:00 KST"
+      }
     },
     {
       "id": 79,
