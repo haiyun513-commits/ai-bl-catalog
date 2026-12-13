@@ -194,13 +194,14 @@
       "title_zh": "T台宝贝",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "竖屏短篇：官方预告称 EP.1 于 2026-11-19 在 YouTube 首播；官方 Instagram 12-01 发 EP.04、12-05 发 EP.05、12-06 发 EP.06，YouTube 12-12 发 EP.7，间隔不规律，无官方固定档期",
-      "last_ep_date": "2026-12-12",
+      "schedule_detail": "竖屏短篇：官方预告称 EP.1 于 2026-11-19 在 YouTube 首播；官方 Instagram 12-01 发 EP.04、12-05 发 EP.05、12-06 发 EP.06，YouTube 12-12 发 EP.7、12-13 发 EP.8，间隔不规律，无官方固定档期",
+      "last_ep_date": "2026-12-13",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=zjka3R-1qQ8",
         "https://www.instagram.com/reel/DgmMehkhlrl/",
-        "https://www.youtube.com/watch?v=MnqHy7tkHDs"
+        "https://www.youtube.com/watch?v=MnqHy7tkHDs",
+        "https://www.youtube.com/watch?v=-G6RG-vE7iE"
       ]
     },
     {
@@ -863,13 +864,14 @@
     {
       "id": 81,
       "title_zh": "BARE",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-13",
       "next_expected": "",
       "evidence": [
-        "https://watchcliff.com/en"
+        "https://watchcliff.com/en",
+        "https://www.youtube.com/watch?v=1RR9mZ_JGKg"
       ]
     },
     {
@@ -1337,12 +1339,16 @@
     {
       "id": 117,
       "title_zh": "近距离接触",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "",
       "last_ep_date": "",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://www.youtube.com/watch?v=8UorkXaK2Vk",
+        "https://www.youtube.com/watch?v=a6UNjBdPosE",
+        "https://novelaplay.app/series/6b10113e9487345d9e23c40e"
+      ]
     },
     {
       "id": 118,
@@ -1371,13 +1377,15 @@
       "title_zh": "亲爱的",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "第三方SCENEFOLD称每月10/20/30日更新，未见官方原文，未按官方档期采信；已见EP.6",
-      "last_ep_date": "",
+      "schedule_detail": "第三方SCENEFOLD称每月10/20/30日更新，未见官方原文，未按官方档期采信；官方 YouTube 已见 EP.09，SCENEFOLD 列 EP.09 为 2026-12-09",
+      "last_ep_date": "2026-12-09",
       "next_expected": "",
       "evidence": [
         "https://scenefold.tv/en/works/UCU1gSo2WBtlZelce4lrb2TQ-darling-NMa_9yoM",
         "https://blaiva.com/magazine/en/new-2026-11-07.html",
-        "https://theaiflix.com/ai/genre/comedy"
+        "https://theaiflix.com/ai/genre/comedy",
+        "https://www.youtube.com/watch?v=JgRzWpo-VMk",
+        "https://www.youtube.com/watch?v=NIKddnunzvo"
       ]
     },
     {
