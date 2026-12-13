@@ -592,7 +592,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Beluluga Film",
-      "eps": "已更新 7 集（YouTube 竖屏版，总集数未核实）",
+      "eps": "已更新 8 集（YouTube 竖屏版，总集数未核实）",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "《夜曲》角色的现代时装平行短篇。",
@@ -2207,7 +2207,7 @@
       "status": "完结",
       "region": "韩国",
       "studio": "Late Blue Night",
-      "eps": "第一季 8 集；第二季 8 集（FOD 版）",
+      "eps": "第一季 8 集；第二季 8 集（FOD 版）；YouTube 现代 AU 外传已更新 13 集，另有冬季特别篇",
       "rating": "",
       "rating_num": null,
       "description": "朝鲜时代，隐居多年的贵族少爷遇上为他裁衣的针线匠，不知对方藏着秘密。",
@@ -2222,7 +2222,10 @@
       "links": {
         "正片入口": "https://www.heavenly.tv/detail/1189/침향-시즌2",
         "FOD 第一季": "https://fod.fujitv.co.jp/title/817h",
-        "FOD 第二季": "https://fod.fujitv.co.jp/title/30ng"
+        "FOD 第二季": "https://fod.fujitv.co.jp/title/30ng",
+        "YouTube 现代 AU 外传 EP.13": "https://www.youtube.com/watch?v=KNo5APXeSo8",
+        "YouTube 现代 AU 外传 EP.07–13 合辑": "https://www.youtube.com/watch?v=sokXF3WPqTM",
+        "YouTube 冬季特别篇预告": "https://www.youtube.com/watch?v=Eu3KGyIGICc"
       },
       "image": "covers/100-chimhyang-scent-of-the-needle.jpg",
       "thumbnail": "covers/v/100-chimhyang-scent-of-the-needle.jpg",
@@ -2237,7 +2240,7 @@
         "FOD",
         "YouTube"
       ],
-      "research_note": "据资料库v1（2026-12-06快照）：第一季已从YouTube下架，转Heavenly与日本FOD播出（含第二季）；现代篇外传仍在YouTube，共9集。正片集数未核实。缺：海报、标签、链接。"
+      "research_note": "据资料库v1（2026-12-06快照）：第一季已从YouTube下架，转Heavenly与日本FOD播出（含第二季）；现代篇外传仍在YouTube，2026-12-13 核到 EP.13 及 EP.07–13 合辑，另发冬季特别篇预告。正片集数未核实。缺：海报、标签、链接。"
     },
     {
       "id": 101,
@@ -3947,10 +3950,10 @@
       "title_en": "",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "中国",
       "studio": "wuc-dc",
-      "eps": "8 集",
+      "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
       "description": "",
@@ -4313,21 +4316,28 @@
     },
     {
       "id": 117,
-      "title": "近距离接触",
+      "title": "近距离接触 CLOSE QUARTERS",
       "title_zh": "近距离接触",
-      "title_en": "",
+      "title_en": "CLOSE QUARTERS",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "待查",
-      "studio": "",
-      "eps": "",
+      "studio": "Naughty Jar（욕망의 항아리）",
+      "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
       "description": "",
       "tags": [],
-      "genres": [],
-      "links": {},
+      "genres": [
+        "动作",
+        "犯罪",
+        "悬疑"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@Naughty_j",
+        "NovelaPlay": "https://novelaplay.app/series/6b10113e9487345d9e23c40e"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -4336,8 +4346,11 @@
       "added_at": "2026-12-07T00:00:00.000Z",
       "ratings": [],
       "my_rating": null,
-      "platforms": [],
-      "research_note": "查重结论：未找到证据表明与库内 #51《近到无法离开》Too Close to Leave 是同一部，暂按独立条目处理。#51 官方站 tctl.normvoyd.com（已打开）显示：英文名 Too Close to Leave、制作 NØRM + VØYD × SHU.STUDIO、主角 Victor Moretti 与 Eli Carter、Season One 共 33 集、英文竖屏犯罪爱情；其自然中文译名是「近到无法离开」而非「近距离接触」，剧情/人物/集数均无与「近距离接触」重合的已核证据。以「近距离接触 AI动漫/韩国/BL」多轮检索未打开到任何同名官方剧集页、CLIFF 页、MyDramaList 页或官方 YouTube 播放列表，故英文名/原名/制作方/地区/集数全部留空，未核实。证据链接：https://tctl.normvoyd.com/"
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "2026-12-13 川儿交件、欧珩核对：官方 YouTube 频道 욕망의 항아리（@Naughty_j）有「CLOSE QUARTERS | EP.08 미끼」「EP.09 Bad Kitty」；NovelaPlay 剧目页标 Naughty Jar 制作、类型 Action / Crime & Mystery。中文名为观众用名，非官方译名。与 #51《近到无法离开》、#120《亲爱的》不是同一部。简介、韩文原名、官方 X 账号待人工核。"
     },
     {
       "id": 119,
@@ -4374,16 +4387,18 @@
       "title_en": "Darling",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "待查",
-      "studio": "",
-      "eps": "",
+      "studio": "Naughty Jar（욕망의 항아리）",
+      "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
       "description": "",
       "tags": [],
       "genres": [],
-      "links": {},
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=JgRzWpo-VMk"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -4392,8 +4407,10 @@
       "added_at": "2026-12-07T00:00:00.000Z",
       "ratings": [],
       "my_rating": null,
-      "platforms": [],
-      "research_note": "核查 mydearest 是否同一部：结论为倾向不同一部。Bilibili 检索结果（粉丝搬运区，已检索）中亲爱的/Darling EP1 与《My Dearest》我最亲爱的 被并列为两个不同条目分别搬运，说明在搬运口径里 Darling 与 My Dearest 不是同一部；另 Facebook 2026-09-30 的 BLSFLIX 海报帖把 My Dearest (2026) 列为独立 AI BL 条目，亦未与 Darling 互指。故本条只保留 Darling，title_en 写 Darling，不并入 My Dearest。官方来源未找到：未打开到官方 YouTube/CLIFF/MyDramaList 页，制作方、原名、地区均留空。用户截图口径 12 集属截图口径未核实，不写入 eps；Bilibili 粉丝搬运只核到 EP1 标题存在，不作集数依据。links 不写 Bilibili 粉丝搬运链接（非官方）。"
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "核查 mydearest 是否同一部：结论为倾向不同一部。Bilibili 检索结果（粉丝搬运区，已检索）中亲爱的/Darling EP1 与《My Dearest》我最亲爱的 被并列为两个不同条目分别搬运，说明在搬运口径里 Darling 与 My Dearest 不是同一部；另 Facebook 2026-09-30 的 BLSFLIX 海报帖把 My Dearest (2026) 列为独立 AI BL 条目，亦未与 Darling 互指。故本条只保留 Darling，title_en 写 Darling，不并入 My Dearest。官方来源未找到：未打开到官方 YouTube/CLIFF/MyDramaList 页，制作方、原名、地区均留空。用户截图口径 12 集属截图口径未核实，不写入 eps；Bilibili 粉丝搬运只核到 EP1 标题存在，不作集数依据。links 不写 Bilibili 粉丝搬运链接（非官方）。 2026-12-13 更新：川儿交件、欧珩核对，官方 YouTube 频道 욕망의 항아리（@Naughty_j）已找到，有「❤️Darling❤️ EP.01」至「EP.09」；制作方据 NovelaPlay 写 Naughty Jar；SCENEFOLD 列第一季 9 集、Ongoing。与 #117《近距离接触》同一制作方，不是同一部。"
     },
     {
       "id": 121,
