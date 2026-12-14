@@ -15,30 +15,56 @@
   }
   function saveSession(s) {
     const keep = s && { access_token: s.access_token, refresh_token: s.refresh_token,
-      expires_at: s.expires_at || Math.floor(Date.now() / 1000) + (s.expires_in || 3600), user_id: s.user?.id || s.user_id };
+      expires_at: s.expires_at || Math.floor(Date.now() / 1000) + (s.expires_in || 3600), user_id: s.user?.id || s.user_id,
+      email: (s.user ? s.user.email : s.email) || '' };
     try { localStorage.setItem(SESSION, JSON.stringify(keep)); } catch {}
     return keep;
   }
 
+  function forget() { try { localStorage.removeItem(SESSION); } catch {} }
+
+  // 后台的英文报错换成人话
+  function authMessage(status, data) {
+    const code = data.error_code || data.code || '', m = data.msg || data.error_description || data.message || '';
+    if (status === 429 || /rate_limit/.test(code)) return '发得太勤了，过一会儿再试';
+    if (/otp_expired|invalid.*token|expired/i.test(code + m)) return '验证码不对或者过期了，看一眼最新那封邮件';
+    if (/email_address_invalid|validation_failed|invalid.*email/i.test(code + m)) return '邮箱好像写错了，检查一下';
+    if (/not_authorized|sending|smtp/i.test(code + m)) return '邮件没发出去，稍后再试';
+    return '没成功，稍后再试';
+  }
   async function authCall(path, body) {
     const res = await fetch(`${URL_}/auth/v1/${path}`, {
       method: 'POST',
       headers: { apikey: KEY, 'Content-Type': 'application/json' },
       body: JSON.stringify(body || {}),
-    });
+    }).catch(() => { throw new Error('网络不通，稍后再试'); });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(data.msg || data.error_description || data.message || '登录失败');
+    if (!res.ok) { const e = new Error(authMessage(res.status, data)); e.status = res.status; throw e; }
     return data;
   }
 
   // 拿一个能用的身份：没有就匿名登录，快过期就续期。
+  let renewing = null;
   async function session(create) {
     let s = readSession();
     const now = Math.floor(Date.now() / 1000);
     if (s && s.expires_at - 60 > now) return s;
     if (s && s.refresh_token) {
-      try { return saveSession(await authCall('token?grant_type=refresh_token', { refresh_token: s.refresh_token })); }
-      catch { /* 续不上就重新登录 */ }
+      // 几个请求同时要续期，只续一次，不然票会互相作废
+      renewing = renewing || authCall('token?grant_type=refresh_token', { refresh_token: s.refresh_token })
+        .then(saveSession).finally(() => { renewing = null; });
+      try { return await renewing; }
+      catch (e) {
+        // 邮箱账号不能悄悄换成匿名身份：网络问题就等下次，真过期了就请人重新登录
+        if (s.email) {
+          if (!e.status || e.status >= 500 || e.status === 429) throw e;
+          forget();
+          window.dispatchEvent(new CustomEvent('aibl:expired'));
+          if (create) throw new Error('登录过期了，重新登录一下');
+          return null;
+        }
+        /* 匿名身份续不上就重新来一个 */
+      }
     }
     if (!create) return null;
     return saveSession(await authCall('signup', {}));
@@ -117,5 +143,14 @@
   };
   api.rest = rest;
   api.session = session;
+  api.current = readSession;
+  api.saveSession = saveSession;
+  api.authCall = authCall;
+  api.forget = forget;
+  api.signOut = async () => {
+    const s = await session(false).catch(() => null);
+    if (s) await fetch(`${URL_}/auth/v1/logout?scope=local`, { method: 'POST', headers: { apikey: KEY, Authorization: `Bearer ${s.access_token}` } }).catch(() => {});
+    forget();
+  };
   window.AIBL_RATINGS = api;
 })();

@@ -436,7 +436,8 @@ async function boot() {
     const sid = String(item.id);
     const paint = () => { b.textContent = set.has(sid) ? on : off; b.setAttribute('aria-pressed', String(set.has(sid))); };
     paint();
-    b.onclick = () => { if (set.has(sid)) set.delete(sid); else set.add(sid); writeSet(key, set); paint(); };
+    b.onclick = () => { if (set.has(sid)) set.delete(sid); else set.add(sid); writeSet(key, set); paint(); window.AIBL_ACCOUNT?.changed(sid); };
+    window.addEventListener('aibl:marks', () => { set.clear(); readSet(key).forEach(x => set.add(x)); paint(); });
     return b;
   };
   const favBtn = mk(favs, STORAGE_FAV, '已收藏', '收藏');

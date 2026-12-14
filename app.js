@@ -166,6 +166,7 @@ function toggleBtn(set, key, id, on, off) {
     writeSet(key, set);
     paint();
     renderLibrary();
+    window.AIBL_ACCOUNT?.changed(id);
   };
   return b;
 }
@@ -525,6 +526,12 @@ async function boot() {
     msg.textContent = '目录加载失败，请稍后刷新。';
   }
 }
+
+// 登录、退出或从别的设备同步过来以后，重新读一遍收藏
+window.addEventListener('aibl:marks', () => {
+  [[favs, STORAGE_FAV], [seen, STORAGE_SEEN]].forEach(([set, key]) => { set.clear(); readSet(key).forEach(id => set.add(id)); });
+  if (all.length) { renderPage(); renderLibrary(); }
+});
 
 $('#search-form')?.addEventListener('submit', e => {
   e.preventDefault();
