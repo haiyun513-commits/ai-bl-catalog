@@ -1,6 +1,6 @@
 'use strict';
 // 邮箱登录和收藏同步。不登录也能用：收藏照旧存在浏览器里；登录以后多存一份到后台，换设备就能带走。
-// 登录不用密码：填邮箱，收一串数字，填进来。没用过的邮箱会自动建一个账号。
+// 邮箱加密码，不发验证邮件，所以忘了密码暂时找不回来，只能在还登录着的设备上改。
 (() => {
   const R = window.AIBL_RATINGS, U = window.LUI, cfg = window.AIBL_CONFIG || {};
   const FAV = 'aibl-fav-v1', SEEN = 'aibl-seen-v1', DIRTY = 'aibl-marks-dirty-v1', CODES = 'aibl-list-codes-v1';
@@ -59,15 +59,15 @@
   }
 
   // ---------- 登录 ----------
-  async function finish(mail, code) {
+  async function finish(mail, pw, isNew) {
     // 这台设备上匿名打过分、建过片单的，先领一张票，登录以后搬到账号名下
     const before = R.current();
     let ticket = null;
     if (before && !before.email) {
       ticket = await R.rest('rpc/make_merge_ticket', { method: 'POST', auth: true, body: {} }).catch(() => null);
     }
-    const s = await R.authCall('verify', { type: 'email', email: mail, token: code });
-    if (!s.access_token) throw new Error('登录没成功，重新发一次验证码试试');
+    const s = await R.authCall(isNew ? 'signup' : 'token?grant_type=password', { email: mail, password: pw });
+    if (!s.access_token) throw new Error('现在还建不了账号，晚点再来试试');
     R.saveSession(s);
     let moved = true;
     if (ticket) moved = await R.rest('rpc/claim_merge_ticket', { method: 'POST', auth: true, body: { p_token: ticket } }).then(() => true, () => false);
@@ -102,81 +102,70 @@
     finally { btn.disabled = false; btn.textContent = old; }
   }
 
+  // 密码格：带「显示」按钮，免得手机上打错看不见
+  function passwordField(label, auto, hint) {
+    const wrap = el('label', 'field', label), row = el('span', 'login-pass'), input = el('input');
+    Object.assign(input, { type: 'password', name: 'password', autocomplete: auto, required: true, maxLength: 72, placeholder: hint || '' });
+    const eye = button('显示', 'login-text', () => {
+      const show = input.type === 'password';
+      input.type = show ? 'text' : 'password'; eye.textContent = show ? '隐藏' : '显示'; input.focus();
+    });
+    row.append(input, eye); wrap.append(row);
+    return { wrap, input };
+  }
+  const tooShort = p => { if ([...p].length < 8) throw new Error('密码至少 8 位'); };
+
   function openLogin() {
     const box = el('div', 'login');
     const close = U.dialog('登录', box);
-    stepMail('');
+    show(false, '');
 
-    function stepMail(value) {
+    function show(isNew, value) {
       box.innerHTML = '';
       const f = el('form', 'sheet-form');
-      f.append(el('p', 'login-lead', '登录以后，收藏、看过、打的分和片单都跟着你走，换手机也在。'));
+      const tabs = el('div', 'login-tabs'); tabs.setAttribute('role', 'group'); tabs.setAttribute('aria-label', '登录还是建账号');
+      [['登录', false], ['第一次来', true]].forEach(([text, v]) => {
+        const b = button(text, 'login-tab', () => { if (v !== isNew) show(v, input.value); });
+        b.setAttribute('aria-pressed', String(v === isNew));
+        tabs.append(b);
+      });
+      f.append(tabs, el('p', 'login-lead', isNew ? '填个邮箱，设个密码，就建好了。收藏、看过、打的分和片单都跟着你走。' : '登录以后，收藏、看过、打的分和片单都在。'));
       const wrap = el('label', 'field', '邮箱');
       const input = el('input');
-      Object.assign(input, { type: 'email', name: 'email', autocomplete: 'email', required: true, maxLength: 120, value, placeholder: 'name@example.com' });
+      Object.assign(input, { type: 'email', name: 'email', autocomplete: 'username', required: true, maxLength: 120, value, placeholder: 'name@example.com' });
       input.setAttribute('inputmode', 'email');
       wrap.append(input);
-      const go = el('button', 'btn btn-main login-go', '发送验证码');
+      const pass = passwordField(isNew ? '设个密码' : '密码', isNew ? 'new-password' : 'current-password', isNew ? '至少 8 位' : '');
+      const go = el('button', 'btn btn-main login-go', isNew ? '建账号' : '登录');
       const note = el('p', 'login-note'); note.setAttribute('role', 'status');
-      const fine = el('p', 'sheet-note', '不用密码，也不用注册，第一次用会自动建账号。邮箱只用来登录，不发广告。');
-      const a = el('a', 'login-link', '隐私说明'); a.href = 'privacy.html'; a.target = '_blank';
-      fine.append(' ', a);
-      f.append(wrap, go, note, fine);
+      f.append(wrap, pass.wrap);
+      if (isNew) f.append(el('p', 'login-warn', '密码自己记好，现在忘了还没法找回。'));
+      f.append(go, note);
+      const fine = el('p', 'sheet-note', isNew ? '我们不会往这个邮箱发东西。' : '忘了密码的话，在还登录着的设备上点「我的账号」可以改。');
+      if (isNew) { const a = el('a', 'login-link', '隐私说明'); a.href = 'privacy.html'; a.target = '_blank'; fine.append(' ', a); }
+      f.append(fine);
+      [input, pass.input].forEach(i => { i.oninput = () => { note.textContent = ''; note.classList.remove('is-bad'); }; });
       f.onsubmit = e => {
         e.preventDefault();
-        const mail = input.value.trim().toLowerCase();
-        busy(go, '正在发…', note, async () => { await send(mail); stepCode(mail); });
+        const mail = input.value.trim().toLowerCase(), pw = pass.input.value;
+        busy(go, isNew ? '正在建…' : '正在登录…', note, async () => {
+          if (isNew) tooShort(pw);
+          done(await finish(mail, pw, isNew), isNew);
+        });
       };
       box.append(f);
-      input.focus();
+      (value ? pass.input : input).focus();
     }
 
-    function stepCode(mail) {
-      box.innerHTML = '';
-      const f = el('form', 'sheet-form');
-      const lead = el('p', 'login-lead', '验证码发到了 ');
-      lead.append(el('b', '', mail));
-      f.append(lead);
-      const wrap = el('label', 'field', '验证码');
-      const input = el('input', 'login-code');
-      Object.assign(input, { type: 'text', name: 'code', autocomplete: 'one-time-code', required: true, maxLength: 10, placeholder: '······' });
-      input.setAttribute('inputmode', 'numeric');
-      wrap.append(input);
-      const go = el('button', 'btn btn-main login-go', '登录');
-      const note = el('p', 'login-note'); note.setAttribute('role', 'status');
-      const row = el('div', 'login-row');
-      const again = button('重新发送', 'login-text');
-      row.append(again, button('换个邮箱', 'login-text', () => stepMail(mail)));
-      f.append(wrap, go, note, row, el('p', 'sheet-note', '一两分钟还没到，看看垃圾邮件。'));
-      f.onsubmit = e => {
-        e.preventDefault();
-        const code = input.value.replace(/\D/g, '');
-        if (code.length < 6) { note.textContent = '验证码没填全'; note.classList.add('is-bad'); return; }
-        busy(go, '正在登录…', note, async () => { const moved = await finish(mail, code); done(moved); });
-      };
-      input.oninput = () => { note.textContent = ''; note.classList.remove('is-bad'); };
-      let left = 60;
-      const tick = () => {
-        again.disabled = left > 0;
-        again.textContent = left > 0 ? `${left} 秒后可以重新发送` : '重新发送';
-        if (left-- > 0 && again.isConnected) setTimeout(tick, 1000);
-      };
-      again.onclick = () => busy(again, '正在发…', note, async () => { await send(mail); left = 60; }).then(tick);
-      box.append(f);
-      tick();
-      input.focus();
-    }
-
-    function done(moved) {
+    function done(moved, isNew) {
       paint();
       box.innerHTML = '';
       const n = readSet(FAV).size, s = readSet(SEEN).size;
-      box.append(el('p', 'login-lead', `登录好了。收藏 ${n} 部，看过 ${s} 部，都存到账号里了。`));
+      box.append(el('p', 'login-lead', `${isNew ? '账号建好了' : '登录好了'}。收藏 ${n} 部，看过 ${s} 部，都存到账号里了。`));
       if (!moved) box.append(el('p', 'sheet-note', '之前在这台设备上打的分和片单没搬过来，片单可以用编辑码找回。'));
       box.append(button('好', 'btn btn-main login-go', () => { close(); refreshPage(); }));
     }
   }
-  const send = mail => R.authCall('otp', { email: mail, create_user: true });
 
   // 片单页、详情页里「哪些是我的」是打开页面时算的，登录或退出以后重新加载最稳
   function refreshPage() {
@@ -192,6 +181,22 @@
     const note = el('p', 'login-note'); note.setAttribute('role', 'status');
     const out = button('退出登录', 'btn login-go');
     out.onclick = () => busy(out, '正在退出…', note, async () => { await signOut(); close(); paint(); tell(); refreshPage(); });
+    const change = button('改密码', 'login-text', () => {
+      box.innerHTML = '';
+      const f = el('form', 'sheet-form'), pass = passwordField('新密码', 'new-password', '至少 8 位');
+      const go = el('button', 'btn btn-main login-go', '改好'), n1 = el('p', 'login-note'); n1.setAttribute('role', 'status');
+      pass.input.oninput = () => { n1.textContent = ''; n1.classList.remove('is-bad'); };
+      f.onsubmit = e => {
+        e.preventDefault();
+        busy(go, '正在改…', n1, async () => {
+          tooShort(pass.input.value);
+          await R.changePassword(pass.input.value);
+          box.innerHTML = '';
+          box.append(el('p', 'login-lead', '密码改好了，下次登录用新的。'), button('好', 'btn btn-main login-go', close));
+        });
+      };
+      f.append(pass.wrap, go, n1); box.append(f); pass.input.focus();
+    });
     const del = button('删除账号', 'login-text login-danger', () => {
       box.innerHTML = '';
       box.append(el('p', 'login-lead', '删掉以后，账号里的收藏、看过、评分、短评和片单全都没了，找不回来。'));
@@ -205,7 +210,8 @@
       const row = el('div', 'login-row'); row.append(button('不删了', 'btn', close), yes);
       box.append(row, n2);
     });
-    box.append(lead, stat, out, note, el('p', 'sheet-note', '退出以后，这台设备上的收藏会清掉，账号里的还在，再登录就回来。'), del);
+    const links = el('div', 'login-row'); links.append(change, del);
+    box.append(lead, stat, out, note, el('p', 'sheet-note', '退出以后，这台设备上的收藏会清掉，账号里的还在，再登录就回来。'), links);
   }
 
   // ---------- 页面上的入口 ----------

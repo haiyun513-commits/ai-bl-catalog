@@ -26,16 +26,19 @@
   // 后台的英文报错换成人话
   function authMessage(status, data) {
     const code = data.error_code || data.code || '', m = data.msg || data.error_description || data.message || '';
-    if (status === 429 || /rate_limit/.test(code)) return '发得太勤了，过一会儿再试';
-    if (/otp_expired|invalid.*token|expired/i.test(code + m)) return '验证码不对或者过期了，看一眼最新那封邮件';
+    if (status === 429 || /rate_limit/.test(code)) return '试得太勤了，过一会儿再来';
+    if (/invalid_credentials|invalid login/i.test(code + m)) return '邮箱或者密码不对';
+    if (/user_already_exists|email_exists|already registered/i.test(code + m)) return '这个邮箱有账号了，点左边「登录」';
+    if (/same_password/.test(code)) return '跟原来的密码一样，换一个';
+    if (/weak_password/.test(code)) return '密码太简单了，换个长一点的';
+    if (/signup_disabled|provider_disabled/.test(code)) return '现在还建不了账号，晚点再来试试';
     if (/email_address_invalid|validation_failed|invalid.*email/i.test(code + m)) return '邮箱好像写错了，检查一下';
-    if (/not_authorized|sending|smtp/i.test(code + m)) return '邮件没发出去，稍后再试';
     return '没成功，稍后再试';
   }
-  async function authCall(path, body) {
+  async function authCall(path, body, { method = 'POST', token } = {}) {
     const res = await fetch(`${URL_}/auth/v1/${path}`, {
-      method: 'POST',
-      headers: { apikey: KEY, 'Content-Type': 'application/json' },
+      method,
+      headers: { apikey: KEY, 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) },
       body: JSON.stringify(body || {}),
     }).catch(() => { throw new Error('网络不通，稍后再试'); });
     const data = await res.json().catch(() => ({}));
@@ -147,6 +150,10 @@
   api.saveSession = saveSession;
   api.authCall = authCall;
   api.forget = forget;
+  api.changePassword = async pw => {
+    const s = await session(true);
+    await authCall('user', { password: pw }, { method: 'PUT', token: s.access_token });
+  };
   api.signOut = async () => {
     const s = await session(false).catch(() => null);
     if (s) await fetch(`${URL_}/auth/v1/logout?scope=local`, { method: 'POST', headers: { apikey: KEY, Authorization: `Bearer ${s.access_token}` } }).catch(() => {});

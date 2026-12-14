@@ -2,6 +2,6 @@
 window.AIBL_CONFIG = {
   supabaseUrl: 'https://eizcuefrnuywozywenct.supabase.co',
   supabaseAnonKey: 'sb_publishable_ipoL2YSLzmnqjRuA_Xaelw_dbNdSSOA',
-  // 邮箱登录的开关：后台的表、发信都弄好了再改成 true
+  // 邮箱登录的开关：后台的表建好、Confirm email 关掉以后再改成 true
   emailLogin: false,
 };
