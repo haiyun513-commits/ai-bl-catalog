@@ -187,9 +187,10 @@ async function boot() {
     fetch('data.json', { cache: 'no-store' }).then(r => r.json()),
   ]);
   sched = s.items || [];
-  checked = s.checked || fmt(new Date());
+  // 取所有剧里最近一集的上线日期，巡查一更新就跟着变，不用手改
+  checked = (s.items || []).map(i => i.last_ep_date).filter(Boolean).sort().pop() || s.checked || fmt(new Date());
   (d.items || []).forEach(x => dramas.set(x.id, x));
-  $('#cal-checked').textContent = `更新信息核查于 ${checked} · 点剧名看详情`;
+  $('#cal-checked').textContent = `剧集更新到 ${checked} · 点剧名看详情`;
   const want = new URLSearchParams(location.search).get('m');
   const now = new Date();
   view = { y: now.getFullYear(), m: now.getMonth() };
