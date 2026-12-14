@@ -2186,6 +2186,118 @@
         "https://watchcliff.com/zh-Hans/work/when-the-prince-loves-the-prince",
         "https://watchcliff.com/en/creator/snows"
       ]
+    },
+    {
+      "id": 184,
+      "title_zh": "伊安 x 载允",
+      "status": "连载",
+      "schedule_type": "节奏推算",
+      "schedule_detail": "正片和特别篇从 10-23 起每周五 19:00（北京时间）一支，没断过：EP5 11-06，特别篇 11-13、11-20、11-27，EP6 12-04，EP7 12-11；官方未公布更新周期，下集为推算",
+      "last_ep_date": "2026-12-11",
+      "next_expected": "2026-12-18",
+      "evidence": [
+        "https://www.youtube.com/watch?v=_JdzQtGjl6c",
+        "https://www.youtube.com/watch?v=dJpDEhm9TK8",
+        "https://www.youtube.com/watch?v=RNr4Pm0td7Y",
+        "https://novelaplay.app/zh/series/6ac4b59eafbda21488652225"
+      ]
+    },
+    {
+      "id": 185,
+      "title_zh": "宜俊侑安",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集的日期官方页面没写",
+      "last_ep_date": "2026-12-11",
+      "next_expected": "2026-12-20",
+      "evidence": [
+        "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1",
+        "https://www.youtube.com/watch?v=MoetIJlz5oo",
+        "https://www.youtube.com/watch?v=2ztM02JzHlI",
+        "https://www.youtube.com/watch?v=Cf_jbAC5k04"
+      ]
+    },
+    {
+      "id": 186,
+      "title_zh": "视差",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 11-15、EP.02 11-23、EP.03 12-03、EP.04 12-13（北京时间），间隔 8 到 10 天；官方未公布更新周期",
+      "last_ep_date": "2026-12-13",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=eDJ6DY37LRo",
+        "https://www.youtube.com/watch?v=QdLBKFmm1Ew",
+        "https://www.youtube.com/watch?v=__EvMc0TScA",
+        "https://www.youtube.com/watch?v=o9fzscMiSv8"
+      ]
+    },
+    {
+      "id": 187,
+      "title_zh": "副作用",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP 01 09-27、EP 02 10-03、EP 03 10-10、EP 04 10-17、EP 05 11-07、EP 06 11-16、EP 07 12-01；官方未公布更新周期",
+      "last_ep_date": "2026-12-01",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=BxaRx1RB524",
+        "https://www.youtube.com/watch?v=USeaG1ex9h4",
+        "https://www.youtube.com/watch?v=bku0hlwgq5s",
+        "https://www.youtube.com/watch?v=OWhCf093XgI"
+      ]
+    },
+    {
+      "id": 188,
+      "title_zh": "不该爱上的人",
+      "status": "完结",
+      "schedule_type": "官方公布",
+      "schedule_detail": "已完结：官方 YouTube EP.01 10-11 到 EP.07（Fin.）10-17，每天一集",
+      "last_ep_date": "2026-10-17",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=kSygRDiZXwA",
+        "https://www.youtube.com/watch?v=b9hSa2IPnLw",
+        "https://novelaplay.app/zh/series/6add84a4112db0cc9851baae"
+      ]
+    },
+    {
+      "id": 189,
+      "title_zh": "ROWEN",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "正片日期未公布。NovelaPlay 作品页显示预告 2、预告 3 将在 2026-12-19 18:00（北京时间）放出",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/zh/series/6b12b08e85a4a3d6aea26ef3"
+      ]
+    },
+    {
+      "id": 190,
+      "title_zh": "爱在第一个谎言",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-14",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/love-at-first-lie",
+        "https://watchcliff.com/en/creator/itsnormalla"
+      ]
+    },
+    {
+      "id": 191,
+      "title_zh": "纯粹执念",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "制作方 CLIFF 主页写明每周更新（매주 새 에피소드 공개），没说周几。第 1 集 12-13，第 2 集 12-14（北京时间）",
+      "last_ep_date": "2026-12-14",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/pure-obsession",
+        "https://watchcliff.com/ko/creator/pureobsession"
+      ]
     }
   ]
 }

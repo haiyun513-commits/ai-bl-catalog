@@ -5807,6 +5807,343 @@
         "CLIFF"
       ],
       "research_note": "中文名和人物设定据制作方在 CLIFF 主页的中文说明。CLIFF 分级 18+，每集都需成人验证，正片内容未核。制作方国家未写明，地区记待查。CLIFF 在韩国地区不提供。总集数未公布。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 184,
+      "title": "伊安 x 载允 Ian x Jaeyoon",
+      "title_zh": "伊安 x 载允",
+      "title_en": "Ian x Jaeyoon",
+      "title_orig": "이안 x 재윤",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "RAMI",
+      "eps": "正片已更新 7 集，另有特别篇 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "为了见一个人，每天都去那家咖啡店。后来换了个地方碰上，对方问是不是在哪见过，只好装作第一次见。",
+      "tags": [
+        "咖啡店",
+        "暗恋",
+        "日常",
+        "从朋友到恋人"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-09-25",
+      "links": {
+        "正片入口": "https://www.youtube.com/@ian.jaeyoon",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6ac4b59eafbda21488652225"
+      },
+      "image": "covers/184-poster.jpg",
+      "thumbnail": "covers/v/184.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 284,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名和简介据 NovelaPlay 官方中文页。制作方在 NovelaPlay 署名 라미，频道邮箱写作 rami。频道里另有几乎每天一支的竖屏短集，编号单独排（12-14 到 Ep64-1），集数栏和热度榜只算横屏正片和特别篇；首播日按正片第 1 集。NovelaPlay 的第 6、7 集是加长版。频道没写国家，韩语对白、韩国节日特别篇，地区记韩国。总集数未公布。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 185,
+      "title": "宜俊侑安 Ijun & Yuan",
+      "title_zh": "宜俊侑安",
+      "title_en": "Ijun & Yuan",
+      "title_orig": "이준유안",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "로베",
+      "eps": "第一季 11 集完结，第二季已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "新人侑安家里漏水，没地方睡，面无表情的组长宜俊把自己家借给他住一个月，条件是在家不许叫组长。",
+      "tags": [
+        "同居",
+        "上司下属",
+        "办公室恋爱",
+        "吃醋"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
+      "aired": "2026-11-04",
+      "links": {
+        "正片入口": "https://www.youtube.com/@junanzip2",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1"
+      },
+      "image": "covers/185-poster.jpg",
+      "thumbnail": "covers/v/185.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 285,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名据 NovelaPlay 官方中文页和中文海报；英文名按官方海报上的罗马字，非官方译名。YouTube 到第 11 集（8-9、10-11 集各合成一支），第二季第 1 集目前只在 NovelaPlay，那边连着编号叫第 12 集，上线日期页面没写。频道另有竖屏短集和番外，编号单独排，不计入集数。总集数未公布。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 186,
+      "title": "视差 PARALLAX",
+      "title_zh": "视差",
+      "title_en": "PARALLAX",
+      "title_orig": "패럴랙스",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "NOPLAN",
+      "eps": "已更新 4 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "一个在找过去，一个在找未来。六岁那年的偶然只有一次，后来的重逢都是装成偶然的。",
+      "tags": [
+        "初恋",
+        "重逢",
+        "财阀攻",
+        "年下攻",
+        "温柔攻",
+        "阳光受"
+      ],
+      "genres": [
+        "都市",
+        "职场",
+        "喜剧"
+      ],
+      "aired": "2026-11-15",
+      "links": {
+        "正片入口": "https://www.youtube.com/@noplan69",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b1635b39f07c6ceb5169c95"
+      },
+      "image": "covers/186-poster.jpg",
+      "thumbnail": "covers/v/186.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 286,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名据 NovelaPlay 官方中文页。官方 YouTube 简介写明 AI 制作、浪漫喜剧、年下攻。跟 STUDIO GG 的《OFF TARGET》（id 167，早先预告叫过 PARALLAX）不是同一部。总集数未公布。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 187,
+      "title": "副作用 SIDE EFFECT",
+      "title_zh": "副作用",
+      "title_en": "SIDE EFFECT",
+      "title_orig": "사이드 이펙트",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "whatif_irl",
+      "eps": "已更新 7 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "所有的药都有副作用，这场查案也不例外。",
+      "tags": [
+        "查案",
+        "黑色电影"
+      ],
+      "genres": [
+        "犯罪",
+        "悬疑"
+      ],
+      "aired": "2026-09-27",
+      "links": {
+        "正片入口": "https://www.youtube.com/@whatif_irl_ai",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6af9d27525fd63b45cc2959c",
+        "作者动态": "https://x.com/whatiifff"
+      },
+      "image": "covers/187-poster.jpg",
+      "thumbnail": "covers/v/187.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 287,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名据 NovelaPlay 官方中文页。跟《朋友以上》（id 103）同一个制作方、同一个频道。NovelaPlay 的第 6 集是加长版。官方剧情介绍只有一句话。总集数未公布。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 188,
+      "title": "不该爱上的人 Someone I Shouldn't Fall For",
+      "title_zh": "不该爱上的人",
+      "title_en": "Someone I Shouldn't Fall For",
+      "title_orig": "좋아하면 안 되는 사람",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "First love smoke",
+      "eps": "全 7 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "告别过去、开着小酒吧安静过日子的男人，遇上一个走到哪都会惹来麻烦的年轻人。",
+      "tags": [
+        "直男攻",
+        "酒吧",
+        "命运多舛受"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-10-11",
+      "links": {
+        "正片入口": "https://www.youtube.com/@firstlovesmoke",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6add84a4112db0cc9851baae"
+      },
+      "image": "covers/188-poster.jpg",
+      "thumbnail": "covers/v/188.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 288,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名据 NovelaPlay 官方中文页。YouTube 第 7 集标题写明 Fin.。NovelaPlay 目前只有第 1 集加长版。跟《温暖的笼子》（id 112）同一个制作方、同一个频道。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 189,
+      "title": "ROWEN",
+      "title_zh": "ROWEN",
+      "title_en": "ROWEN",
+      "title_orig": "",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "BLEND",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "一百天后，北部重新出了太阳。代价是所有人都忘了北部大公罗温，只有皇帝阿尔森还记得。",
+      "tags": [
+        "皇帝攻",
+        "年下攻",
+        "执着攻",
+        "救赎",
+        "壮受"
+      ],
+      "genres": [
+        "奇幻",
+        "古装",
+        "动作"
+      ],
+      "links": {
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b12b08e85a4a3d6aea26ef3"
+      },
+      "image": "covers/189-poster.jpg",
+      "thumbnail": "covers/v/189.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 289,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "NovelaPlay"
+      ],
+      "research_note": "官方中文页片名也用 ROWEN。目前只放了一支 2 分 16 秒的正式预告，正片日期和集数未公布。简介和标签据 NovelaPlay 官方中文页。没查到官方 YouTube 或 X。制作方国家未写明，地区记待查。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 190,
+      "title": "爱在第一个谎言 Love At First Lie",
+      "title_zh": "爱在第一个谎言",
+      "title_en": "Love At First Lie",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "itsnormalla",
+      "eps": "已更新 23 集，另有特别篇 2 集（第 3、11 集和特别篇 18+）",
+      "rating": "",
+      "rating_num": null,
+      "description": "纽约的亿万富豪，爱上一个漂亮又神秘的艺术生。到底是一见钟情，还是从谎言开始的。",
+      "tags": [
+        "纽约",
+        "财阀攻",
+        "执着",
+        "谎言",
+        "初恋"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-13",
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/love-at-first-lie"
+      },
+      "image": "covers/190-poster.jpg",
+      "thumbnail": "covers/v/190.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 290,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "中文名据 CLIFF 官方中文页。单集 1 到 4 分钟。CLIFF 分级 19，第 3、11 集和两支特别篇需成人验证，这几集内容未核。没标完结，总集数未公布。制作方国家未写明，地区记待查。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 191,
+      "title": "纯粹执念 Pure Obsession",
+      "title_zh": "纯粹执念",
+      "title_en": "Pure Obsession",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "성경김",
+      "eps": "已更新 2 集，另有外传 1 支（第 2 集和外传 18+）",
+      "rating": "",
+      "rating_num": null,
+      "description": "伦敦芭蕾舞团的新人舞者艾利，搭档偏偏是小时候认识、却瞒着不说的明星舞者，身边还有一个越来越放不下他的人。",
+      "tags": [
+        "芭蕾",
+        "伦敦",
+        "重逢",
+        "单恋",
+        "三角关系",
+        "执着"
+      ],
+      "genres": [],
+      "aired": "2026-12-13",
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/pure-obsession"
+      },
+      "image": "covers/191-poster.jpg",
+      "thumbnail": "covers/v/191.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 291,
+      "added_at": "2026-12-14T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "中文名为直译，非官方，CLIFF 中文页也用英文名。简介据 CLIFF 韩文简介。CLIFF 分级 19，第 2 集和外传需成人验证，这两支内容未核。制作方国家未写明，地区记待查。总集数未公布。 2026-12-14 欧珩核对，大宝定的收录。"
     }
   ]
 }
