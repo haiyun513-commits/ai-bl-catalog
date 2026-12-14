@@ -2161,6 +2161,31 @@
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/bedside-rivals"
       ]
+    },
+    {
+      "id": 182,
+      "title_zh": "血的气味",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 作品页：第 1、2 集 12-10，第 3 集 12-11，第 4 集 12-14（北京时间 0 点）；官方未公布更新周期",
+      "last_ep_date": "2026-12-14",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/blood-scent"
+      ]
+    },
+    {
+      "id": 183,
+      "title_zh": "当王子爱上王子",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 作品页：第 1 集 12-08，第 2 到 6 集 12-09，圣诞特别篇 12-11；官方未公布更新周期",
+      "last_ep_date": "2026-12-09",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/when-the-prince-loves-the-prince",
+        "https://watchcliff.com/en/creator/snows"
+      ]
     }
   ]
 }
