@@ -40,10 +40,14 @@ function row(b, d, max) {
   const sub = [d && d.title_en, d && d.region, d && d.studio].filter(Boolean).join(' · ');
   if (sub) body.append(el('p', 'rank-sub', sub));
   const parts = el('div', 'rank-parts');
-  if (b.youtube_views) parts.append(el('span', 'rank-part yt', `YouTube ${views(b.youtube_views)} 播放 · ${b.youtube_score} 分`));
+  if (b.youtube_views) parts.append(el('span', 'rank-part yt', `YouTube ${b.youtube_count ? `${b.youtube_count} 支共 ` : ''}${views(b.youtube_views)} 播放 · ${b.youtube_score} 分`));
   if (b.cliff_score) {
     const bits = [b.cliff_daily ? `今日第 ${b.cliff_daily}` : null, b.cliff_weekly ? `本周第 ${b.cliff_weekly}` : null].filter(Boolean).join('、');
     parts.append(el('span', 'rank-part cliff', `CLIFF ${bits} · ${b.cliff_score} 分`));
+  }
+  if (b.novela_score) {
+    const bits = [b.novela_hot ? `近期热门第 ${b.novela_hot}` : null, b.novela_weekly ? `本周最佳第 ${b.novela_weekly}` : null].filter(Boolean).join('、');
+    parts.append(el('span', 'rank-part novela', `NovelaPlay ${bits} · ${b.novela_score} 分`));
   }
   if (b.mdl) parts.append(el('span', 'rank-part mdl', `MDL ${b.mdl.score} 分（${b.mdl.votes} 人）· ${b.mdl.points} 分`));
   body.append(parts);
