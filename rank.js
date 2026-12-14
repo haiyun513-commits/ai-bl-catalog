@@ -64,6 +64,53 @@ function row(b, d, max) {
   return li;
 }
 
+// 「热度怎么算」：四项分数各一格，下面拿第一名当例子，再写特殊情况
+const NOTES = { 100: '《沉香》正剧不在 YouTube，算的是现代外传。', 116: '《迟来的春天》官方频道里只有番外，算的是番外。' };
+const md = s => { const m = /^\d{4}-(\d\d)-(\d\d)(?: (\d\d:\d\d))?/.exec(s || ''); return m ? `${+m[1]} 月 ${+m[2]} 日${m[3] ? ` ${m[3]} ` : ''}更新` : ''; };
+function recipe(r, board, dramas) {
+  const name = b => (dramas.get(b.id) || b).title_zh;
+  const out = [el('p', 'recipe-lead', '四项分数加起来，就是热度。')];
+
+  const grid = el('dl', 'recipe-grid');
+  const card = (key, title, cap, lines, when) => {
+    const c = el('div', 'recipe-card ' + key);
+    const dt = el('dt', '', title);
+    dt.append(el('span', 'recipe-cap', cap));
+    c.append(dt, ...lines.map(x => el('dd', '', x)), el('dd', 'recipe-when', when));
+    grid.append(c);
+  };
+  card('yt', 'YouTube', '看总播放量', ['官方频道的正片播放量全加起来，番外和全集合辑也算。', '10 万是 50 分，100 万是 60 分，1000 万是 70 分。', '预告、花絮、歌、短视频不算。'], md(r.youtube_checked));
+  card('cliff', 'CLIFF', '最多 20 分', ['看今日榜和本周榜的前十。', '第 1 名 10 分，第 10 名 1 分，两个榜相加。'], md(r.cliff_checked));
+  card('novela', 'NovelaPlay', '最多 20 分', ['看近期热门和本周最佳，只在 BL 里排前十。', '第 1 名 10 分，第 10 名 1 分，两个榜相加。'], md(r.novela_checked));
+  card('mdl', 'MyDramaList', '看评分和人数', ['评分乘以打分人数，再除以 100。', '没有评分就是 0 分。'], '每周人工查一次');
+  out.push(grid);
+
+  const top = board[0];
+  if (top) {
+    const eg = el('div', 'recipe-eg');
+    eg.append(el('span', 'recipe-eg-name', `拿第 1 名《${name(top)}》举例`));
+    const sum = el('span', 'recipe-eg-sum');
+    [['yt', 'YouTube', top.youtube_score], ['cliff', 'CLIFF', top.cliff_score], ['novela', 'NovelaPlay', top.novela_score], ['mdl', 'MDL', top.mdl && top.mdl.points]]
+      .filter(x => x[2]).forEach(([k, t, n], i) => {
+        if (i) sum.append(el('i', '', '+'));
+        const s = el('span', k, t + ' ');
+        s.append(el('b', '', String(n)));
+        sum.append(s);
+      });
+    sum.append(el('i', '', '='), el('strong', '', String(top.total)));
+    eg.append(sum);
+    out.push(eg);
+  }
+
+  const notes = el('ul', 'recipe-notes');
+  const none = board.filter(b => !b.youtube_views).map(b => `《${name(b)}》`);
+  if (none.length) notes.append(el('li', '', `没找到官方 YouTube 正片，YouTube 记 0 分：${none.join('')}`));
+  if ((r.youtube_stale || []).length) notes.append(el('li', '', `播放量这次没更新到，还是旧数：${r.youtube_stale.map(t => `《${t}》`).join('')}`));
+  board.filter(b => NOTES[b.id]).forEach(b => notes.append(el('li', '', NOTES[b.id])));
+  if (notes.children.length) out.push(notes);
+  return out;
+}
+
 async function boot() {
   const [r, d] = await Promise.all([
     fetch('ranking.json', { cache: 'no-store' }).then(x => x.json()),
@@ -73,8 +120,7 @@ async function boot() {
   const board = (r.board || []).slice().sort((a, b) => a.rank - b.rank);
   const max = Math.max(...board.map(b => b.total), 1);
   $('#rank-checked').textContent = `数据截至 ${r.checked}${r.youtube_checked && r.youtube_checked !== r.checked ? `（YouTube 播放量 ${r.youtube_checked}）` : ''} · 共 ${board.length} 部上榜 · 点剧名看详情`;
-  $('#rank-recipe').textContent = r.recipe || '';
-  $('#rank-source').textContent = r.source_note || '';
+  $('#rank-recipe').append(...recipe(r, board, dramas));
   const list = $('#rank-list');
   board.forEach(b => list.append(row(b, dramas.get(b.id), max)));
 }
