@@ -27,10 +27,17 @@
 <main class="wrap page-shell rank-shell">
   <h1 class="page-h1">热度榜</h1>
   <p class="page-sub" id="rank-checked"></p>
+  <ul class="heat-strip" aria-label="热度由这四项相加">
+    <li><b>播放量</b>YouTube</li>
+    <li><b>榜单</b>CLIFF</li>
+    <li><b>榜单</b>NovelaPlay</li>
+    <li><b>评分</b>MyDramaList</li>
+  </ul>
   <ol id="rank-list" class="rank-list"></ol>
-  <section class="rank-recipe" id="rank-recipe" hidden>
-    <h2>热度怎么算</h2>
-  </section>
+  <details class="rank-recipe" id="how" hidden>
+    <summary>热度具体怎么算</summary>
+    <div class="recipe-body" id="rank-recipe"></div>
+  </details>
 </main>
 
 <footer class="wrap site-foot">
