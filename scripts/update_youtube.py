@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""每天更新热度榜的 YouTube 播放量（GitHub Action 调用）。
+"""热度榜的算分和排名（rerank 由本机每天的 views.py 调用）。
+
+2026-12-14 起播放量改成官方正片总和，由本机 totals.py 算，榜单里不再有 youtube_video，
+所以下面按单支视频更新的 main() 已经用不上了，留着备查。
 
 读 ranking.json，用 YouTube Data API 查每部剧 youtube_video 的播放量，
 重算 youtube_score 和 total，重新排名。CLIFF / MDL 分项保持不动。
@@ -37,9 +40,9 @@ def fetch_views(ids, key):
 def rerank(board):
     for b in board:
         b['youtube_score'] = yt_score(b.get('youtube_views'))
-        t = b['youtube_score'] + (b.get('cliff_score') or 0) + mdl_points(b)
+        t = b['youtube_score'] + (b.get('cliff_score') or 0) + (b.get('novela_score') or 0) + mdl_points(b)
         b['total'] = int(t) if float(t).is_integer() else round(t, 1)
-    board.sort(key=lambda b: (-b['total'], b['rank']))
+    board.sort(key=lambda b: (-b['total'], -(b.get('youtube_views') or 0), b['rank']))  # 同分看总播放量
     for n, b in enumerate(board, 1):
         b['rank'] = n
 

@@ -411,7 +411,7 @@ function renderHero(board) {
   if (top.title_en && top.title_en !== top.title_zh) txt.append(el('p', 'hero-en', top.title_en));
   if (top.description) txt.append(el('p', 'hero-desc', top.description));
   const meta = el('p', 'hero-meta');
-  const views = b.youtube_views ? `YouTube ${b.youtube_views >= 1e4 ? (b.youtube_views / 1e4).toFixed(0) + ' 万' : b.youtube_views} 次播放` : null;
+  const views = b.youtube_views ? `YouTube ${b.youtube_views >= 1e4 ? (b.youtube_views / 1e4).toFixed(0) + ' 万' : b.youtube_views} 次播放` : null; // 官方正片加起来的总数
   const last = lastEp(top);
   [top.region !== '待查' ? top.region : null, statusLabel(top.status), last ? `${md(last)}更新` : null, views]
     .filter(Boolean).forEach(t => meta.append(el('span', '', t)));
