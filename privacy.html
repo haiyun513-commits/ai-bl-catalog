@@ -46,7 +46,7 @@
   <p>登录以后点右上角「我的账号」，再点「删除账号」，邮箱、收藏、评分、短评和片单会一起删掉，找不回来。</p>
 
   <h2>联系我们</h2>
-  <p>有问题，或者是版权方要求删图，请写信到【联系邮箱】。</p>
+  <p>有问题，或者是版权方要求删图，请写信到 <a class="login-link" id="contact" data-u="haiyun513" data-d="gmail.com">haiyun513（at）gmail.com</a>。</p>
 </main>
 <footer class="wrap site-foot">
   <p><a href="./">回到首页</a></p>
@@ -55,5 +55,9 @@
 <script src="ratings.js?v=20261214B"></script>
 <script src="lists-ui.js?v=20261214B"></script>
 <script src="account.js?v=20261214B"></script>
+<script>
+// 邮箱拆开写，少招一点垃圾邮件
+(() => { const a = document.querySelector('#contact'), m = a.dataset.u + '@' + a.dataset.d; a.href = 'mailto:' + m; a.textContent = m; })();
+</script>
 </body>
 </html>
