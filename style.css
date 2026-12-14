@@ -300,9 +300,29 @@ a.rating-source { border-bottom: 0; }
 .drama-foot-note { color: var(--dim); font-size: 14px; }
 
 /* ---------- ranking page ---------- */
-.rank-recipe { margin-top: 14px; color: var(--muted); font-size: 15px; }
-.rank-recipe summary { cursor: pointer; color: var(--text); }
-.rank-recipe p { margin-top: 8px; max-width: 80ch; }
+.heat-strip { display: grid; grid-template-columns: repeat(4, 1fr); margin: 22px 0 0; padding: 16px 0; list-style: none; border-radius: var(--radius); background: linear-gradient(100deg, var(--accent-soft), var(--surface) 70%); color: var(--muted); font-size: 14px; line-height: 1.5; }
+.heat-strip li { position: relative; padding: 0 12px; text-align: center; }
+.heat-strip li + li::before { content: "+"; position: absolute; left: 0; top: 50%; transform: translate(-50%, -50%); color: var(--accent); font-size: 22px; line-height: 1; }
+.heat-strip b { display: block; color: var(--text); font-size: 20px; line-height: 1.4; }
+.rank-recipe { margin-top: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.rank-recipe summary { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; cursor: pointer; font-weight: 600; list-style: none; }
+.rank-recipe summary::-webkit-details-marker { display: none; }
+.rank-recipe summary::after { content: ""; width: 8px; height: 8px; margin: -4px 4px 0 0; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.rank-recipe[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.recipe-body { padding: 4px 20px 20px; font-size: 15px; color: var(--muted); }
+.recipe-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 0; }
+.recipe-card { display: flex; flex-direction: column; gap: 8px; padding: 16px; border-radius: 10px; background: var(--surface-2); }
+.recipe-card dt { color: var(--text); font-size: 18px; font-weight: 700; line-height: 1.4; }
+.recipe-cap { display: block; color: var(--soon); font-size: 14px; font-weight: 500; }
+.recipe-card dd { margin: 0; line-height: 1.6; }
+.recipe-card .recipe-when { margin-top: auto; padding-top: 6px; color: var(--dim); font-size: 13px; }
+.recipe-eg { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; margin-top: 18px; }
+.recipe-eg-name { color: var(--text); font-weight: 600; }
+.recipe-eg-sum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-variant-numeric: tabular-nums; }
+.recipe-eg-sum b { color: var(--text); font-size: 18px; }
+.recipe-eg-sum i { color: var(--dim); font-style: normal; }
+.recipe-eg-sum strong { color: var(--accent); font-size: 24px; line-height: 1; }
+.recipe-notes { margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid var(--line); list-style: none; display: grid; gap: 6px; font-size: 14px; }
 .rank-list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 10px; }
 .rank-row {
   display: grid; grid-template-columns: 64px 76px 1fr 90px; gap: 18px; align-items: center;
@@ -368,6 +388,7 @@ a.rating-source { border-bottom: 0; }
 
 /* ---------- tablets ---------- */
 @media (max-width: 900px) {
+  .recipe-grid { grid-template-columns: repeat(2, 1fr); }
   .hero-in { padding: 32px; gap: 24px; }
   .hero-poster { flex-basis: 160px; }
   .hero h1 { font-size: 40px; }
@@ -377,6 +398,15 @@ a.rating-source { border-bottom: 0; }
 
 /* ---------- phones ---------- */
 @media (max-width: 640px) {
+  .heat-strip { padding: 14px 0; font-size: 12px; }
+  .heat-strip li { padding: 0 4px; }
+  .heat-strip li + li::before { top: 13px; font-size: 16px; }
+  .heat-strip b { font-size: 17px; }
+  .recipe-grid { grid-template-columns: 1fr; gap: 10px; }
+  .rank-recipe summary { padding: 12px 16px; }
+  .recipe-body { padding: 2px 16px 16px; }
+  .recipe-card { gap: 4px; padding: 14px; }
+  .recipe-cap { display: inline; margin-left: 10px; }
   body { font-size: 16px; }
   .wrap { padding: 0 16px; }
   .nav { flex-direction: column; align-items: flex-start; gap: 0; height: auto; padding-top: 10px; }
