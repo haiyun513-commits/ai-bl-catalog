@@ -488,8 +488,10 @@ async function boot() {
     schedById = new Map((sched.items || []).map(s => [s.id, s]));
     const board = (rank.board || []).slice().sort((a, b) => a.rank - b.rank);
     if (updated) {
+      // 取所有剧里最近一集的上线日期，巡查一更新就跟着变，不用手改
+      const latest = (sched.items || []).map(s => s.last_ep_date).filter(Boolean).sort().pop();
       const bits = [
-        sched.checked ? `更新时间核查于 ${sched.checked}` : null,
+        latest ? `剧集更新到 ${latest}` : null,
         rank.checked ? `热度榜 ${rank.checked}` : null,
         `共 ${all.length} 部`,
       ].filter(Boolean);
