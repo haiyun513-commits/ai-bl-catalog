@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-14",
- "source_note": "综合指数，非任何平台官方榜。YouTube 播放量：49 部更新于 2026-12-14（北京时间）；没找到官方 YouTube 正片、没算播放量的：SANCTUARY、DO or DIE（镜外：绯簪）、血的气味、双胞胎的恋人；《沉香》正剧不在 YouTube，算的是现代外传；《迟来的春天》频道里只有番外，算的是番外；CLIFF 名次取自首页今日 / 本周 TOP 10，更新于 2026-12-14 23:23；NovelaPlay 名次取自首页近期热门 / 本周最佳，更新于 2026-12-14 23:23；MDL 评分人工每周核查。",
+ "checked": "2026-12-15",
+ "source_note": "综合指数，非任何平台官方榜。YouTube 播放量：54 部更新于 2026-12-15（北京时间）；没找到官方 YouTube 正片、没算播放量的：SANCTUARY、DO or DIE（镜外：绯簪）、血的气味、双胞胎的恋人、ROWEN；《沉香》正剧不在 YouTube，算的是现代外传；《迟来的春天》频道里只有番外，算的是番外；CLIFF 名次取自首页今日 / 本周 TOP 10，更新于 2026-12-14 23:23；NovelaPlay 名次取自首页近期热门 / 本周最佳，更新于 2026-12-14 23:57；MDL 评分人工每周核查。",
  "recipe": "总分 = YouTube 分 + CLIFF 分 + NovelaPlay 分 + MDL 分。YouTube 分 = round(10×log10(总播放量))，总播放量是这部剧在官方频道的正片加起来，单集、番外、全集合辑都算，预告、花絮、歌、短视频不算；CLIFF 分 = 今日榜(11-名次) + 本周榜(11-名次)，未进前十记 0；NovelaPlay 分 = 近期热门(11-名次) + 本周最佳(11-名次)，只在 BL 里排，未进前十记 0；MDL 分 = round(评分×评分人数/100, 1)，无评分记 0。",
  "board": [
   {
@@ -8,7 +8,7 @@
    "id": 87,
    "title_zh": "NO WAY OUT",
    "total": 83,
-   "youtube_views": 2139907,
+   "youtube_views": 2140275,
    "youtube_score": 63,
    "cliff_daily": 1,
    "cliff_weekly": 1,
@@ -24,7 +24,7 @@
    "id": 21,
    "title_zh": "越界",
    "total": 82,
-   "youtube_views": 4531619,
+   "youtube_views": 4532597,
    "youtube_score": 67,
    "cliff_daily": 3,
    "cliff_weekly": 4,
@@ -37,10 +37,42 @@
   },
   {
    "rank": 3,
+   "id": 184,
+   "title_zh": "伊安 x 载允",
+   "total": 82,
+   "youtube_views": 2119896,
+   "youtube_score": 63,
+   "cliff_daily": null,
+   "cliff_weekly": null,
+   "cliff_score": 0,
+   "novela_hot": 2,
+   "novela_weekly": 1,
+   "mdl": null,
+   "novela_score": 19,
+   "youtube_count": 10
+  },
+  {
+   "rank": 4,
+   "id": 98,
+   "title_zh": "我的哈姆雷特",
+   "total": 78,
+   "youtube_views": 2519359,
+   "youtube_score": 64,
+   "cliff_daily": null,
+   "cliff_weekly": null,
+   "cliff_score": 0,
+   "mdl": null,
+   "novela_hot": 6,
+   "novela_weekly": 2,
+   "novela_score": 14,
+   "youtube_count": 9
+  },
+  {
+   "rank": 5,
    "id": 52,
    "title_zh": "侵蚀2",
    "total": 78,
-   "youtube_views": 907804,
+   "youtube_views": 908230,
    "youtube_score": 60,
    "cliff_daily": 2,
    "cliff_weekly": 2,
@@ -53,27 +85,11 @@
    "youtube_count": 4
   },
   {
-   "rank": 4,
-   "id": 98,
-   "title_zh": "我的哈姆雷特",
-   "total": 77,
-   "youtube_views": 2519324,
-   "youtube_score": 64,
-   "cliff_daily": null,
-   "cliff_weekly": null,
-   "cliff_score": 0,
-   "mdl": null,
-   "novela_hot": 7,
-   "novela_weekly": 2,
-   "novela_score": 13,
-   "youtube_count": 9
-  },
-  {
-   "rank": 5,
+   "rank": 6,
    "id": 90,
    "title_zh": "UNFINISHED",
    "total": 72,
-   "youtube_views": 968669,
+   "youtube_views": 968709,
    "youtube_score": 60,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -85,11 +101,11 @@
    "youtube_count": 3
   },
   {
-   "rank": 6,
+   "rank": 7,
    "id": 36,
    "title_zh": "标靶",
    "total": 71,
-   "youtube_views": 1366324,
+   "youtube_views": 1366497,
    "youtube_score": 61,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -101,11 +117,11 @@
    "youtube_count": 5
   },
   {
-   "rank": 7,
+   "rank": 8,
    "id": 116,
    "title_zh": "迟来的春天",
    "total": 70.4,
-   "youtube_views": 1196885,
+   "youtube_views": 1196901,
    "youtube_score": 61,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -121,11 +137,11 @@
    "youtube_count": 5
   },
   {
-   "rank": 8,
+   "rank": 9,
    "id": 103,
    "title_zh": "朋友以上",
    "total": 69,
-   "youtube_views": 2315693,
+   "youtube_views": 2315770,
    "youtube_score": 64,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -137,11 +153,11 @@
    "youtube_count": 10
   },
   {
-   "rank": 9,
+   "rank": 10,
    "id": 1,
    "title_zh": "侵蚀",
    "total": 69,
-   "youtube_views": 1659202,
+   "youtube_views": 1659391,
    "youtube_score": 62,
    "cliff_daily": 10,
    "cliff_weekly": 5,
@@ -154,11 +170,27 @@
    "youtube_count": 7
   },
   {
-   "rank": 10,
+   "rank": 11,
+   "id": 188,
+   "title_zh": "不该爱上的人",
+   "total": 69,
+   "youtube_views": 770593,
+   "youtube_score": 59,
+   "cliff_daily": null,
+   "cliff_weekly": null,
+   "cliff_score": 0,
+   "novela_hot": 8,
+   "novela_weekly": 4,
+   "mdl": null,
+   "novela_score": 10,
+   "youtube_count": 7
+  },
+  {
+   "rank": 12,
    "id": 82,
    "title_zh": "亚当x夏娃",
    "total": 68,
-   "youtube_views": 182049,
+   "youtube_views": 182056,
    "youtube_score": 53,
    "cliff_daily": 4,
    "cliff_weekly": 3,
@@ -170,11 +202,11 @@
    "youtube_count": 3
   },
   {
-   "rank": 11,
+   "rank": 13,
    "id": 102,
    "title_zh": "破碎玩具",
    "total": 67,
-   "youtube_views": 4683110,
+   "youtube_views": 4683128,
    "youtube_score": 67,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -186,11 +218,11 @@
    "youtube_count": 16
   },
   {
-   "rank": 12,
+   "rank": 14,
    "id": 11,
    "title_zh": "收留了个大个子",
    "total": 67,
-   "youtube_views": 4598813,
+   "youtube_views": 4598860,
    "youtube_score": 67,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -202,11 +234,11 @@
    "youtube_count": 7
   },
   {
-   "rank": 13,
+   "rank": 15,
    "id": 114,
    "title_zh": "来我家借住的弟弟",
    "total": 67,
-   "youtube_views": 1786140,
+   "youtube_views": 1786390,
    "youtube_score": 63,
    "cliff_daily": 7,
    "cliff_weekly": null,
@@ -218,11 +250,27 @@
    "youtube_count": 13
   },
   {
-   "rank": 14,
+   "rank": 16,
+   "id": 185,
+   "title_zh": "宜俊侑安",
+   "total": 67,
+   "youtube_views": 835274,
+   "youtube_score": 59,
+   "cliff_daily": null,
+   "cliff_weekly": null,
+   "cliff_score": 0,
+   "novela_hot": null,
+   "novela_weekly": 3,
+   "mdl": null,
+   "novela_score": 8,
+   "youtube_count": 9
+  },
+  {
+   "rank": 17,
    "id": 10,
    "title_zh": "毒杯",
    "total": 66.7,
-   "youtube_views": 4415587,
+   "youtube_views": 4415882,
    "youtube_score": 66,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -238,11 +286,11 @@
    "youtube_count": 13
   },
   {
-   "rank": 15,
+   "rank": 18,
    "id": 101,
    "title_zh": "出水",
    "total": 66.1,
-   "youtube_views": 3222107,
+   "youtube_views": 3222342,
    "youtube_score": 65,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -258,11 +306,11 @@
    "youtube_count": 9
   },
   {
-   "rank": 16,
+   "rank": 19,
    "id": 2,
    "title_zh": "来源不明的爱",
    "total": 66,
-   "youtube_views": 4305977,
+   "youtube_views": 4306067,
    "youtube_score": 66,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -274,11 +322,11 @@
    "youtube_count": 7
   },
   {
-   "rank": 17,
+   "rank": 20,
    "id": 32,
    "title_zh": "这是我",
    "total": 66,
-   "youtube_views": 4287214,
+   "youtube_views": 4287688,
    "youtube_score": 66,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -290,11 +338,11 @@
    "youtube_count": 15
   },
   {
-   "rank": 18,
+   "rank": 21,
    "id": 100,
    "title_zh": "沉香",
    "total": 66,
-   "youtube_views": 4226105,
+   "youtube_views": 4226272,
    "youtube_score": 66,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -306,11 +354,11 @@
    "youtube_count": 14
   },
   {
-   "rank": 19,
+   "rank": 22,
    "id": 94,
    "title_zh": "My Lovable Boy",
    "total": 66,
-   "youtube_views": 3952351,
+   "youtube_views": 3952626,
    "youtube_score": 66,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -322,11 +370,11 @@
    "youtube_count": 30
   },
   {
-   "rank": 20,
+   "rank": 23,
    "id": 15,
    "title_zh": "替身",
    "total": 66,
-   "youtube_views": 1436500,
+   "youtube_views": 1436559,
    "youtube_score": 62,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -338,11 +386,27 @@
    "youtube_count": 9
   },
   {
-   "rank": 21,
+   "rank": 24,
+   "id": 186,
+   "title_zh": "视差",
+   "total": 66,
+   "youtube_views": 679125,
+   "youtube_score": 58,
+   "cliff_daily": null,
+   "cliff_weekly": null,
+   "cliff_score": 0,
+   "novela_hot": 3,
+   "novela_weekly": null,
+   "mdl": null,
+   "novela_score": 8,
+   "youtube_count": 4
+  },
+  {
+   "rank": 25,
    "id": 28,
    "title_zh": "刹车一号",
    "total": 65,
-   "youtube_views": 3371475,
+   "youtube_views": 3371603,
    "youtube_score": 65,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -354,11 +418,11 @@
    "youtube_count": 6
   },
   {
-   "rank": 22,
+   "rank": 26,
    "id": 20,
    "title_zh": "虚张声势",
    "total": 65,
-   "youtube_views": 3063795,
+   "youtube_views": 3064175,
    "youtube_score": 65,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -370,11 +434,11 @@
    "youtube_count": 7
   },
   {
-   "rank": 23,
+   "rank": 27,
    "id": 153,
    "title_zh": "Ash and Gold",
    "total": 64,
-   "youtube_views": 2647026,
+   "youtube_views": 2647065,
    "youtube_score": 64,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -386,11 +450,11 @@
    "youtube_count": 12
   },
   {
-   "rank": 24,
+   "rank": 28,
    "id": 109,
    "title_zh": "限时皇太子的执念",
    "total": 64,
-   "youtube_views": 2563817,
+   "youtube_views": 2563815,
    "youtube_score": 64,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -402,7 +466,7 @@
    "youtube_count": 22
   },
   {
-   "rank": 25,
+   "rank": 29,
    "id": 99,
    "title_zh": "光停留的地方",
    "total": 63,
@@ -418,11 +482,11 @@
    "youtube_count": 13
   },
   {
-   "rank": 26,
+   "rank": 30,
    "id": 111,
    "title_zh": "导火线",
    "total": 63,
-   "youtube_views": 1862399,
+   "youtube_views": 1862446,
    "youtube_score": 63,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -434,7 +498,7 @@
    "youtube_count": 6
   },
   {
-   "rank": 27,
+   "rank": 31,
    "id": 96,
    "title_zh": "那年夏天的记忆",
    "total": 62,
@@ -450,11 +514,11 @@
    "youtube_count": 18
   },
   {
-   "rank": 28,
+   "rank": 32,
    "id": 128,
    "title_zh": "最后一次登机广播",
    "total": 62,
-   "youtube_views": 853977,
+   "youtube_views": 854092,
    "youtube_score": 59,
    "cliff_daily": null,
    "cliff_weekly": 8,
@@ -466,11 +530,27 @@
    "youtube_count": 6
   },
   {
-   "rank": 29,
+   "rank": 33,
+   "id": 187,
+   "title_zh": "副作用",
+   "total": 62,
+   "youtube_views": 615838,
+   "youtube_score": 58,
+   "cliff_daily": null,
+   "cliff_weekly": null,
+   "cliff_score": 0,
+   "novela_hot": 7,
+   "novela_weekly": null,
+   "mdl": null,
+   "novela_score": 4,
+   "youtube_count": 7
+  },
+  {
+   "rank": 34,
    "id": 161,
    "title_zh": "迷失在那不勒斯",
    "total": 61,
-   "youtube_views": 1381766,
+   "youtube_views": 1381781,
    "youtube_score": 61,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -482,11 +562,11 @@
    "youtube_count": 7
   },
   {
-   "rank": 30,
+   "rank": 35,
    "id": 112,
    "title_zh": "温暖的笼子",
    "total": 61,
-   "youtube_views": 1163620,
+   "youtube_views": 1163698,
    "youtube_score": 61,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -498,11 +578,11 @@
    "youtube_count": 5
   },
   {
-   "rank": 31,
+   "rank": 36,
    "id": 92,
    "title_zh": "驯服",
    "total": 60,
-   "youtube_views": 1062702,
+   "youtube_views": 1062723,
    "youtube_score": 60,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -514,11 +594,11 @@
    "youtube_count": 14
   },
   {
-   "rank": 32,
+   "rank": 37,
    "id": 113,
    "title_zh": "吸入我",
    "total": 60,
-   "youtube_views": 1041361,
+   "youtube_views": 1041437,
    "youtube_score": 60,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -530,12 +610,12 @@
    "youtube_count": 5
   },
   {
-   "rank": 33,
+   "rank": 38,
    "id": 108,
    "title_zh": "依然",
-   "total": 59,
-   "youtube_views": 891194,
-   "youtube_score": 59,
+   "total": 60,
+   "youtube_views": 891268,
+   "youtube_score": 60,
    "cliff_daily": null,
    "cliff_weekly": null,
    "cliff_score": 0,
@@ -546,11 +626,11 @@
    "youtube_count": 3
   },
   {
-   "rank": 34,
+   "rank": 39,
    "id": 110,
    "title_zh": "反抗",
    "total": 59,
-   "youtube_views": 888795,
+   "youtube_views": 888848,
    "youtube_score": 59,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -562,11 +642,11 @@
    "youtube_count": 8
   },
   {
-   "rank": 35,
+   "rank": 40,
    "id": 78,
    "title_zh": "全熟",
    "total": 59,
-   "youtube_views": 810374,
+   "youtube_views": 810459,
    "youtube_score": 59,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -578,11 +658,11 @@
    "youtube_count": 10
   },
   {
-   "rank": 36,
+   "rank": 41,
    "id": 135,
    "title_zh": "朋友之间",
    "total": 58,
-   "youtube_views": 666779,
+   "youtube_views": 666809,
    "youtube_score": 58,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -594,11 +674,11 @@
    "youtube_count": 5
   },
   {
-   "rank": 37,
+   "rank": 42,
    "id": 133,
    "title_zh": "深海",
    "total": 58,
-   "youtube_views": 626021,
+   "youtube_views": 626100,
    "youtube_score": 58,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -610,11 +690,11 @@
    "youtube_count": 4
   },
   {
-   "rank": 38,
+   "rank": 43,
    "id": 127,
    "title_zh": "渴症",
    "total": 57,
-   "youtube_views": 502774,
+   "youtube_views": 502806,
    "youtube_score": 57,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -626,11 +706,11 @@
    "youtube_count": 6
   },
   {
-   "rank": 39,
+   "rank": 44,
    "id": 97,
    "title_zh": "泪之日",
    "total": 57,
-   "youtube_views": 491576,
+   "youtube_views": 491627,
    "youtube_score": 57,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -642,11 +722,11 @@
    "youtube_count": 6
   },
   {
-   "rank": 40,
+   "rank": 45,
    "id": 141,
    "title_zh": "303房间",
    "total": 57,
-   "youtube_views": 452667,
+   "youtube_views": 452679,
    "youtube_score": 57,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -658,11 +738,11 @@
    "youtube_count": 3
   },
   {
-   "rank": 41,
+   "rank": 46,
    "id": 115,
    "title_zh": "不合格监护人",
    "total": 55,
-   "youtube_views": 333782,
+   "youtube_views": 333816,
    "youtube_score": 55,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -674,11 +754,11 @@
    "youtube_count": 6
   },
   {
-   "rank": 42,
+   "rank": 47,
    "id": 134,
    "title_zh": "逗你玩呢",
    "total": 55,
-   "youtube_views": 306607,
+   "youtube_views": 306649,
    "youtube_score": 55,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -690,11 +770,11 @@
    "youtube_count": 2
   },
   {
-   "rank": 43,
+   "rank": 48,
    "id": 69,
    "title_zh": "CRACK",
    "total": 54,
-   "youtube_views": 233482,
+   "youtube_views": 233519,
    "youtube_score": 54,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -706,11 +786,11 @@
    "youtube_count": 5
   },
   {
-   "rank": 44,
+   "rank": 49,
    "id": 81,
    "title_zh": "BARE",
    "total": 54,
-   "youtube_views": 141256,
+   "youtube_views": 141268,
    "youtube_score": 52,
    "cliff_daily": null,
    "cliff_weekly": 9,
@@ -722,11 +802,11 @@
    "youtube_count": 9
   },
   {
-   "rank": 45,
+   "rank": 50,
    "id": 139,
    "title_zh": "另一半",
    "total": 53,
-   "youtube_views": 216344,
+   "youtube_views": 216447,
    "youtube_score": 53,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -738,11 +818,11 @@
    "youtube_count": 5
   },
   {
-   "rank": 46,
+   "rank": 51,
    "id": 74,
    "title_zh": "僵局",
    "total": 52,
-   "youtube_views": 161695,
+   "youtube_views": 161733,
    "youtube_score": 52,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -754,11 +834,11 @@
    "youtube_count": 2
   },
   {
-   "rank": 47,
+   "rank": 52,
    "id": 122,
    "title_zh": "绿色夜曲",
    "total": 52,
-   "youtube_views": 158682,
+   "youtube_views": 158702,
    "youtube_score": 52,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -770,11 +850,11 @@
    "youtube_count": 5
   },
   {
-   "rank": 48,
+   "rank": 53,
    "id": 68,
    "title_zh": "出口EXIT",
    "total": 47,
-   "youtube_views": 52332,
+   "youtube_views": 52336,
    "youtube_score": 47,
    "cliff_daily": null,
    "cliff_weekly": null,
@@ -786,7 +866,7 @@
    "youtube_count": 4
   },
   {
-   "rank": 49,
+   "rank": 54,
    "id": 91,
    "title_zh": "KISS YOUR JOKER",
    "total": 47,
@@ -802,7 +882,7 @@
    "youtube_count": 3
   },
   {
-   "rank": 50,
+   "rank": 55,
    "id": 154,
    "title_zh": "SANCTUARY",
    "total": 8,
@@ -817,7 +897,22 @@
    "novela_score": 0
   },
   {
-   "rank": 51,
+   "rank": 56,
+   "id": 189,
+   "title_zh": "ROWEN",
+   "total": 7,
+   "youtube_views": null,
+   "youtube_score": 0,
+   "cliff_daily": null,
+   "cliff_weekly": null,
+   "cliff_score": 0,
+   "novela_hot": 4,
+   "novela_weekly": null,
+   "mdl": null,
+   "novela_score": 7
+  },
+  {
+   "rank": 57,
    "id": 59,
    "title_zh": "DO or DIE（镜外：绯簪）",
    "total": 4,
@@ -832,7 +927,7 @@
    "novela_score": 0
   },
   {
-   "rank": 52,
+   "rank": 58,
    "id": 182,
    "title_zh": "血的气味",
    "total": 2,
@@ -847,7 +942,7 @@
    "novela_score": 0
   },
   {
-   "rank": 53,
+   "rank": 59,
    "id": 72,
    "title_zh": "双胞胎的恋人",
    "total": 0,
@@ -862,8 +957,8 @@
    "novela_score": 0
   }
  ],
- "youtube_checked": "2026-12-14",
+ "youtube_checked": "2026-12-15",
  "cliff_checked": "2026-12-14 23:23",
- "novela_checked": "2026-12-14 23:23",
+ "novela_checked": "2026-12-14 23:57",
  "youtube_stale": []
 }
