@@ -2085,6 +2085,82 @@
         "https://www.youtube.com/watch?v=CO692RsxsXA",
         "https://www.youtube.com/watch?v=BQf_oBni6hk"
       ]
+    },
+    {
+      "id": 176,
+      "title_zh": "偶然纠缠",
+      "status": "连载",
+      "schedule_type": "节奏推算",
+      "schedule_detail": "EP1 11-27，EP2 起每隔 3 天一集（12-01、12-04、12-07、12-10、12-13），近三集为北京时间 21:30；官方未公布更新周期，下集为推算",
+      "last_ep_date": "2026-12-13",
+      "next_expected": "2026-12-16",
+      "evidence": [
+        "https://www.youtube.com/watch?v=YorNkIfLQxw",
+        "https://www.youtube.com/watch?v=lvn-eFQRm6c",
+        "https://www.youtube.com/watch?v=3t2d8Tikifc"
+      ]
+    },
+    {
+      "id": 177,
+      "title_zh": "律与朔",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "频道简介写明不定期更新（수시 연재 / 不定期更新）；EP.01 10-10、EP.02 10-17、EP.03 10-29、EP.04 12-12",
+      "last_ep_date": "2026-12-12",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=q-xS3N6CmR8",
+        "https://www.youtube.com/watch?v=ZJGre7G4tJg",
+        "https://www.youtube.com/watch?v=0i-nuE2rilg"
+      ]
+    },
+    {
+      "id": 178,
+      "title_zh": "爱你的邻居",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方简介写明不定期更新（비정기로 찾아옵니다）；EP.01 2026-12-14",
+      "last_ep_date": "2026-12-14",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=f_kQ2LkKYYE"
+      ]
+    },
+    {
+      "id": 179,
+      "title_zh": "意外室友",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 作品页：第 1 集 11-28，第 2 集 12-09；官方未公布更新周期",
+      "last_ep_date": "2026-12-09",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/the-accidental-roommate"
+      ]
+    },
+    {
+      "id": 180,
+      "title_zh": "默会",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.01 2026-12-11；官方未公布更新周期",
+      "last_ep_date": "2026-12-11",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/work-99d154"
+      ]
+    },
+    {
+      "id": 181,
+      "title_zh": "枕边对手",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 作品页：第 1 集 12-03，第 2 集 12-12；官方未公布更新周期",
+      "last_ep_date": "2026-12-12",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/bedside-rivals"
+      ]
     }
   ]
 }
