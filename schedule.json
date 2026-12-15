@@ -1507,12 +1507,14 @@
     {
       "id": 131,
       "title_zh": "我将救赎",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "无官方页线索，未检索到可核实记录",
+      "schedule_detail": "NovelaPlay 官方页标连载，第二季《具元哈利》已上 3 集，页面未写更新日期和更新节奏",
       "last_ep_date": "",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://novelaplay.app/zh/series/6aedba9cf7cf4749ee4c7d34"
+      ]
     },
     {
       "id": 132,
