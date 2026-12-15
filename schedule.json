@@ -7,7 +7,7 @@
       "status": "完结",
       "schedule_type": "未知",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-11-17",
       "next_expected": "",
       "evidence": [
         "https://novelaplay.app/series/6abdf804602c5fa0c273569e",
@@ -289,7 +289,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "平台口径不一：CLIFF正片8集（EP.08于2026-12-02发布，EP.01-04曾于11-02批量上线）；YouTube侧计入序章等，粉丝站记到EP.09于2026-12-03发布、状态Airing。批量与单集混杂，无固定档期",
-      "last_ep_date": "2026-12-03",
+      "last_ep_date": "2026-12-09",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/it-s-me",
@@ -619,7 +619,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "创作者在CLIFF频道页称Do or Die规划三季，未完结",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-11",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en?view=channels"
@@ -650,11 +650,11 @@
     {
       "id": 62,
       "title_zh": "Sillage",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "YouTube EP1 2026-11-16、EP2 2026-11-29，仅2集不足以推算周期",
-      "last_ep_date": "2026-11-29",
-      "next_expected": "",
+      "last_ep_date": "2026-12-03",
+      "next_expected": "2026-12-15",
       "evidence": [
         "https://watchcliff.com/en/work/sillage",
         "https://aifilmflix.com/watch/sillage-2"
@@ -666,7 +666,7 @@
       "status": "完结",
       "schedule_type": "未知",
       "schedule_detail": "",
-      "last_ep_date": "2026-11-29",
+      "last_ep_date": "2026-11-30",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/claws-out"
@@ -710,7 +710,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "CLIFF共13集、Updated 12/6：前期多集2026-11-08批量上线，EP.11 2026-11-14，EP.13 2026-12-06，间隔不稳定且无完结标注",
-      "last_ep_date": "2026-12-06",
+      "last_ep_date": "2026-12-07",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/wwtlf"
@@ -722,7 +722,7 @@
       "status": "连载",
       "schedule_type": "官方公布",
       "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集",
-      "last_ep_date": "2026-12-05",
+      "last_ep_date": "2026-12-14",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/work-qcy47q"
@@ -764,10 +764,10 @@
     {
       "id": 72,
       "title_zh": "双胞胎的恋人",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-08",
       "next_expected": "",
       "evidence": []
     },
@@ -784,10 +784,10 @@
     {
       "id": 74,
       "title_zh": "僵局",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-12",
       "next_expected": "",
       "evidence": []
     },
@@ -925,7 +925,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "CLIFF各集日期：EP.01 2026-11-10、EP.02 2026-11-13、EP.03 2026-11-19、EP.04 2026-11-26、EP.05 2026-12-02，间隔3/6/7/6天不稳定",
-      "last_ep_date": "2026-12-02",
+      "last_ep_date": "2026-12-10",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/work-h1d4n7"
@@ -937,7 +937,7 @@
       "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "官方简介标注每周四在YouTube/CLIFF更新，但作者发过改期公告（原定周四改为短特别篇），实际以作者公告为准；下集日期未确认",
-      "last_ep_date": "2026-12-10",
+      "last_ep_date": "2026-12-11",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/creator/rimo",
@@ -1301,10 +1301,10 @@
     {
       "id": 114,
       "title_zh": "OFFSIDE",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-12",
       "next_expected": "",
       "evidence": []
     },
@@ -1697,10 +1697,10 @@
     {
       "id": 146,
       "title_zh": "KEEPSAKE",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "2026-11-30",
+      "last_ep_date": "2026-12-01",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/keepsake"
@@ -1803,10 +1803,10 @@
     {
       "id": 154,
       "title_zh": "SANCTUARY",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "无线索；用户表口径1集未获外部证据",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-12",
       "next_expected": "",
       "evidence": []
     },
@@ -2144,7 +2144,7 @@
       "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "EP.01 2026-12-11；官方未公布更新周期",
-      "last_ep_date": "2026-12-11",
+      "last_ep_date": "2026-12-14",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-99d154"
