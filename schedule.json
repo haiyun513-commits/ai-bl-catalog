@@ -1161,13 +1161,15 @@
       "title_zh": "朋友以上",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP 04 2026-11-28、EP 05 12-04、EP 06 12-11（北京时间 19:46）；CLIFF 12-08 前已列第 6 集。未见官方固定档期和完结标注",
-      "last_ep_date": "2026-12-13",
-      "next_expected": "",
+      "schedule_detail": "官方 YouTube：EP 04 2026-11-28、EP 05 12-04、EP 06 12-11（北京时间 19:46）；EP 07 是 12-13 建好的首映，定在 2026-12-19 19:00（北京时间）播出，CLIFF 也标 EP 07 Releases Dec 19。未见官方固定档期和完结标注",
+      "last_ep_date": "2026-12-11",
+      "next_expected": "2026-12-19",
       "evidence": [
         "https://iframely.net/aWBKn48Z?_limit=1&app=1",
         "https://www.youtube.com/watch?v=vvJqz_OM4V0",
-        "https://www.youtube.com/watch?v=b5oTLACwOyM"
+        "https://www.youtube.com/watch?v=b5oTLACwOyM",
+        "https://www.youtube.com/watch?v=Ohijd8xfG28",
+        "https://watchcliff.com/en/work/friend-with-benefits"
       ]
     },
     {
