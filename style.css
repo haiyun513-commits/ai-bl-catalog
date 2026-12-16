@@ -252,7 +252,8 @@ select option { background: var(--surface); }
 .page-sub { color: var(--dim); font-size: 15px; margin-top: 6px; }
 
 /* ---------- drama detail ---------- */
-.drama-backdrop { position: relative; overflow: hidden; }
+/* 裁切背景图，但不让输入框获得焦点时把整页横向滚走。 */
+.drama-backdrop { position: relative; overflow: hidden; overflow: clip; }
 .drama-backdrop::before {
   content: ""; position: absolute; inset: -40px;
   background: var(--art, none) center 20% / cover;
@@ -653,3 +654,35 @@ dialog.sheet::backdrop { background: rgba(0, 0, 0, .6); }
 .profile-form { border-block: 1px solid var(--line); padding-block: 14px; gap: 8px; }
 .profile-form .btn { justify-self: start; }
 input[data-signature]:read-only { color: var(--muted); }
+
+/* 长影评 */
+.essays { margin-top: 20px; border-top: 1px solid var(--line); padding-top: 22px; grid-template-columns: minmax(0, 1fr); }
+.essay-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.essay-bar .btn { padding: 7px 18px; font-size: 15px; }
+.essays > :empty, .essay-note:empty, .essay-form .form-msg:empty { display: none; }
+.essay-list { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.essay {
+  padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--surface); overflow-wrap: anywhere;
+}
+.essay h3 { font-size: 18px; line-height: 1.5; margin-top: 10px; }
+.essay .review-text { line-height: 1.85; }
+.essay-tools { display: flex; gap: 6px; margin-left: auto; }
+.essay-tools .pill-btn { padding-inline: 10px; }
+.essay-toggle {
+  margin-top: 10px; padding: 4px 0; border: 0; background: transparent;
+  font-size: 14px; color: var(--text); text-decoration: underline; text-underline-offset: 4px; cursor: pointer;
+}
+.essay-toggle[aria-expanded="false"].has-spoiler, .essay-hidden { color: var(--soon); }
+.essay-note, .essay-hidden { margin-top: 8px; font-size: 14px; }
+.essay-note, .essay-form .counter.is-over { color: #f5b8c2; }
+.essay-form { grid-template-columns: minmax(0, 1fr); }
+.essay-form h3 { font-size: 17px; overflow-wrap: anywhere; }
+.essay-form textarea { line-height: 1.75; min-height: 10em; }
+.essay-form input[type=checkbox] { width: 18px; height: 18px; padding: 0; }
+.essay-form .check { font-size: 14px; }
+.essay-form .btn:disabled { opacity: .55; cursor: default; }
+@media (max-width: 540px) {
+  .essay, .essay-form { padding: 14px; }
+  .essay-form .form-row input:not([type=checkbox]) { width: 100%; }
+}

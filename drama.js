@@ -458,6 +458,9 @@ async function boot() {
   root.append(posterWrap, panel);
   const box = panel.querySelector('.rating-box');
   panel.append(await audienceSection(item, box));
+  // 长影评单独加载，出错时保留剧集和短评。
+  try { window.AIBL_LONG_REVIEWS?.mount(panel, item); }
+  catch { panel.append(el('p', 'audience-note', '长影评暂时连不上。')); }
 }
 boot().catch(() => {
   root.innerHTML = '';

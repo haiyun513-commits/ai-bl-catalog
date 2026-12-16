@@ -321,7 +321,7 @@
     });
     const del = button('删除账号', 'login-text login-danger', () => {
       box.innerHTML = '';
-      box.append(el('p', 'login-lead', '删掉以后，账号里的昵称、收藏、看过、评分、短评和片单全都没了，找不回来。'));
+      box.append(el('p', 'login-lead', '删掉以后，账号里的昵称、收藏、看过、评分、短评、长影评和片单全都没了，找不回来。'));
       const n2 = el('p', 'login-note'); n2.setAttribute('role', 'status');
       const yes = button('确认删除', 'btn btn-danger');
       yes.onclick = () => busy(yes, '正在删…', n2, async () => {
