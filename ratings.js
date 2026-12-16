@@ -6,7 +6,13 @@
   const URL_ = (cfg.supabaseUrl || '').replace(/\/$/, '');
   const KEY = cfg.supabaseAnonKey || '';
   const SESSION = 'aibl-session-v1';
-  const NICK = 'aibl-nick-v1';
+  // 旧缓存混存了游客和会员的署名。仅当升级时是游客才沿用，退出账号不回显旧会员昵称。
+  const NICK = 'aibl-guest-nick-v1';
+  try {
+    if (localStorage.getItem(NICK) === null) {
+      localStorage.setItem(NICK, readSession()?.email ? '' : localStorage.getItem('aibl-nick-v1') || '');
+    }
+  } catch {}
   const enabled = Boolean(URL_ && KEY);
   const COLS = 'id,nickname,rating,comment,created_at';
 
@@ -94,7 +100,7 @@
       const m = (data && (data.message || data.hint)) || text || '';
       const fail = msg => { const e = new Error(msg); e.raw = m; e.status = res.status; return e; };
       if (/duplicate key/.test(m)) throw fail('你已经评过这部了');
-      if (/链接|太快|最多|太短|请先登录/.test(m)) throw fail(m);
+      if (/^昵称|链接|太快|最多|太短|请先登录/.test(m)) throw fail(m);
       throw fail('没保存成功，稍后再试');
     }
     return data;
@@ -105,6 +111,25 @@
     myId,
     nickname() { try { return localStorage.getItem(NICK) || ''; } catch { return ''; } },
     setNickname(n) { try { localStorage.setItem(NICK, n); } catch {} },
+    checkNickname(value) {
+      const name = value.trim();
+      const compact = name.normalize('NFKC').replace(/[\s\u200b-\u200f\u2060\ufeff]/g, '');
+      if (!compact || [...name].length > 20) throw new Error('昵称请写 1 到 20 个字');
+      // 保留称呼由数据库按当前账号判断，浏览器不查询员工名单。
+      if (/https?:\/\/|www\.|[a-z0-9-]+\.[a-z]{2,}|微信|vx|加群|q群|@/i.test(compact)) {
+        throw new Error('昵称不能放链接或联系方式');
+      }
+      return name;
+    },
+    async profileName() {
+      const rows = await rest('member_profiles?select=nickname', { auth: true });
+      return rows[0]?.nickname || '';
+    },
+    saveProfileName(name, firstOnly) {
+      return rest('rpc/save_member_nickname', {
+        method: 'POST', auth: true, body: { p_nickname: name, p_first_only: firstOnly },
+      });
+    },
     async allStats() {
       const rows = await rest('rating_stats?select=*');
       return new Map((rows || []).map(r => [r.drama_id, r]));

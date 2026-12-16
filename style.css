@@ -642,3 +642,14 @@ dialog.sheet::backdrop { background: rgba(0, 0, 0, .6); }
   .account-btn { position: absolute; top: 8px; right: 16px; padding: 5px 14px; font-size: 14px; }
   .shelf-note[data-account-note] { display: block; width: 100%; }
 }
+
+/* 署名与账号 */
+.member-line {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px;
+  color: var(--muted); font-size: 14px; overflow-wrap: anywhere;
+}
+.member-line .login-text { color: var(--text); }
+.lists-top .member-line, .list-head .member-line { margin-top: 6px; }
+.profile-form { border-block: 1px solid var(--line); padding-block: 14px; gap: 8px; }
+.profile-form .btn { justify-self: start; }
+input[data-signature]:read-only { color: var(--muted); }
