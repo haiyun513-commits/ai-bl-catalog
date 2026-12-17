@@ -27,6 +27,17 @@ create table if not exists public.long_review_reports (
 );
 create index if not exists long_review_reporter_idx on public.long_review_reports (user_id);
 
+-- 只保留账号和剧的组合。删除影评时不解除隐藏，删号时级联清理。
+create table if not exists public.long_review_hides (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  drama_id integer not null,
+  primary key (user_id, drama_id)
+);
+alter table public.long_review_hides enable row level security;
+revoke all on public.long_review_hides from public, anon, authenticated;
+insert into public.long_review_hides (user_id, drama_id)
+  select user_id, drama_id from public.long_reviews where hidden on conflict do nothing;
+
 -- 删除影评不清空写入记录，每个账号最多保留五个时间点。
 create table if not exists public.long_review_limits (
   user_id uuid primary key references auth.users(id) on delete cascade,
@@ -78,8 +89,9 @@ begin
   end if;
   words := regexp_replace(normalize(coalesce(p_title, '') || E'\n' || p_body, NFKC),
                           U&'[\200B-\200F\2060\FEFF]', '', 'g');
-  if words ~* '(https?://|www\.|[a-z0-9-]+\.[a-z]{2,})'
-     or regexp_replace(words, '[[:space:]]', '', 'g') ~* '(微信|vx|加群|q群|https?://|www\.|t\.me/)' then
+  -- PostgreSQL 用 \M 匹配词尾。普通英文人名和句号后紧接单词都可保留。
+  if public.has_contact(words) or public.has_contact(regexp_replace(words, '[[:space:]]', '', 'g'))
+     or words ~* '\.(com|cn|net|me|cc|top|xyz)\M' then
     raise exception '影评里不能放链接或联系方式';
   end if;
 
@@ -98,6 +110,11 @@ begin
       values (p_drama_id, uid, signature, btrim(coalesce(p_title, '')), p_body, p_spoiler)
       on conflict (user_id, drama_id) do nothing returning id into saved;
     if saved is null then raise exception '每部剧最多一篇长影评，请刷新后编辑'; end if;
+    -- 插入若等待了旧文删除，在唯一性检查之后用新语句读取隐藏记录。
+    -- 同一事务内完成，其他读者不会看到临时的公开状态。
+    if exists (select 1 from public.long_review_hides where user_id = uid and drama_id = p_drama_id) then
+      update public.long_reviews set hidden = true where id = saved;
+    end if;
   else
     update public.long_reviews
        set title = btrim(coalesce(p_title, '')), body = p_body, spoiler = p_spoiler, updated_at = ts
@@ -133,6 +150,10 @@ begin
   if found then
     update public.long_reviews set reports = reports + 1, hidden = reports + 1 >= 3
       where id = p_id returning hidden into is_hidden;
+    if is_hidden then
+      insert into public.long_review_hides (user_id, drama_id)
+        select user_id, drama_id from public.long_reviews where id = p_id on conflict do nothing;
+    end if;
   end if;
   return is_hidden;
 end $$;

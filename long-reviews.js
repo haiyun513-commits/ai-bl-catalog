@@ -77,7 +77,7 @@ window.AIBL_LONG_REVIEWS = (() => {
         data.p_nickname = entry ? entry.nickname : await A.prepareName(name.value);
         if (!A.email() || R.myId() !== uid) throw new Error('账号已变化，请先复制正文。');
         await rpc('save_long_review', data);
-        saved(entry ? '修改已保存。' : '影评已发布。');
+        saved(entry ? '修改已保存。' : '影评已保存。');
       } catch (err) {
         note.textContent = err.message;
       } finally {
@@ -128,7 +128,7 @@ window.AIBL_LONG_REVIEWS = (() => {
       head.append(report);
     }
     card.append(head);
-    if (entry.hidden) card.append(el('p', 'essay-hidden', '已隐藏，只有你能看到。修改不会恢复公开。'));
+    if (entry.hidden) card.append(el('p', 'essay-hidden', '已隐藏，只有你能看到。修改或删除后重发仍会隐藏。'));
     if (entry.title) card.append(el('h3', '', entry.title));
     const text = el('p', 'review-text');
     const excerpt = entry.spoiler ? '' : [...entry.body].slice(0, 120).join('').replace(/\n{3,}/g, '\n\n').trimEnd();
