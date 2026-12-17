@@ -1323,7 +1323,8 @@
         "都市"
       ],
       "ratings": [],
-      "my_rating": null
+      "my_rating": null,
+      "research_note": "id 93《The Space Between》是重复录入的同一部剧（日期和证据视频都是表태일《여백》），2026-12-17 合并删除；当时混进去的制作方名「우리의 여백」是另一部剧《Our Blank Space》，目录未收录。"
     },
     {
       "id": 46,
@@ -2134,38 +2135,6 @@
         "NovelaPlay"
       ],
       "research_note": "据批稿（2026-12-06/07快照）：Part 2连载中，EP.06约2026-12-01上线。缺：海报、标签。YouTube链接为EP.06。 小文 2026-12-17 补空壳第1批交件，欧珩核对：补类型、标签、简介；校园、初恋、篮球选手只在视频关键词里，抓不到，待人工核"
-    },
-    {
-      "id": 93,
-      "title": "The Space Between",
-      "title_zh": "The Space Between",
-      "title_en": "",
-      "title_orig": "여백",
-      "date": null,
-      "status": "",
-      "region": "韩国",
-      "studio": "우리의 여백",
-      "eps": "2 集",
-      "rating": "",
-      "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {
-        "正片入口": "https://www.youtube.com/watch?v=2xpWkOlJf1g"
-      },
-      "image": "covers/93-the-space-between.jpg",
-      "thumbnail": "covers/v/93-the-space-between.jpg",
-      "bili": "",
-      "pin": false,
-      "sort": 193,
-      "added_at": "2026-12-07T00:00:00.000Z",
-      "ratings": [],
-      "my_rating": null,
-      "platforms": [
-        "YouTube"
-      ],
-      "research_note": "据批稿（2026-12-06/07快照）：EP.01于2026-11-13、EP.02约2026-11-20上线，连载中。注意与id 45《余白》（표태일出品）同名不同剧。缺：中文名、海报、标签。YouTube链接为EP.01。 海报归属待复核：视频页标题抓取为空，依上一轮库内记录取图（YouTube批次1）。"
     },
     {
       "id": 94,
@@ -4863,10 +4832,10 @@
       "title_en": "DEFIANCE",
       "title_orig": "디파이언스",
       "date": null,
-      "status": "连载",
+      "status": "完结",
       "region": "韩国",
       "studio": "JR_Bello",
-      "eps": "第一季已更新 8 集",
+      "eps": "第一季 8 集",
       "rating": "",
       "rating_num": null,
       "description": "走不出弟弟之死的 Alec 接下危险任务潜入豪宅，遇见困在里面、过着身不由己生活的 Ian。",
@@ -4895,7 +4864,7 @@
       "platforms": [
         "YouTube"
       ],
-      "research_note": "英文名/韩文名/更新方式来源：官方YouTube EP.07页 https://www.youtube.com/watch?v=twsJBU-NYMQ （已打开）：标题DEFIANCE | 디파이언스 | S1 | EP07 — THE CHOICE，说明中列出EP01-EP06回看链接，并明写不定期更新（见update_detail）；版权标注All content published on this channel is copyrighted by JR_Bello，故studio填JR_Bello（为版权持有者名，频道/工作室正式名未另行查到）。集数：官方页仅能确认第1季至少到EP.07，总集数无官方口径，eps留null。截图口径：6集，截图口径未核实（官方已出EP.07，已超过截图数）。region：视频标签含#BLdramaKorea、#BL드라마，但无制作方所在地确证，按纪律留空。CLIFF/MyDramaList未检索到本剧。"
+      "research_note": "英文名/韩文名/更新方式来源：官方YouTube EP.07页 https://www.youtube.com/watch?v=twsJBU-NYMQ （已打开）：标题DEFIANCE | 디파이언스 | S1 | EP07 — THE CHOICE，说明中列出EP01-EP06回看链接，并明写不定期更新（见update_detail）；版权标注All content published on this channel is copyrighted by JR_Bello，故studio填JR_Bello（为版权持有者名，频道/工作室正式名未另行查到）。集数：官方页仅能确认第1季至少到EP.07，总集数无官方口径，eps留null。截图口径：6集，截图口径未核实（官方已出EP.07，已超过截图数）。region：视频标签含#BLdramaKorea、#BL드라마，但无制作方所在地确证，按纪律留空。CLIFF/MyDramaList未检索到本剧。 2026-12-12 官方 EP08「THE ALMOST」简介写明 SEASON FINALE，第一季完结（https://www.youtube.com/watch?v=Nyz4qREWl20）。"
     },
     {
       "id": 114,

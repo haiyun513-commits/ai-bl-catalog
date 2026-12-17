@@ -1016,20 +1016,6 @@
       ]
     },
     {
-      "id": 93,
-      "title_zh": "The Space Between",
-      "status": "连载",
-      "schedule_type": "不定期",
-      "schedule_detail": "YouTube最新核到EP.04『Hold On to That Feeling』（EP.03、EP.01亦在），用户表原记2集已过时；未见完结标注或固定更新日。注意与id 45 표태일《余白》为同名不同剧",
-      "last_ep_date": "",
-      "next_expected": "",
-      "evidence": [
-        "https://www.youtube.com/watch?v=raPt4tB9f7E",
-        "https://www.youtube.com/watch?v=00o1H5qDn8M",
-        "https://www.youtube.com/watch?v=O-ITEQBQJVU"
-      ]
-    },
-    {
       "id": 94,
       "title_zh": "My Lovable Boy",
       "status": "连载",
@@ -1254,12 +1240,13 @@
     {
       "id": 110,
       "title_zh": "反抗",
-      "status": "连载",
+      "status": "完结",
       "schedule_type": "不定期",
-      "schedule_detail": "官方EP.07视频文案明示『Episodes will be released on an irregular schedule』（独立制作、不定期发布）；S1副题ALMOST THERE，最新EP.07『THE CHOICE』，未标finale。用户表6集已过时，现为7集。aifilmflix列EP.1-4日期为2026-10-26、10-31、11-06、11-14，间隔不一",
+      "schedule_detail": "第一季（ALMOST THERE）8 集已完结：EP08「THE ALMOST」2026-12-12 上线，官方简介写明 SEASON FINALE。第一季期间不定期更新，第二季未公布",
       "last_ep_date": "2026-12-12",
       "next_expected": "",
       "evidence": [
+        "https://www.youtube.com/watch?v=Nyz4qREWl20",
         "https://www.youtube.com/watch?v=twsJBU-NYMQ",
         "https://aifilmflix.com/series/defiance?ep=1"
       ]
