@@ -849,12 +849,15 @@
     {
       "id": 79,
       "title_zh": "长河冻结之时",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-12",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/en/work/work-tewuoh",
+        "https://x.com/Paipai002_drama/status/2131774277871653082"
+      ]
     },
     {
       "id": 80,
@@ -1598,13 +1601,17 @@
       "title_zh": "丘比特之箭",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "YouTube版EP10已标final episode，官方称故事以扩展版在NovelaPlay与CLIFF继续，CLIFF现有4集扩展版，故CLIFF口径未完结",
+      "schedule_detail": "YouTube版EP10已标final episode；扩展版继续，官方公告12-11起CLIFF停售、Melo也停更，之后扩展版由NovelaPlay独家公开（CLIFF只剩已购回看）；扩展版EP07原定12-21，提前到12-17 19:00（北京时间）在NovelaPlay上线",
       "last_ep_date": "",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=iLV0hOE2zvw",
         "https://watchcliff.com/en/work/cupid-falls-in-love",
-        "https://watchcliff.com/en/creator/aeham-ent"
+        "https://watchcliff.com/en/creator/aeham-ent",
+        "https://x.com/aehamEnt/status/2132335794514022867",
+        "https://x.com/aehamEnt/status/2133206451149484149",
+        "https://x.com/aehamEnt/status/2133519032343237109",
+        "https://x.com/aehamEnt/status/2133603929326035175"
       ]
     },
     {
