@@ -276,7 +276,7 @@
 
   // 片单页、详情页里「哪些是我的」是打开页面时算的，登录或退出以后重新加载最稳
   function refreshPage() {
-    if (/\/(lists|list|drama)(\.html)?$/.test(location.pathname)) location.reload();
+    if (/\/(lists|list|drama|submit)(\.html)?$/.test(location.pathname)) location.reload();
   }
 
   function openAccount() {
@@ -321,7 +321,7 @@
     });
     const del = button('删除账号', 'login-text login-danger', () => {
       box.innerHTML = '';
-      box.append(el('p', 'login-lead', '删掉以后，账号里的昵称、收藏、看过、评分、短评和片单全都没了，找不回来。'));
+      box.append(el('p', 'login-lead', '删掉以后，账号里的昵称、收藏、看过、评分、短评、片单和投稿记录全都没了，找不回来。'));
       const n2 = el('p', 'login-note'); n2.setAttribute('role', 'status');
       const yes = button('确认删除', 'btn btn-danger');
       yes.onclick = () => busy(yes, '正在删…', n2, async () => {
@@ -333,7 +333,10 @@
       const row = el('div', 'login-row'); row.append(button('不删了', 'btn', close), yes);
       box.append(row, n2);
     });
-    const links = el('div', 'login-row'); links.append(change, del);
+    const submissions = el('a', 'login-link', '我的投稿');
+    submissions.href = 'submit.html#mine';
+    submissions.onclick = close;
+    const links = el('div', 'login-row'); links.append(submissions, change, del);
     box.append(lead, stat, edit, out, note, el('p', 'sheet-note', '退出以后，这台设备上的收藏会清掉，账号里的还在，再登录就回来。'), links);
   }
 
@@ -355,6 +358,8 @@
 
   if (enabled) {
     document.querySelector('.topbar .nav')?.append(top);
+    const submit = document.querySelector('#submit-drama');
+    if (submit) submit.hidden = false;
     paint();
     loadProfile();
     document.addEventListener('input', e => {
