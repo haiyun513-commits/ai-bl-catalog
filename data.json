@@ -1492,16 +1492,25 @@
       "title_en": "His Majesty Has Been Kidnapped by a Fox!",
       "title_orig": "전하, 여우에게 납치당하셨습니다!",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "경국경성AIstudio",
       "eps": "17 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "一千五百岁的狐狸鸢儿为寻妹落入桓王怀里，宫廷暗处的秘密却和妹妹的失踪连在一起。",
+      "tags": [
+        "甜宠",
+        "美人受",
+        "温柔攻"
+      ],
+      "genres": [
+        "古装",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@경국경성AIstudio"
+      },
       "image": "covers/61-his-majesty-has-been-kidnapped-by-a-fox.jpg",
       "thumbnail": "covers/61-his-majesty-has-been-kidnapped-by-a-fox.jpg",
       "bili": "",
@@ -1574,13 +1583,16 @@
       "eps": "13 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "寄宿学校击剑社，马修暗恋挚友伊安，越躲对方越逼近。",
       "tags": [
         "初恋",
         "重逢",
         "欧米茄宇宙"
       ],
-      "genres": [],
+      "genres": [
+        "校园",
+        "体育"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/wwtlf"
       },
@@ -1604,16 +1616,25 @@
       "title_en": "How a God Loves",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "인피니토INFINITO",
       "eps": "1 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "智慧之神雪温与裁决之神天律冲突，不懂爱的神能否学会爱。",
+      "tags": [
+        "从敌对到相爱",
+        "救赎",
+        "人外",
+        "执着攻"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/channel/UCVVUEZPbL3Da4LpaOag5XzQ"
+      },
       "image": "covers/70-how-a-god-loves.jpg",
       "thumbnail": "covers/70-how-a-god-loves.jpg",
       "bili": "",
@@ -1634,16 +1655,25 @@
       "title_en": "Chungung",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "은밀하게 고요하게",
       "eps": "3 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "十年后在世子嫔拣择场上，世子与初恋再次相遇。",
+      "tags": [
+        "初恋",
+        "重逢",
+        "契约关系",
+        "救赎"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@xxmil.goyohan"
+      },
       "image": "covers/71-chungung.jpg",
       "thumbnail": "covers/71-chungung.jpg",
       "bili": "",
@@ -1670,10 +1700,17 @@
       "eps": "3 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
+      "description": "双胞胎兄弟西元和西河，与各自恋人载烈、恩浩的故事。",
+      "tags": [
+        "执着攻",
+        "直球攻",
+        "强气受",
+        "温柔受"
+      ],
       "genres": [],
-      "links": {},
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-x92nj0"
+      },
       "image": "covers/72-twins-lovers.jpg",
       "thumbnail": "covers/72-twins-lovers.jpg",
       "bili": "",
@@ -1700,10 +1737,19 @@
       "eps": "2 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "冥界君主与灵魂不该相遇，深爱让一人无法放手、一人不得不走。",
+      "tags": [
+        "救赎",
+        "重逢",
+        "人外",
+        "执着攻"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/channel/UC7EodWIlPonwf5j4Y3uAsnQ"
+      },
       "image": "covers/73-the-sin-of-not-letting-you-go.jpg",
       "thumbnail": "covers/73-the-sin-of-not-letting-you-go.jpg",
       "bili": "",
@@ -1730,10 +1776,17 @@
       "eps": "已更新 3 集，另有特别篇",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "柳伊宰想逃离囚禁他的徐在民，在民的弟弟徐在河却开始跨过他划下的线。",
+      "tags": [
+        "三角关系",
+        "救赎"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@betweenus_drama"
+      },
       "image": "covers/75-the-white-line.jpg",
       "thumbnail": "covers/75-the-white-line.jpg",
       "bili": "",
@@ -1760,9 +1813,16 @@
       "eps": "已更新 10 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "孤岛餐厅里，挑剔主厨碰上毁过他的评论家，越吵越近。",
+      "tags": [
+        "对手",
+        "同居",
+        "从敌对到相爱"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
       "links": {
         "正片入口": "https://watchcliff.com/zh-Hant/work/welldone",
         "NovelaPlay": "https://novelaplay.app/zh/series/6b12963d605f41ef50d6d866",
@@ -1794,14 +1854,17 @@
       "eps": "已更新 6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "东西分治的河阳市，西部掌权者尹朗与东部针锋相对，盲目爱上他的游说客诺亚坚定站在他身边。",
       "tags": [
         "执着攻",
         "财阀攻",
         "能干受",
         "温柔受"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "犯罪"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/work-h1d4n7"
       },
@@ -1941,10 +2004,15 @@
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "越靠近他，心意就越压不住，可对方早有一个交往多年的恋人。",
+      "tags": [
+        "三角关系"
+      ],
+      "genres": [
+        "都市"
+      ],
       "links": {
+        "正片入口": "https://www.youtube.com/@MUSI_bl",
         "作者动态": "https://x.com/MUSI_bl"
       },
       "image": "covers/90-unfinished.jpg",
@@ -2126,10 +2194,17 @@
       "eps": "33 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "惹祸精碰上完美主义者，第一次见面就打成一团，这段友情注定不会简单。",
+      "tags": [
+        "从朋友到恋人",
+        "针锋相对"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/playlist?list=PLiM2fKa2Lu8o4s7XOJ-6mcxrbx4kbbe2q"
+      },
       "image": "covers/95-bad-friend.jpg",
       "thumbnail": "covers/95-bad-friend.jpg",
       "bili": "",
@@ -2150,16 +2225,23 @@
       "title_en": "Memories of That Summer",
       "title_orig": "그 여름의 기억",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "Secret.Log_BL",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "日韩练习生 HARU 与 SIHYUN 在出道生存战里较劲，也慢慢动心。",
+      "tags": [
+        "对手",
+        "青春"
+      ],
+      "genres": [
+        "演艺圈"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@secret.log0809"
+      },
       "image": "covers/96-memories-of-that-summer.jpg",
       "thumbnail": "covers/v/96-memories-of-that-summer.jpg",
       "bili": "",
@@ -2187,8 +2269,11 @@
       "eps": "已更新 6 集（PART1 第 1–4 集、PART2 第 5–6 集），另有特别篇和番外",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
+      "description": "伪装成 Omega 的 Beta 奉命从匹配对象手里偷安全密钥，心却总被这个男人牵着走。",
+      "tags": [
+        "欧米茄宇宙",
+        "契约关系"
+      ],
       "genres": [],
       "links": {
         "CLIFF": "https://watchcliff.com/de/work/work-a1c7fd"
@@ -2341,16 +2426,21 @@
       "title_en": "Out of the Water",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "MOVEND Studios",
       "eps": "7 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "一个不敢下水，一个不敢靠近人，两人在水之外重新学会活着。",
+      "tags": [
+        "救赎"
+      ],
+      "genres": [
+        "都市"
+      ],
       "links": {
+        "正片入口": "https://www.youtube.com/@movend_studios",
         "作者动态": "https://x.com/MOVENDstudios"
       },
       "image": "covers/101-out-of-the-water.jpg",
@@ -2486,15 +2576,24 @@
       "title_en": "The Dying Crown Prince Is Obsessed",
       "title_orig": "시한부 황태자가 집착합니다",
       "date": null,
-      "status": "",
+      "status": "完结",
       "region": "韩国",
       "studio": "ODD:ONE STUDIO",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "被深渊诅咒侵蚀心脏的皇太子，遇见会治愈魔法的亡国王子，从此对他执着不放。",
+      "tags": [
+        "执着攻",
+        "年下攻",
+        "诅咒",
+        "身份差",
+        "宫廷",
+        "治愈魔法"
+      ],
+      "genres": [
+        "奇幻"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=GGXVvkUwO80",
         "作者动态": "https://x.com/oddoneofficial"
@@ -2520,15 +2619,23 @@
       "title_en": "FUSE",
       "title_orig": "도화선",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "MUTUT",
       "eps": "已更新 6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "高三生随做住家保姆的母亲搬进富豪的乡间宅邸，与儿时相识的人重逢。",
+      "tags": [
+        "重逢",
+        "同居",
+        "三角关系",
+        "执着攻"
+      ],
+      "genres": [
+        "校园",
+        "都市"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=_J_gxTbxv8Y",
         "Postype": "https://www.postype.com/en/@mutut-studio"
@@ -2560,8 +2667,12 @@
       "eps": "全 13 集，另有特别篇",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
+      "description": "神秘男人与普通男人之间，保护与囚禁只隔一线。",
+      "tags": [
+        "囚禁",
+        "神秘攻",
+        "普通受"
+      ],
       "genres": [],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=AarXri0b_xA"
@@ -2586,15 +2697,20 @@
       "title_en": "BREATHE ME",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "WILD SCENE",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "杀手组织的王牌奉命除掉一个感觉不到痛与快感的男人，却第一次下不了手。",
+      "tags": [
+        "杀手与目标"
+      ],
+      "genres": [
+        "都市",
+        "犯罪"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/channel/UCqKwPBjUA_K4U7EkdrwgimA"
       },
@@ -2624,9 +2740,17 @@
       "eps": "已更新 6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "六年后重逢，曾经的守护者与想保护他的人，关系开始逆转。",
+      "tags": [
+        "重逢",
+        "救赎",
+        "校园霸凌",
+        "保护者"
+      ],
+      "genres": [
+        "都市",
+        "犯罪"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=SuDpOb9cOXI"
       },
@@ -2656,9 +2780,15 @@
       "eps": "6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "十五年竹马暗恋想放弃，对方的温柔却总让他心动难藏。",
+      "tags": [
+        "暗恋",
+        "从朋友到恋人",
+        "青梅竹马"
+      ],
+      "genres": [
+        "都市"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/channel/UCX65UduvclTT2uW2tIuOEmw"
       },
@@ -2683,14 +2813,18 @@
       "title_en": "THE PRICE",
       "title_orig": "대가",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "Secret.Log_BL",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
+      "description": "各取所需的约定关系越走越近，保护与占有欲让界线开始失效。",
+      "tags": [
+        "契约关系",
+        "占有欲",
+        "日久生情"
+      ],
       "genres": [],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=FaWsm0eUcR8"
@@ -2715,15 +2849,22 @@
       "title_en": "Thirst",
       "title_orig": "갈증",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "일이오125 (onetwofive125)",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "白天咖啡店、夜里便利店、周末大排档连轴转打工的他身边，一个男人守着，一个男人提防。",
+      "tags": [
+        "三角关系",
+        "默默守护",
+        "吃醋",
+        "打工人"
+      ],
+      "genres": [
+        "都市"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=5H2DEhpsta0",
         "作者动态": "https://x.com/onetwofive125kr"
@@ -2754,9 +2895,18 @@
       "eps": "已更新 6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "巴黎万圣节一夜的对象，三天后成了同机的副机长；「在首尔是陌生人」的约定，在经停地一再动摇。",
+      "tags": [
+        "年下攻",
+        "财阀攻",
+        "秘密规则",
+        "一夜情",
+        "秘密任务"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=2C0dXXZsBKM"
       },
@@ -2814,10 +2964,18 @@
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "顶流明星在酒店偶遇建宇，对方不要合照，只操心他没吃饭，一个三明治开始了照顾日常。",
+      "tags": [
+        "明星",
+        "甜宠"
+      ],
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/channel/UC-QGjh6b_jPvSuwR99_8_Ew"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -2845,8 +3003,18 @@
       "rating": "",
       "rating_num": null,
       "description": "Taeju 想守住距离，Suan 却越来越坦然面对自己的心意，两人的关系在越界边缘摇晃。",
-      "tags": [],
-      "genres": [],
+      "tags": [
+        "财阀继承人",
+        "会长心腹",
+        "年龄差",
+        "主动年下",
+        "禁忌感情",
+        "守护"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=gEjl9d-LDu8"
       },
@@ -2870,15 +3038,25 @@
       "title_en": "Just Kidding",
       "title_orig": "장난이야",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
-      "studio": "",
+      "studio": "Simyaong",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "为躲单身费拉十年好友假扮情侣，玩笑渐渐变了味。",
+      "tags": [
+        "从朋友到恋人",
+        "假扮情侣",
+        "十年好友",
+        "办公室情侣",
+        "初恋"
+      ],
+      "genres": [
+        "都市",
+        "职场",
+        "喜剧"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=c5c4r1CER3o"
       },
@@ -2908,9 +3086,14 @@
       "eps": "已更新 8 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "想和好友多待一会儿，他把人约到家里；越走越近，心意也越来越藏不住。",
+      "tags": [
+        "从朋友到恋人",
+        "暗恋"
+      ],
+      "genres": [
+        "都市"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=zVMKTkrTnmg"
       },
@@ -2940,9 +3123,16 @@
       "eps": "已更新 5 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "两个演员在家对吻戏，聊起几年前在片场初遇的那天。",
+      "tags": [
+        "演员情侣",
+        "片场初遇",
+        "回忆杀"
+      ],
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=J7RAxPtEfps"
       },
@@ -2967,15 +3157,25 @@
       "title_en": "How Cupid Falls in Love",
       "title_orig": "큐피드가 사랑에 빠지는 방법",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "Aeham Entertainment（애햄엔터테인먼트）",
       "eps": "4 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "吊车尾丘比特误射自己，爱上总躲开箭的大学生。",
+      "tags": [
+        "丘比特",
+        "非人",
+        "大型犬攻",
+        "美人受",
+        "初恋"
+      ],
+      "genres": [
+        "奇幻",
+        "校园",
+        "喜剧"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=bSrCWzuuGK0",
         "CLIFF": "https://watchcliff.com/zh-Hans/work/cupid-falls-in-love",
@@ -3010,9 +3210,17 @@
       "eps": "已更新 4 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "人人畏惧的 S 级异能者，只在向导面前失控；两人的血液共鸣，牵出被遗忘的记忆。",
+      "tags": [
+        "向导宇宙",
+        "执着",
+        "血液共鸣",
+        "被遗忘的记忆"
+      ],
+      "genres": [
+        "科幻",
+        "奇幻"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=0GLNRzkLQwU",
         "作者动态": "https://x.com/offonfilm"
@@ -3043,9 +3251,17 @@
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "一个在房间里划线，一个总找理由越线；吵吵闹闹的室友，越住越不像只是室友。",
+      "tags": [
+        "同居",
+        "室友",
+        "吃醋",
+        "假扮情侣"
+      ],
+      "genres": [
+        "都市",
+        "喜剧"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=h2h8T5wCgTg"
       },
@@ -3070,15 +3286,22 @@
       "title_en": "BODY GAME",
       "title_orig": "BODY GAME",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "WILD SCENE",
       "eps": "6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "一份要用身体偿还的契约把两个人绑在一起，交易里慢慢长出了初恋。",
+      "tags": [
+        "契约关系",
+        "初恋",
+        "以身偿债"
+      ],
+      "genres": [
+        "都市",
+        "犯罪"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/playlist?list=PLChO7c3NlvCk"
       },
@@ -3103,16 +3326,26 @@
       "title_en": "Afterlife Error Report",
       "title_orig": "저승명부 오류보고서",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "BLOOP STUDIO",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "业绩第一的死神收不走便利店夜班生，第十次收魂却变成合租。",
+      "tags": [
+        "同居",
+        "三角关系",
+        "死神"
+      ],
+      "genres": [
+        "奇幻",
+        "喜剧"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/playlist?list=PLLo3ofgENsd0",
+        "作者动态": "https://x.com/BLOOPSTUDIOAI"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -3137,9 +3370,18 @@
       "eps": "已更新 3 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "命定的黑豹与北极狐，一个想挣脱保护独自站稳，一个的占有欲却因标记愈演愈烈。",
+      "tags": [
+        "兽人",
+        "执着攻",
+        "命定伴侣",
+        "标记",
+        "黑豹攻",
+        "北极狐受"
+      ],
+      "genres": [
+        "奇幻"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=UPHJhyErfuA",
         "作者动态": "https://x.com/studioveiled"
@@ -3170,12 +3412,14 @@
       "eps": "1 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "西门为寻一件古董闯进收着被遗忘之物的「宝库」，与载英因此重逢。",
       "tags": [
         "重逢",
         "欧米茄宇宙"
       ],
-      "genres": [],
+      "genres": [
+        "奇幻"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/keepsake"
       },
@@ -3205,9 +3449,15 @@
       "eps": "第一季 6 集，第二季已更新 2 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "一个会爱自己，一个不会；截然相反的两人相遇相爱，成为彼此生命里缺失的那一环。",
+      "tags": [
+        "救赎",
+        "阳光受",
+        "成长"
+      ],
+      "genres": [
+        "都市"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=FDTugsrFerg"
       },
@@ -3237,7 +3487,7 @@
       "eps": "5 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "时隔十三年重逢，当年也好现在也罢，他们真的只是朋友吗？",
       "tags": [
         "青春",
         "初恋",
@@ -3269,15 +3519,24 @@
       "title_en": "",
       "title_orig": "재와 금",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "韩国",
       "studio": "MAKEMAKE4",
       "eps": "9 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "神谕要烧死金瞳王族，登上火刑台的却是王储；年轻公爵把他从火里劫走，两人一起追查神谕真相。",
+      "tags": [
+        "王储公爵",
+        "神谕祭品",
+        "火刑劫人",
+        "宫廷权谋"
+      ],
+      "genres": [
+        "奇幻",
+        "古装",
+        "悬疑"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=uhvHxkQD6z8",
         "作者动态": "https://x.com/makemakefour"
@@ -3317,7 +3576,9 @@
         "英国王室"
       ],
       "genres": [],
-      "links": {},
+      "links": {
+        "作者动态": "https://x.com/emouniverse26"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -3380,17 +3641,21 @@
       "date": null,
       "status": "",
       "region": "欧洲",
-      "studio": "",
+      "studio": "LoveShots",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "复仇结束后律师爱上黑手党老大，青梅竹马归来指控其谋杀，真凶成谜。",
       "tags": [
         "黑手党",
         "律师",
         "那不勒斯"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "犯罪",
+        "悬疑"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=PUcBr3nTiEc"
       },
@@ -3421,13 +3686,15 @@
       "eps": "31 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "世界杯前，敌对俱乐部两名右边锋入选西班牙队抢7号，首晚成室友。",
       "tags": [
         "足球",
         "西班牙国家队",
         "宿敌"
       ],
-      "genres": [],
+      "genres": [
+        "体育"
+      ],
       "links": {},
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
@@ -3450,14 +3717,21 @@
       "title_orig": "",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "韩国",
       "studio": "STUDIO_MOSOU",
       "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "李诗安穿进BL小说，成了欺负主受诺埃尔、早早下线的哥哥，弟弟却异常善良。",
+      "tags": [
+        "穿书",
+        "执着攻",
+        "三角关系",
+        "恶役兄长"
+      ],
+      "genres": [
+        "奇幻"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=iKFlMSk4Rjo",
         "作者动态": "https://x.com/studio_mosou"
@@ -3488,10 +3762,20 @@
       "eps": "14 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "作曲家崔Roy与演员朴律相恋后，一个来自过去的男人把秘密掀开。",
+      "tags": [
+        "直球攻",
+        "温柔攻",
+        "伤痕受",
+        "甜宠"
+      ],
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/secretfriend"
+      },
       "image": "covers/54-secret-friend.jpg",
       "thumbnail": "covers/54-secret-friend.jpg",
       "bili": "",
@@ -3513,15 +3797,26 @@
       "title_orig": "",
       "date": null,
       "status": "",
-      "region": "待查",
+      "region": "韩国",
       "studio": "D.FAULT in the COZY BIN",
       "eps": "11 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "裕真砸了黑手党老大的车，反被塞进宅邸打工合同里。",
+      "tags": [
+        "契约关系",
+        "财阀攻",
+        "阳光受",
+        "纯真受"
+      ],
+      "genres": [
+        "都市",
+        "喜剧"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/physical",
+        "作者动态": "https://x.com/DFAULTcozybin"
+      },
       "image": "covers/55-physical-labor-contract-relationship.jpg",
       "thumbnail": "covers/55-physical-labor-contract-relationship.jpg",
       "bili": "",
@@ -3543,15 +3838,24 @@
       "title_orig": "",
       "date": null,
       "status": "",
-      "region": "待查",
+      "region": "韩国",
       "studio": "unspoken3cm",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "能看穿别人选择的航空代表，唯独看不透韩志浩；机长的暗恋也在浮出。",
+      "tags": [
+        "温柔攻",
+        "财阀攻",
+        "能干受",
+        "暗恋"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
       "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/unspoken-3cm",
         "作者动态": "https://x.com/unspoken3cm"
       },
       "image": "covers/56-unspoken-3cm.jpg",
@@ -3580,9 +3884,16 @@
       "eps": "7 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "「你在女神面前揭开了我的面纱，别想逃了。」小祭司 × 沉稳的直球男。",
+      "tags": [
+        "救赎",
+        "直球攻",
+        "温柔攻",
+        "傲娇受"
+      ],
+      "genres": [
+        "奇幻"
+      ],
       "links": {},
       "image": "covers/57-moonvow-the-main-universe-arc.jpg",
       "thumbnail": "covers/57-moonvow-the-main-universe-arc.jpg",
@@ -3610,10 +3921,19 @@
       "eps": "9 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "从不靠人的徐辉身边，来了个总说「我站你这边」的律师。",
+      "tags": [
+        "温柔攻",
+        "美人受",
+        "救赎"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-62b15b"
+      },
       "image": "covers/58-your-lawyer.jpg",
       "thumbnail": "covers/58-your-lawyer.jpg",
       "bili": "",
@@ -3635,15 +3955,25 @@
       "title_orig": "",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "中国",
       "studio": "XXDD",
       "eps": "已更新 30 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "车韩结在陌生青楼醒来，过着别人的日子，却无法按旁人期待扮演。",
+      "tags": [
+        "救赎",
+        "直球攻",
+        "温柔攻"
+      ],
+      "genres": [
+        "古装",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/xxdd",
+        "作者动态": "https://x.com/xianxiandudu"
+      },
       "image": "covers/59-do-or-die.jpg",
       "thumbnail": "covers/59-do-or-die.jpg",
       "bili": "",
@@ -3670,10 +4000,19 @@
       "eps": "3 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "雷击把 Leo 丢进没人认识他的世界，那里有个和他长得一样的男孩。",
+      "tags": [
+        "温柔攻",
+        "阳光受",
+        "青梅竹马"
+      ],
+      "genres": [
+        "校园",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/leon-noel"
+      },
       "image": "covers/60-leon-noel.jpg",
       "thumbnail": "covers/60-leon-noel.jpg",
       "bili": "",
@@ -3700,13 +4039,16 @@
       "eps": "已更新 3 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "演员泰奥与摄影指导爱德华在广告片场相遇，冬天渗进彼此生活。",
       "tags": [
         "年下攻",
         "年上受",
         "温柔攻"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/sillage",
         "作者动态": "https://x.com/unmutepictures"
@@ -3737,9 +4079,16 @@
       "eps": "9 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "狄伦每晚变成黑猫，被死对头罗伊斯收养，白天互看不顺眼。",
+      "tags": [
+        "同居",
+        "温柔攻",
+        "针锋相对的恋爱"
+      ],
+      "genres": [
+        "校园",
+        "奇幻"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/claws-out"
       },
@@ -3764,14 +4113,21 @@
       "title_orig": "",
       "date": null,
       "status": "完结",
-      "region": "待查",
+      "region": "韩国",
       "studio": "Moon Forest",
       "eps": "8 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "五百年前相爱的两人，今生一个记得一切，一个毫无记忆。",
+      "tags": [
+        "重逢",
+        "救赎",
+        "甜宠"
+      ],
+      "genres": [
+        "都市",
+        "奇幻"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/again"
       },
@@ -3801,10 +4157,19 @@
       "eps": "3 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "冬天送回不该回来的人：他仍会爱人，却不再是记忆里的模样。",
+      "tags": [
+        "救赎",
+        "从朋友到恋人",
+        "直球攻"
+      ],
+      "genres": [
+        "都市",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-haarsp"
+      },
       "image": "covers/66-who-are-you-he-returned-from-winter.jpg",
       "thumbnail": "covers/66-who-are-you-he-returned-from-winter.jpg",
       "bili": "",
@@ -3831,14 +4196,17 @@
       "eps": "已更新 22 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "姜泰禾与韩律困在人口贩卖与权力勾结的地下组织，出口层层是谎。",
       "tags": [
         "救赎",
         "黑色电影",
         "虐恋",
         "青梅竹马"
       ],
-      "genres": [],
+      "genres": [
+        "犯罪",
+        "悬疑"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/work-qcy47q"
       },
@@ -3862,7 +4230,7 @@
       "title_en": "",
       "title_orig": "",
       "date": null,
-      "status": "",
+      "status": "连载",
       "region": "中国",
       "studio": "NUOYE-ii",
       "eps": "6 集",
@@ -3874,8 +4242,14 @@
         "美人受",
         "初恋"
       ],
-      "genres": [],
-      "links": {},
+      "genres": [
+        "校园",
+        "悬疑"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@诺耶ii",
+        "作者动态": "https://x.com/Nuoyeiiiii"
+      },
       "image": "covers/69-crack.jpg",
       "thumbnail": "covers/69-crack.jpg",
       "bili": "",
@@ -3902,10 +4276,20 @@
       "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "痛恨哨兵的向导里德，却被派去给濒死精神系哨兵做匹配引导。",
+      "tags": [
+        "向导宇宙",
+        "伤痕受",
+        "后悔攻",
+        "救赎"
+      ],
+      "genres": [
+        "科幻",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-my1bcy"
+      },
       "image": "covers/74-impasse.jpg",
       "thumbnail": "covers/74-impasse.jpg",
       "bili": "",
@@ -3933,9 +4317,18 @@
       "rating": "",
       "rating_num": null,
       "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "tags": [
+        "从敌对到相爱",
+        "契约关系",
+        "救赎"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-q9hn7h"
+      },
       "image": "covers/76-the-penthouse-i-only-want-you-by-my-side.jpg",
       "thumbnail": "covers/76-the-penthouse-i-only-want-you-by-my-side.jpg",
       "bili": "",
@@ -3962,10 +4355,17 @@
       "eps": "1 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
+      "description": "分离多年后林宇与哥哥重逢，轨迹再次交会。",
+      "tags": [
+        "重逢",
+        "救赎",
+        "初恋",
+        "禁忌关系"
+      ],
       "genres": [],
-      "links": {},
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/heart-voice"
+      },
       "image": "covers/77-heart-voice.jpg",
       "thumbnail": "covers/77-heart-voice.jpg",
       "bili": "",
@@ -3992,10 +4392,18 @@
       "eps": "2 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "王储卢西安严格藏心，保镖诺亚一出现，他守住的世界开始裂开。",
+      "tags": [
+        "重逢",
+        "救赎",
+        "初恋"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-tewuoh"
+      },
       "image": "covers/79-royal-obsession.jpg",
       "thumbnail": "covers/79-royal-obsession.jpg",
       "bili": "",
@@ -4022,10 +4430,19 @@
       "eps": "5 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "被黑手党大佬收养的孤儿，美貌烫手，却不是他最锋利的牌。",
+      "tags": [
+        "禁忌关系",
+        "美人受",
+        "救赎"
+      ],
+      "genres": [
+        "都市",
+        "犯罪"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/my-father-s-favorite-is-my-secret-lover"
+      },
       "image": "covers/80-my-father-s-favorite-is-my-secret-lover.jpg",
       "thumbnail": "covers/v/80-my-father-s-favorite-is-my-secret-lover.jpg",
       "bili": "",
@@ -4052,12 +4469,16 @@
       "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "中国地下拳击手与美国高中男生彼此治愈、互相救赎的故事。",
       "tags": [
         "救赎",
         "从朋友到恋人"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "校园",
+        "体育"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/@keke-h2q5j"
       },
@@ -4087,9 +4508,17 @@
       "eps": "已更新 3 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "须与人类共寝一千次的恶魔夏娃在纽约遇上亚当，诱惑失灵，反被对方执着缠上。",
+      "tags": [
+        "执着攻",
+        "同居",
+        "人魔恋",
+        "强势受"
+      ],
+      "genres": [
+        "都市",
+        "奇幻"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/@BlackLatte-BL",
         "作者动态": "https://x.com/BlackLatteBL"
@@ -4120,10 +4549,19 @@
       "eps": "1 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "粗暴男子泰岭碰上隐瞒体质的妓生西莲，逢场作戏越陷越深。",
+      "tags": [
+        "救赎",
+        "欧米茄宇宙",
+        "狡黠攻",
+        "美人受"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-fo18wr"
+      },
       "image": "covers/83-flower-dream.jpg",
       "thumbnail": "covers/83-flower-dream.jpg",
       "bili": "",
@@ -4150,10 +4588,19 @@
       "eps": "6 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "画员白序温奉命给从不笑的少爷画像，还要三日内取回密件。",
+      "tags": [
+        "直球攻",
+        "温柔攻",
+        "能干受",
+        "温柔受"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-8z72hl"
+      },
       "image": "covers/84-night-of-the-court-painter.jpg",
       "thumbnail": "covers/v/84-night-of-the-court-painter.jpg",
       "bili": "",
@@ -4175,18 +4622,20 @@
       "title_orig": "",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "韩国",
       "studio": "BELLSCENE",
       "eps": "第二季已更新 11 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "大学篮球队队长伊森和韩国留学生俊偶然成了室友，走进日常的人，不知不觉成了心里的指定席。",
       "tags": [
         "甜宠",
         "初恋",
         "年下攻"
       ],
-      "genres": [],
+      "genres": [
+        "都市"
+      ],
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/my-seat"
       },
@@ -4222,7 +4671,10 @@
         "执念",
         "权力拉扯"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "惊悚"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=M4H_9xi0IpA"
       },
@@ -4246,8 +4698,8 @@
       "title_en": "",
       "title_orig": "",
       "date": null,
-      "status": "",
-      "region": "待查",
+      "status": "连载",
+      "region": "韩国",
       "studio": "PRIME BEFORE DAWN",
       "eps": "5 集",
       "rating": "",
@@ -4257,8 +4709,11 @@
         "从朋友到恋人",
         "单恋"
       ],
-      "genres": [],
+      "genres": [
+        "奇幻"
+      ],
       "links": {
+        "正片入口": "https://www.youtube.com/@PRIMEBEFOREDAWN",
         "作者动态": "https://x.com/PRIMEBEFOREDAWN"
       },
       "image": "covers/104-buddy-bloody-my-buddy.jpg",
@@ -4287,13 +4742,15 @@
       "eps": "19 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "薄荷糖初尝清冽微苦，咬碎后只剩失控的甜与刺痛。",
       "tags": [
         "禁忌关系",
         "针锋相对的恋爱",
         "执着攻"
       ],
-      "genres": [],
+      "genres": [
+        "都市"
+      ],
       "links": {},
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
@@ -4321,14 +4778,18 @@
       "eps": "20 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "莱恩一见钟情，却发现暗恋对象有个同卵双胞胎。",
       "tags": [
         "直球攻",
         "纯情攻",
         "傲娇受"
       ],
-      "genres": [],
-      "links": {},
+      "genres": [
+        "校园"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/two-much-to-handle"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -4350,14 +4811,21 @@
       "title_orig": "디파이언스",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "韩国",
       "studio": "JR_Bello",
       "eps": "第一季已更新 8 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "走不出弟弟之死的 Alec 接下危险任务潜入豪宅，遇见困在里面、过着身不由己生活的 Ian。",
+      "tags": [
+        "三角关系",
+        "卧底任务",
+        "控制欲",
+        "创伤"
+      ],
+      "genres": [
+        "犯罪"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=twsJBU-NYMQ",
         "作者动态": "https://x.com/JR_Bello_fun"
@@ -4383,19 +4851,21 @@
       "title_orig": "",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "韩国",
       "studio": "studio kiwi",
       "eps": "7 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "自幼相伴的道兼与宥镇重逢，越过熟悉关系的界线。",
       "tags": [
         "重逢",
         "初恋",
         "同居",
         "甜宠"
       ],
-      "genres": [],
+      "genres": [
+        "都市"
+      ],
       "links": {},
       "image": "covers/114-offside.jpg",
       "thumbnail": "covers/114-offside.jpg",
@@ -4418,13 +4888,19 @@
       "title_orig": "",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "韩国",
       "studio": "Naughty Jar（욕망의 항아리）",
       "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
+      "description": "一夜情的对象第二天以新人身份进了他的队，若无其事地打招呼，暧昧与猜疑一起开始。",
+      "tags": [
+        "一夜情",
+        "年下攻",
+        "执着攻",
+        "搭档",
+        "上下级"
+      ],
       "genres": [
         "动作",
         "犯罪",
@@ -4484,14 +4960,23 @@
       "title_orig": "",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "韩国",
       "studio": "Naughty Jar（욕망의 항아리）",
       "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "Jamie低价租进顶层公寓，与Julian、Liam同住，心动在三人间摇摆。",
+      "tags": [
+        "同居",
+        "三角关系",
+        "财阀攻",
+        "温柔攻",
+        "诱惑受",
+        "颜控受"
+      ],
+      "genres": [
+        "都市"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=JgRzWpo-VMk"
       },
@@ -4544,14 +5029,24 @@
       "title_orig": "",
       "date": null,
       "status": "连载",
-      "region": "待查",
+      "region": "韩国",
       "studio": "studio rairai",
       "eps": "已更新 5 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "纽约地下赌场的荷官被诬为传奇赌徒「Nocturne」的同伙，而那个人竟是住对门的上班族。",
+      "tags": [
+        "契约关系",
+        "宿敌",
+        "双重生活攻",
+        "荷官受",
+        "对门邻居"
+      ],
+      "genres": [
+        "都市",
+        "犯罪",
+        "悬疑"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=VIpw2PAHzts"
       },
@@ -4721,9 +5216,17 @@
       "eps": "已更新 14 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
+      "description": "纽约演艺圈里，两名年轻演员因一部戏相识，戏里的心动慢慢变成真的。",
+      "tags": [
+        "假戏真做",
+        "戏中戏",
+        "秘密恋情",
+        "慢热"
+      ],
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=HitDLlWFCn8"
       },
@@ -4833,14 +5336,24 @@
       "date": null,
       "status": "",
       "region": "待查",
-      "studio": "",
+      "studio": "RED CORNER",
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "因伤转教练的李夏彬，碰上混血拳手姜伊安，擂台内外两场仗。",
+      "tags": [
+        "从敌对到相爱",
+        "救赎",
+        "针锋相对的恋爱",
+        "契约关系"
+      ],
+      "genres": [
+        "都市",
+        "体育"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-qya6qf"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -4949,14 +5462,24 @@
       "date": null,
       "status": "连载",
       "region": "待查",
-      "studio": "",
+      "studio": "VOID KISS",
       "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
-      "tags": [],
-      "genres": [],
-      "links": {},
+      "description": "极道与纹身师的相遇。",
+      "tags": [
+        "从敌对到相爱",
+        "救赎",
+        "执着攻",
+        "疯狂攻"
+      ],
+      "genres": [
+        "都市",
+        "犯罪"
+      ],
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-e9498d"
+      },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
       "bili": "",
@@ -5011,13 +5534,15 @@
       "eps": "52 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "F1冠军与死对头一夜后赤身相对，赛道上互相摧毁却最懂彼此。",
       "tags": [
         "赛车",
         "F1",
         "宿敌"
       ],
-      "genres": [],
+      "genres": [
+        "体育"
+      ],
       "links": {},
       "image": "covers/156-full-throttle-with-my-rival.jpg",
       "thumbnail": "covers/156-full-throttle-with-my-rival.jpg",
@@ -5041,18 +5566,21 @@
       "title_orig": "",
       "date": null,
       "status": "完结",
-      "region": "待查",
-      "studio": "",
+      "region": "中国",
+      "studio": "iQIYI Short Drama（爱奇艺微短剧）",
       "eps": "41 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "卧底警官潜入黑帮，撞上被抓的警校旧友，只能假装亲昵把人护在身边。",
       "tags": [
         "黑手党",
         "卧底",
         "宿敌"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "犯罪"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=YJlCUnVOyJM"
       },
@@ -5121,14 +5649,16 @@
       "eps": "",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "前职业拳手为女儿手术费打黑拳，被迫与死对头纠缠。",
       "tags": [
         "死对头",
         "暗恋",
         "拳手",
         "保镖契约"
       ],
-      "genres": [],
+      "genres": [
+        "体育"
+      ],
       "links": {},
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
@@ -5156,7 +5686,7 @@
       "eps": "30 集",
       "rating": "",
       "rating_num": null,
-      "description": "",
+      "description": "对立阵营的特工菲利克斯与迪米特里缠斗五年，任务之外，感情却越缠越深。",
       "tags": [
         "特工",
         "宿敌",
@@ -5274,7 +5804,9 @@
         "双胞胎",
         "三角关系"
       ],
-      "genres": [],
+      "genres": [
+        "都市"
+      ],
       "aired": "2026-12-06",
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=GqcklU1fx30",
@@ -5311,7 +5843,9 @@
         "酒后吻",
         "律师"
       ],
-      "genres": [],
+      "genres": [
+        "都市"
+      ],
       "aired": "2026-12-05",
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=3fCeNsNW53k",
@@ -5344,7 +5878,14 @@
       "rating": "",
       "rating_num": null,
       "description": "一个总在身边出现的神秘男人，两个人的命运在深红羽翼下纠缠到一起。",
-      "tags": [],
+      "tags": [
+        "对手",
+        "超能力侦探",
+        "新人搭档",
+        "凶案调查",
+        "过去的秘密",
+        "欢喜冤家"
+      ],
       "genres": [
         "悬疑"
       ],
@@ -5460,7 +6001,10 @@
         "对手",
         "政坛"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "职场"
+      ],
       "links": {
         "正片入口": "https://www.youtube.com/@crumble_bl",
         "作者动态": "https://x.com/earlgrey_pd"
@@ -5645,7 +6189,9 @@
         "对手",
         "异地恋"
       ],
-      "genres": [],
+      "genres": [
+        "都市"
+      ],
       "aired": "2026-10-10",
       "links": {
         "正片入口": "https://www.youtube.com/@FOLIEFOLLY",
@@ -6223,7 +6769,10 @@
         "三角关系",
         "执着"
       ],
-      "genres": [],
+      "genres": [
+        "都市",
+        "演艺圈"
+      ],
       "aired": "2026-12-13",
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/pure-obsession"
