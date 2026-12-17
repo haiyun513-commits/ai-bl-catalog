@@ -675,12 +675,15 @@
     {
       "id": 64,
       "title_zh": "当你走错房间时",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
+      "schedule_detail": "CLIFF 列前传第 5、6、7 集预定 2026-12-19、12-26、2027-01-02 上线（未标时刻）；正篇未见后续排期",
       "last_ep_date": "",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/en/work/seon-ai",
+        "https://novelaplay.app/series/6ad08d5f18a4938db4eb9d67"
+      ]
     },
     {
       "id": 65,
@@ -2070,7 +2073,7 @@
       "title_zh": "Layover",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方只写 Coming soon，未公布首播日期",
+      "schedule_detail": "YouTube 正片已更新至 EP3；未见官方公布固定档期。",
       "last_ep_date": "2026-12-17",
       "next_expected": "",
       "evidence": [
