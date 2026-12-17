@@ -452,7 +452,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "官方EP.01说明称后续档期将在频道Community tab公告，即无固定档期；CLIFF频道页现5集，EP.01于2026-10-23发布（YouTube侧）",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-16",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/creator/halflight_studio",
@@ -638,7 +638,7 @@
     {
       "id": 61,
       "title_zh": "殿下，您被狐狸绑架了！",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "正片EP1 2026-12-02、EP2-16集中于12-03、EP17 2026-12-04，另有SPECIAL至12-06，属集中投放非稳定周期",
       "last_ep_date": "2026-12-04",
@@ -675,12 +675,15 @@
     {
       "id": 64,
       "title_zh": "当你走错房间时",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
+      "schedule_detail": "CLIFF 列前传第 5、6、7 集预定 2026-12-19、12-26、2027-01-02 上线（未标时刻）；正篇未见后续排期",
       "last_ep_date": "",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/en/work/seon-ai",
+        "https://novelaplay.app/series/6ad08d5f18a4938db4eb9d67"
+      ]
     },
     {
       "id": 65,
@@ -722,7 +725,7 @@
       "status": "连载",
       "schedule_type": "官方公布",
       "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集",
-      "last_ep_date": "2026-12-14",
+      "last_ep_date": "2026-12-17",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/work-qcy47q"
@@ -744,7 +747,7 @@
     {
       "id": 70,
       "title_zh": "神相爱的方式",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
       "last_ep_date": "",
@@ -754,7 +757,7 @@
     {
       "id": 71,
       "title_zh": "春宫",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
       "last_ep_date": "",
@@ -794,10 +797,10 @@
     {
       "id": 75,
       "title_zh": "白色境界",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-16",
       "next_expected": "",
       "evidence": []
     },
@@ -1013,20 +1016,6 @@
       ]
     },
     {
-      "id": 93,
-      "title_zh": "The Space Between",
-      "status": "连载",
-      "schedule_type": "不定期",
-      "schedule_detail": "YouTube最新核到EP.04『Hold On to That Feeling』（EP.03、EP.01亦在），用户表原记2集已过时；未见完结标注或固定更新日。注意与id 45 표태일《余白》为同名不同剧",
-      "last_ep_date": "",
-      "next_expected": "",
-      "evidence": [
-        "https://www.youtube.com/watch?v=raPt4tB9f7E",
-        "https://www.youtube.com/watch?v=00o1H5qDn8M",
-        "https://www.youtube.com/watch?v=O-ITEQBQJVU"
-      ]
-    },
-    {
       "id": 94,
       "title_zh": "My Lovable Boy",
       "status": "连载",
@@ -1071,9 +1060,9 @@
       "title_zh": "泪之日",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "每周六 21:00（NovelaPlay各集说明原文：Released every Saturday at 9:00 PM）；CLIFF为周五抢先看（YouTube EP.04说明：Cliff: Friday early access），故周五/周六冲突实为两平台档期不同；下一集CLIFF标注2026-12-12发布，与周六档期一致——官方公布档期",
-      "last_ep_date": "2026-12-05",
-      "next_expected": "2026-12-12",
+      "schedule_detail": "每周六 21:00（NovelaPlay各集说明原文：Released every Saturday at 9:00 PM），CLIFF 周五抢先看。正片 PART1 第 1–4 集、PART2 第 5 集 12-05、第 6 集 12-12（北京时间 21:00）；CLIFF 作品页 12-19 排的是圣诞特别篇 Special 3，下一集正片日期没公布",
+      "last_ep_date": "2026-12-12",
+      "next_expected": "2026-12-19",
       "evidence": [
         "https://novelaplay.app/series/6acb7efe61817cd5b7f8b1f6",
         "https://www.youtube.com/watch?v=K0vI582SuKw",
@@ -1161,19 +1150,21 @@
       "title_zh": "朋友以上",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP 04 2026-11-28、EP 05 12-04、EP 06 12-11（北京时间 19:46）；CLIFF 12-08 前已列第 6 集。未见官方固定档期和完结标注",
-      "last_ep_date": "2026-12-13",
-      "next_expected": "",
+      "schedule_detail": "官方 YouTube：EP 04 2026-11-28、EP 05 12-04、EP 06 12-11（北京时间 19:46）；EP 07 是 12-13 建好的首映，定在 2026-12-19 19:00（北京时间）播出，CLIFF 也标 EP 07 Releases Dec 19。未见官方固定档期和完结标注",
+      "last_ep_date": "2026-12-11",
+      "next_expected": "2026-12-19",
       "evidence": [
         "https://iframely.net/aWBKn48Z?_limit=1&app=1",
         "https://www.youtube.com/watch?v=vvJqz_OM4V0",
-        "https://www.youtube.com/watch?v=b5oTLACwOyM"
+        "https://www.youtube.com/watch?v=b5oTLACwOyM",
+        "https://www.youtube.com/watch?v=Ohijd8xfG28",
+        "https://watchcliff.com/en/work/friend-with-benefits"
       ]
     },
     {
       "id": 104,
       "title_zh": "BUDDY, BLOODY, MY BUDDY",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "",
       "last_ep_date": "",
@@ -1235,7 +1226,7 @@
     {
       "id": 109,
       "title_zh": "限时皇太子的执念",
-      "status": "连载",
+      "status": "完结",
       "schedule_type": "不定期",
       "schedule_detail": "用户表『第二季完结、10集』未获官方佐证：NovelaPlay官方页标注总22话、连载中，其中第一季13话、第二季9话；aidrama.watch记第一季完结、第二季连载中（9话、最近回2026-11-12、平均13日间隔，间隔不稳定故不推算下一集）。第二季在NovelaPlay先行、YouTube后上；YouTube S2 EP.1-3曾为2026-09-17、09-24、10-01周更，后已放缓",
       "last_ep_date": "2026-11-12",
@@ -1249,12 +1240,13 @@
     {
       "id": 110,
       "title_zh": "反抗",
-      "status": "连载",
+      "status": "完结",
       "schedule_type": "不定期",
-      "schedule_detail": "官方EP.07视频文案明示『Episodes will be released on an irregular schedule』（独立制作、不定期发布）；S1副题ALMOST THERE，最新EP.07『THE CHOICE』，未标finale。用户表6集已过时，现为7集。aifilmflix列EP.1-4日期为2026-10-26、10-31、11-06、11-14，间隔不一",
+      "schedule_detail": "第一季（ALMOST THERE）8 集已完结：EP08「THE ALMOST」2026-12-12 上线，官方简介写明 SEASON FINALE。第一季期间不定期更新，第二季未公布",
       "last_ep_date": "2026-12-12",
       "next_expected": "",
       "evidence": [
+        "https://www.youtube.com/watch?v=Nyz4qREWl20",
         "https://www.youtube.com/watch?v=twsJBU-NYMQ",
         "https://aifilmflix.com/series/defiance?ep=1"
       ]
@@ -1262,7 +1254,7 @@
     {
       "id": 111,
       "title_zh": "导火线",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "YouTube最新EP.6发布于2026-11-22（频道统计页时间戳），EP.5为2026-11-09，间隔约13天且样本不足，不作推算；未见EP.6为完结集或全剧集数的官方标注，故事另在Postype以小说连载，完结状态无法确认",
       "last_ep_date": "2026-11-22",
@@ -1354,7 +1346,7 @@
     {
       "id": 118,
       "title_zh": "代价",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "YouTube最新核到EP.9『After the Settlement…』（一般版），未标finale；用户表9-10集+特别片的总数与特别片未获官方页面佐证，是否还有EP.10及完结状态无法确认，各集确切发布日未核实",
       "last_ep_date": "",
@@ -1498,7 +1490,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "已出至Season 1 EP.12（约4天前），未见finale标注",
-      "last_ep_date": "2026-12-10",
+      "last_ep_date": "2026-12-16",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=HitDLlWFCn8"
@@ -1978,7 +1970,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "2026-12-09",
+      "last_ep_date": "2026-12-16",
       "next_expected": "",
       "evidence": [
         "https://x.com/ggggmp4/status/2130286013675377138",
@@ -2017,7 +2009,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "只发Shorts，官方说通常先发YouTube、约一小时后发X",
-      "last_ep_date": "2026-12-15",
+      "last_ep_date": "2026-12-16",
       "next_expected": "",
       "evidence": [
         "https://x.com/TooMuchTaste_BL/status/2129503772636582377",
@@ -2068,12 +2060,13 @@
       "title_zh": "Layover",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方只写 Coming soon，未公布首播日期",
-      "last_ep_date": "2026-12-12",
+      "schedule_detail": "YouTube 正片已更新至 EP3；未见官方公布固定档期。",
+      "last_ep_date": "2026-12-17",
       "next_expected": "",
       "evidence": [
         "https://x.com/QuietHoursStud/status/2129378917228126504",
-        "https://www.youtube.com/shorts/ts0xJrscqPQ"
+        "https://www.youtube.com/shorts/ts0xJrscqPQ",
+        "https://www.youtube.com/watch?v=ortT2EobicQ"
       ]
     },
     {
@@ -2095,12 +2088,13 @@
       "status": "连载",
       "schedule_type": "节奏推算",
       "schedule_detail": "EP1 11-27，EP2 起每隔 3 天一集（12-01、12-04、12-07、12-10、12-13），近三集为北京时间 21:30；官方未公布更新周期，下集为推算",
-      "last_ep_date": "2026-12-13",
+      "last_ep_date": "2026-12-17",
       "next_expected": "2026-12-16",
       "evidence": [
         "https://www.youtube.com/watch?v=YorNkIfLQxw",
         "https://www.youtube.com/watch?v=lvn-eFQRm6c",
-        "https://www.youtube.com/watch?v=3t2d8Tikifc"
+        "https://www.youtube.com/watch?v=3t2d8Tikifc",
+        "https://www.youtube.com/watch?v=amGHwHRpPYM"
       ]
     },
     {
@@ -2281,8 +2275,8 @@
       "title_zh": "爱在第一个谎言",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-15",
+      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-16",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/love-at-first-lie",
@@ -2294,8 +2288,8 @@
       "title_zh": "纯粹执念",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "制作方 CLIFF 主页写明每周更新（매주 새 에피소드 공개），没说周几。第 1 集 12-13，第 2 集 12-14（北京时间）",
-      "last_ep_date": "2026-12-14",
+      "schedule_detail": "制作方 CLIFF 主页写明每周更新（매주 새 에피소드 공개），没说周几。第 1 集 12-13，第 2 集 12-14，第 3 集 12-17（北京时间）",
+      "last_ep_date": "2026-12-17",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/pure-obsession",

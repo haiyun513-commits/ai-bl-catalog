@@ -58,12 +58,6 @@ function ratingBlock(item) {
   const box = el('section', 'rating-box');
   box.setAttribute('aria-label', '评分');
   const rows = [];
-  rows.push({
-    name: '大宝评分',
-    value: item.my_rating != null ? `${item.my_rating}` : null,
-    scale: 10,
-    extra: item.my_rating != null ? '' : '还没打分',
-  });
   (item.ratings || []).forEach(r => {
     rows.push({
       name: r.source,
