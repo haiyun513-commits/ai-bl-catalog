@@ -129,9 +129,8 @@ function cover(item, cls = 'cover') {
 
 const SOURCE_SHORT = { 'MyDramaList': 'MDL', '原表观众评分': '原表' };
 
-// The score shown on cards: 大宝's own score first, then the first public score.
+// The score shown on cards: the first public score.
 function primaryRating(item) {
-  if (item.my_rating != null) return { score: item.my_rating, scale: 10, label: '大宝' };
   const r = (item.ratings || []).find(x => x.score != null);
   if (!r) return null;
   return { score: r.score, scale: r.scale, label: SOURCE_SHORT[r.source] || r.source };
