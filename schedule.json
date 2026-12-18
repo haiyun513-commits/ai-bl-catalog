@@ -2163,12 +2163,13 @@
       "id": 181,
       "title_zh": "枕边对手",
       "status": "连载",
-      "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1 集 12-03，第 2 集 12-12；官方未公布更新周期",
+      "schedule_type": "官方公布",
+      "schedule_detail": "CLIFF 作品页：第 1 集 12-03，第 2 集 12-12；WENSI 官方频道简介写「每十日更新，EP3 更新时间 12 月 22 日晚间 7 点整」（未标时区）",
       "last_ep_date": "2026-12-12",
-      "next_expected": "",
+      "next_expected": "2026-12-22",
       "evidence": [
-        "https://watchcliff.com/zh-Hans/work/bedside-rivals"
+        "https://watchcliff.com/zh-Hans/work/bedside-rivals",
+        "https://watchcliff.com/zh-Hans/creator/wensi-9192"
       ]
     },
     {
