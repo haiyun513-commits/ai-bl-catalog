@@ -117,24 +117,16 @@
       "id": 20,
       "title_zh": "虚张声势",
       "status": "连载",
-      "schedule_type": "官方公布",
-      "schedule_detail": "每月7/17/27日更新，21:00 KST（官方YouTube EP.03说明原文：New episodes are released on the 7th, 17th, and 27th of every month，纽约时间7:00 EST/8:00 EDT）；CLIFF已出7集，下一集为官方档期",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 官方 X 2026-12-05 公告：EP.08 因审议机构内部指引变更未能如期上线，重启日期未公布；本季以 EP.08 收尾，第二季延后。原每月 7/17/27 日 21:00 KST 档期已停用；CLIFF 已出 7 集",
       "last_ep_date": "2026-12-07",
-      "next_expected": "2026-12-17",
+      "next_expected": "",
       "evidence": [
+        "https://x.com/watchcliff/status/2129117614421193176",
         "https://www.youtube.com/watch?v=cMndHRl_bc0",
         "https://watchcliff.com/en/creator/watchcliff",
         "https://blglflix.com/titles/call-my-bluff/"
-      ],
-      "rule": {
-        "type": "monthly",
-        "days": [
-          7,
-          17,
-          27
-        ],
-        "label": "每月 7/17/27 日 21:00 KST"
-      }
+      ]
     },
     {
       "id": 21,
