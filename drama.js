@@ -231,7 +231,10 @@ async function audienceSection(item, box) {
 
   function drawForm() {
     form.innerHTML = '';
+    delete form.dataset.dirty;
+    const account = window.AIBL_ACCOUNT;
     form.append(el('p', 'form-title', mine ? '我的评价（可以改）' : '我也来评'));
+    account.identity(form, !mine);
     const starRow = el('div', 'star-pick');
     starRow.setAttribute('role', 'radiogroup');
     starRow.setAttribute('aria-label', '打分');
@@ -244,7 +247,7 @@ async function audienceSection(item, box) {
       b.type = 'button';
       b.setAttribute('role', 'radio');
       b.setAttribute('aria-label', `${i} 星`);
-      b.onclick = () => { rating = rating === i ? 0 : i; paint(); };
+      b.onclick = () => { rating = rating === i ? 0 : i; form.dataset.dirty = ''; paint(); };
       starRow.append(b);
     }
     paint();
@@ -258,8 +261,8 @@ async function audienceSection(item, box) {
     ta.oninput = () => { counter.textContent = `${ta.value.length} / 140`; };
 
     const nick = document.createElement('input');
-    nick.maxLength = 20; nick.placeholder = '昵称';
-    nick.value = mine?.nickname || R.nickname();
+    nick.placeholder = '昵称';
+    account.signature(nick, mine?.nickname);
     nick.setAttribute('aria-label', '昵称');
 
     const row = el('div', 'form-row');
@@ -287,8 +290,8 @@ async function audienceSection(item, box) {
       if (!rating && !comment) { msg.textContent = '打个分，或者写一句。'; return; }
       save.disabled = true; msg.textContent = '保存中…';
       try {
-        R.setNickname(nickname);
-        mine = await R.save(id, mine, { nickname, rating, comment });
+        const name = await account.prepareName(nickname, mine?.nickname);
+        mine = await R.save(id, mine, { nickname: name, rating, comment });
         msg.textContent = '保存好了，谢谢。';
         drawForm();
         msg.textContent = '保存好了，谢谢。';
@@ -314,6 +317,7 @@ async function addToListDialog(item) {
   const ul = el('ul', 'pick-lists');
   const neu = el('button', 'btn', '新建一个片单');
   neu.type = 'button';
+  window.AIBL_ACCOUNT.identity(box, true);
   box.append(ul, neu, msg);
   const close = U.dialog(`加入片单 · ${item.title_zh}`, box);
   async function draw() {
@@ -344,7 +348,7 @@ async function addToListDialog(item) {
       f.replaceWith(neu);
       msg.textContent = `建好「${list.title}」，已经把这部加进去了。`;
       await draw();
-    });
+    }, { embedded: true });
     neu.replaceWith(f);
   };
   try { await draw(); } catch { msg.textContent = '片单加载失败，稍后再试。'; }

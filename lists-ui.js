@@ -85,11 +85,13 @@ window.LUI = (() => {
   }
   // 新建片单表单；建好后回调 onCreated({list, code})
   function newListForm(onCreated, preset = {}) {
-    const L = window.AIBL_LISTS, R = window.AIBL_RATINGS;
+    const L = window.AIBL_LISTS, account = window.AIBL_ACCOUNT;
     const f = el('form', 'sheet-form');
+    if (!preset.embedded) account.identity(f, true);
     const title = el('input'); title.maxLength = 30; title.placeholder = '片单名字，比如「入坑必看」'; title.value = preset.title || '';
     const intro = el('textarea'); intro.maxLength = 200; intro.rows = 3; intro.placeholder = '一两句介绍（可以不写）';
-    const author = el('input'); author.maxLength = 20; author.placeholder = '你的昵称'; author.value = R?.nickname?.() || '';
+    const author = el('input'); author.placeholder = '你的昵称';
+    account.signature(author);
     const pubWrap = el('label', 'check');
     const pub = el('input'); pub.type = 'checkbox'; pub.checked = preset.is_public !== false;
     pubWrap.append(pub, el('span', '', '公开，别人能看到和收藏'));
@@ -105,8 +107,8 @@ window.LUI = (() => {
       if (!author.value.trim()) { msg.textContent = '留个昵称。'; author.focus(); return; }
       go.disabled = true; msg.textContent = '正在建…';
       try {
-        R.setNickname(author.value.trim());
-        const res = await L.create({ author: author.value.trim(), title: title.value.trim(), intro: intro.value.trim(), is_public: pub.checked });
+        const name = await account.prepareName(author.value.trim());
+        const res = await L.create({ author: name, title: title.value.trim(), intro: intro.value.trim(), is_public: pub.checked });
         msg.textContent = '';
         onCreated(res);
       } catch (err) { msg.textContent = err.message; go.disabled = false; }
