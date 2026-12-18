@@ -855,12 +855,14 @@
     {
       "id": 80,
       "title_zh": "My Father's Favorite Is My Secret Lover",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-18",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/my-father-s-favorite-is-my-secret-lover"
+      ]
     },
     {
       "id": 81,
