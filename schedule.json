@@ -630,12 +630,14 @@
     {
       "id": 60,
       "title_zh": "LEON / NOEL",
-      "status": "未知",
+      "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-19",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/leon-noel"
+      ]
     },
     {
       "id": 61,
