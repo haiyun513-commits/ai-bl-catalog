@@ -43,14 +43,43 @@ window.LUI = (() => {
     const im = d && (d.wide || d.image || d.thumbnail);
     return im && !im.endsWith('placeholder.svg') ? im : null;
   }
-  // 片单卡片：一张卡里一排完整的海报，彼此分开，放不下的可以横着滑
-  function listCard(list, coverIds, dmap, extra) {
+  // 一排海报，选中的那张放大、提亮、显出剧名和字幕，别的退后。
+  // 鼠标滑过哪张选哪张；手指按住横着划也行，点没选中的先选中，点选中的才进片单。
+  function picker(covers, dmap) {
+    const row = el('div', 'picker');
+    covers.slice(0, 6).forEach(c => {
+      const d = dmap.get(c.id), it = el('div', 'pick'), src = posterSrc(d);
+      if (src) { const img = document.createElement('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.draggable = false; it.append(img); }
+      else it.classList.add('is-text');
+      const cap = el('div', 'pick-cap');
+      if (c.note) cap.append(el('p', '', c.note));
+      cap.append(el('b', '', (d && d.title_zh) || ''));
+      it.append(cap); row.append(it);
+    });
+    const all = [...row.children];
+    if (!all.length) { const e = el('div', 'pick is-text is-on'); const c = el('div', 'pick-cap'); c.append(el('b', '', '还没放剧')); e.append(c); row.append(e); return row; }
+    const choose = p => { if (p && !p.classList.contains('is-on')) all.forEach(x => x.classList.toggle('is-on', x === p)); };
+    choose(all[0]);
+    const at = x => all.find(p => { const b = p.getBoundingClientRect(); return x >= b.left && x <= b.right; });
+    // 展开时别的海报会跟着挪位，等这次展开完再认下一张，免得来回跳
+    let busy = 0, moved = false, tapped = null, startX = 0;
+    const slide = x => { const now = performance.now(); if (now < busy) return; const p = at(x); if (p && !p.classList.contains('is-on')) { choose(p); busy = now + 160; } };
+    row.addEventListener('pointerdown', e => { moved = false; startX = e.clientX; tapped = e.pointerType === 'mouse' ? null : e.target.closest('.pick'); if (tapped && tapped.classList.contains('is-on')) tapped = null; });
+    row.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse' && Math.abs(e.clientX - startX) > 8) moved = true;
+      if (e.pointerType === 'mouse' || moved) slide(e.clientX);
+    });
+    row.addEventListener('click', e => {
+      if (tapped || moved) { e.preventDefault(); if (tapped && !moved) choose(tapped); }
+      tapped = null; moved = false;
+    });
+    return row;
+  }
+
+  function listCard(list, covers, dmap, extra) {
     const a = el('a', 'list-card');
-    a.href = listUrl(list.id);
-    const row = el('div', 'card-posters');
-    row.setAttribute('aria-hidden', 'true');
-    (coverIds || []).slice(0, 6).forEach(id => row.append(miniCover(dmap.get(id))));
-    if (!row.children.length) { const e = el('div', 'mini-cover is-text'); e.append(el('span', '', '还没放剧')); row.append(e); }
+    a.href = listUrl(list.id); a.draggable = false;
+    const row = picker(covers || [], dmap);
     const body = el('div', 'list-card-body');
     body.append(el('h3', 'serif', list.title));
     if (list.intro) body.append(el('p', 'list-card-intro', list.intro));
