@@ -59,7 +59,7 @@
   }
 
   $('#new-list').onclick = () => {
-    const close = dialog('新建片单', newListForm(({ list }) => { close(); location.href = listUrl(list.id); }));
+    const close = dialog('排一张片单', newListForm(({ list }) => { close(); location.href = listUrl(list.id); }));
   };
 
   $('#claim-list').onclick = () => {
