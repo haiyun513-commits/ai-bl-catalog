@@ -686,3 +686,55 @@ input[data-signature]:read-only { color: var(--muted); }
   .essay, .essay-form { padding: 14px; }
   .essay-form .form-row input:not([type=checkbox]) { width: 100%; }
 }
+
+/* 投稿页 */
+.submissions { max-width: 1120px; }
+.submission-grid {
+  display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+  gap: 24px; align-items: start; margin-top: 24px;
+}
+.submission-card {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 16px;
+  padding: 22px; min-width: 0; overflow-wrap: anywhere;
+}
+.submission-card h2 { font-size: 21px; }
+#submit-gate { margin-top: 24px; }
+#submit-login { margin-top: 14px; }
+.submissions #mine { scroll-margin-top: 42px; }
+.submission-card .shelf-head { margin: 0; align-items: center; justify-content: space-between; }
+.submissions :is(fieldset, .field, input, select, textarea) { min-width: 0; }
+.submissions fieldset { padding: 0; margin: 0; border: 0; }
+.submissions legend { font-size: 16px; padding: 0 0 6px; }
+.submissions legend span { font-size: 14px; color: var(--dim); margin-left: 5px; }
+.submit-titles, .genre-options { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.genre-options { grid-template-columns: repeat(auto-fit, minmax(85px, 1fr)); }
+.submissions .field select { width: 100%; border-radius: 10px; font-size: 16px; }
+.submissions textarea { resize: vertical; }
+.submissions .check { gap: 6px; }
+.submissions .check input { margin: 0; flex: none; }
+.submissions summary { cursor: pointer; font-size: 16px; padding: 8px 0; }
+#intro-size { text-align: right; margin-top: -10px; }
+#submission-more { border-block: 1px solid var(--line); }
+#submission-more[open] { padding-bottom: 14px; }
+#submission-error, #intro-size.over { color: #f5b8c2; font-size: 15px; }
+#submission-error:empty, #submission-success:empty, #mine-note:empty { display: none; }
+.match-note { background: var(--soon-soft); border-radius: 10px; padding: 12px; font-size: 15px; }
+#matches { max-height: 160px; overflow: auto; margin-bottom: 10px; }
+#submission-list { list-style: none; padding: 0; margin: 8px 0; }
+#submission-list li { border-top: 1px solid var(--line); padding: 14px 0; }
+#submission-list li p { font-size: 14px; margin-top: 6px; }
+.submission-state { font-size: 14px; color: var(--soon); margin-right: 10px; }
+.submission-state.accepted { color: #9bdaca; }
+.submission-state.rejected { color: #f5b8c2; }
+#submission-success { margin: 14px 0; color: var(--text); padding: 10px; background: var(--surface-2); border-radius: 10px; }
+.submission-card button:disabled { opacity: .6; cursor: default; }
+@media (max-width: 820px) {
+  .submission-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .submission-card { padding: 16px; }
+  .submissions #mine { scroll-margin-top: 60px; }
+}
+@media (max-width: 580px) {
+  .submit-titles { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (min-width: 821px) { .jump-mine { display: none; } }
