@@ -1,5 +1,5 @@
 'use strict';
-// 片单页面共用的小工具：建元素、读剧集数据、片单卡片（四张海报叠起来的封面）、弹窗。
+// 片单页面共用的小工具：建元素、读剧集数据、片单卡片（海报切成长条的封面）、弹窗。
 window.LUI = (() => {
   function el(tag, cls, text) {
     const e = document.createElement(tag);
@@ -38,25 +38,35 @@ window.LUI = (() => {
     const d = new Date(iso);
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   }
-  // 片单卡片：左边四张海报错开叠着，右边标题、作者、几部、几人收藏
+  // 大画面用的图：有官方横版大图用横版，没有就用海报
+  function wideSrc(d) {
+    const im = d && (d.wide || d.image || d.thumbnail);
+    return im && !im.endsWith('placeholder.svg') ? im : null;
+  }
+  // 片单卡片：海报切成长条排一排，第一条最宽，鼠标放上去哪条展开哪条
   function listCard(list, coverIds, dmap, extra) {
     const a = el('a', 'list-card');
     a.href = listUrl(list.id);
-    const stack = el('div', 'poster-stack');
-    const ids = coverIds || [];
-    for (let i = 0; i < 4; i++) {
-      const c = ids[i] != null ? miniCover(dmap.get(ids[i])) : el('div', 'mini-cover is-empty');
-      c.style.zIndex = String(4 - i);
-      stack.append(c);
-    }
+    const fan = el('div', 'fan');
+    fan.setAttribute('aria-hidden', 'true');
+    (coverIds || []).slice(0, 6).forEach((id, i) => {
+      const d = dmap.get(id), strip = el('i');
+      const wide = i === 0 && d && (d.wide || /-yt\.jpg$/.test(d.image || '')) ? wideSrc(d) : null;
+      const src = wide || posterSrc(d);
+      if (wide) strip.className = 'is-wide';
+      if (src) strip.style.backgroundImage = `url("${src}")`;
+      else { strip.className = 'is-text'; strip.append(el('b', '', (d && d.title_zh) || '')); }
+      fan.append(strip);
+    });
+    if (!fan.children.length) { const e = el('i', 'is-text'); e.append(el('b', '', '还没放剧')); fan.append(e); }
     const body = el('div', 'list-card-body');
-    body.append(el('h3', '', list.title));
+    body.append(el('h3', 'serif', list.title));
     if (list.intro) body.append(el('p', 'list-card-intro', list.intro));
     const meta = [list.author ? `${list.author} 整理` : null, `${list.item_count || 0} 部`,
       list.saves ? `${list.saves} 人收藏` : null, list.is_public === false ? '私密' : null].filter(Boolean).join(' · ');
     body.append(el('p', 'list-card-meta', meta));
     if (extra) body.append(extra);
-    a.append(stack, body);
+    a.append(fan, body);
     return a;
   }
   // 简单弹窗：传进表单内容，返回关闭函数
@@ -88,7 +98,7 @@ window.LUI = (() => {
     const L = window.AIBL_LISTS, account = window.AIBL_ACCOUNT;
     const f = el('form', 'sheet-form');
     if (!preset.embedded) account.identity(f, true);
-    const title = el('input'); title.maxLength = 30; title.placeholder = '片单名字，比如「入坑必看」'; title.value = preset.title || '';
+    const title = el('input'); title.maxLength = 30; title.placeholder = '片单名字，比如「下雪天窝在被子里看」'; title.value = preset.title || '';
     const intro = el('textarea'); intro.maxLength = 200; intro.rows = 3; intro.placeholder = '一两句介绍（可以不写）';
     const author = el('input'); author.placeholder = '你的昵称';
     account.signature(author);
@@ -116,5 +126,5 @@ window.LUI = (() => {
     setTimeout(() => title.focus(), 50);
     return f;
   }
-  return { newListForm, el, dramas, dramaUrl, listUrl, posterSrc, miniCover, shortDate, listCard, dialog, copy };
+  return { newListForm, el, dramas, dramaUrl, listUrl, posterSrc, wideSrc, miniCover, shortDate, listCard, dialog, copy };
 })();

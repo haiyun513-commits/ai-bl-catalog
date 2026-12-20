@@ -1,11 +1,11 @@
 'use strict';
 // 单个片单：谁都能看（公开的）、收藏、分享、举报；作者能改名字简介、加剧、排顺序、写推荐语、看编辑码、删除。
 (async () => {
-  const { el, dramas, dramaUrl, listUrl, miniCover, shortDate, dialog, copy } = window.LUI;
+  const { el, dramas, dramaUrl, listUrl, posterSrc, wideSrc, miniCover, shortDate, dialog, copy } = window.LUI;
   const L = window.AIBL_LISTS;
   const root = document.querySelector('#list-root');
   const id = new URLSearchParams(location.search).get('id');
-  const fail = t => { root.innerHTML = ''; root.append(el('p', 'message', t)); };
+  const fail = t => { root.innerHTML = ''; root.append(el('p', 'wrap message', t)); };
   if (!L || !L.enabled) return fail('片单功能暂时连不上，稍后刷新。');
   if (!id) return fail('没有指定片单。');
 
@@ -22,34 +22,64 @@
     return true;
   }
 
+  // 「···」菜单：不常用的、危险的都收在这里
+  function moreMenu(entries) {
+    const d = el('details', 'more');
+    const sum = el('summary', '', '···'); sum.setAttribute('aria-label', '更多操作');
+    const ul = el('ul');
+    entries.forEach(([label, fn, cls]) => {
+      const li = el('li'), b = el('button', cls || '', label);
+      b.type = 'button';
+      b.onclick = () => { d.open = false; fn(b); };
+      li.append(b); ul.append(li);
+    });
+    d.append(sum, ul);
+    document.addEventListener('click', e => { if (!d.contains(e.target)) d.open = false; });
+    d.addEventListener('keydown', e => { if (e.key === 'Escape') { d.open = false; sum.focus(); } });
+    return d;
+  }
+
+  const metaText = () => [`${list.author} 整理`, `${items.length} 部`, list.saves ? `${list.saves} 人收藏` : null,
+    `更新于 ${shortDate(list.updated_at)}`].filter(Boolean).join(' · ');
+
+  // 顶上的大图用片单里第一部有图的剧；加剧、换顺序以后跟着变
+  let metaEl, artEl;
+  function paintHead() {
+    metaEl.textContent = metaText();
+    const src = items.map(it => wideSrc(dmap.get(it.drama_id))).find(Boolean) || '';
+    if (artEl.dataset.src === src) return;
+    artEl.dataset.src = src;
+    artEl.innerHTML = '';
+    if (src) { const img = el('img'); img.src = src; img.alt = ''; artEl.append(img); }
+  }
+
   function header() {
-    const h = el('section', 'list-head');
-    if (!list.is_public) h.append(el('span', 'badge badge-muted', '私密，只有你看得到'));
-    h.append(el('h1', 'page-h1', list.title));
-    if (list.intro) h.append(el('p', 'list-intro', list.intro));
-    h.append(el('p', 'page-sub', [`${list.author} 整理`, `${items.length} 部`, list.saves ? `${list.saves} 人收藏` : null,
-      `更新于 ${shortDate(list.updated_at)}`].filter(Boolean).join(' · ')));
-    window.AIBL_ACCOUNT.identity(h);
+    const h = el('section', 'list-hero');
+    artEl = el('div', 'list-hero-art');
+    const box = el('div', 'wrap list-hero-in');
+    if (!list.is_public) box.append(el('span', 'badge badge-muted', '私密，只有你看得到'));
+    box.append(el('h1', 'serif', list.title));
+    if (list.intro) box.append(el('p', 'list-intro', list.intro));
+    metaEl = el('p', 'list-hero-meta');
+    box.append(metaEl);
     const acts = el('div', 'list-actions');
-    const msg = el('span', 'form-msg');
-    const share = el('button', 'btn btn-main', '复制分享链接');
+    const msg = el('span', 'form-msg'); msg.setAttribute('role', 'status');
+    const share = el('button', 'btn', '分享');
     share.type = 'button';
     share.onclick = async () => {
       const url = new URL(listUrl(list.id), location.href).href;
       msg.textContent = (await copy(`${list.title}｜${list.author} 整理的 AI BL 片单 ${url}`)) ? '链接复制好了，去粘贴给朋友吧。' : url;
     };
-    if (list.is_public) acts.append(share);
     if (mine) {
-      const edit = el('button', 'btn', '改名字和简介'); edit.type = 'button'; edit.onclick = editInfo;
-      const code = el('button', 'btn', '编辑码'); code.type = 'button'; code.onclick = showCode;
-      const del = el('button', 'btn btn-danger', '删除片单'); del.type = 'button';
-      del.onclick = async () => {
+      const add = el('button', 'btn btn-main', '加一部剧'); add.type = 'button'; add.onclick = openAdder;
+      acts.append(add);
+      if (list.is_public) acts.append(share);
+      acts.append(moreMenu([['改名字和简介', editInfo], ['看编辑码', showCode], ['删除片单', async () => {
         if (!confirm(`删除片单「${list.title}」？里面的剧不会受影响，但这个片单和收藏它的记录都会没了。`)) return;
         try { await L.remove(list.id); location.href = 'lists.html'; } catch (e) { msg.textContent = e.message; }
-      };
-      acts.append(edit, code, del);
+      }, 'danger']]));
     } else if (list.is_public) {
-      const save = el('button', 'btn', '收藏片单'); save.type = 'button';
+      const save = el('button', 'btn btn-main', '收藏片单'); save.type = 'button';
       const paint = on => { save.textContent = on ? '已收藏' : '收藏片单'; save.setAttribute('aria-pressed', String(on)); };
       L.isSaved(list.id).then(paint).catch(() => {});
       save.onclick = async () => {
@@ -59,16 +89,15 @@
         catch (e) { msg.textContent = e.message; }
         finally { save.disabled = false; }
       };
-      const rep = el('button', 'review-report', '举报'); rep.type = 'button';
-      rep.onclick = async () => {
+      acts.append(save, share, moreMenu([['举报', async b => {
         if (!confirm('举报这个片单？满 3 人举报会自动隐藏。')) return;
-        rep.disabled = true;
-        try { await L.report(list.id); rep.textContent = '已举报'; } catch (e) { rep.textContent = e.message; rep.disabled = false; }
-      };
-      acts.append(save, rep);
+        try { await L.report(list.id); b.disabled = true; b.textContent = '已举报'; msg.textContent = '收到了，谢谢。'; } catch (e) { msg.textContent = e.message; }
+      }]]));
     }
     acts.append(msg);
-    h.append(acts);
+    box.append(acts);
+    h.append(artEl, box);
+    paintHead();
     return h;
   }
 
@@ -130,67 +159,128 @@
     items = arr;
   }
 
-  function itemRow(it, i) {
-    const d = dmap.get(it.drama_id);
-    const li = el('li', 'list-item');
-    li.append(el('span', 'list-no', String(i + 1)));
-    const pa = el('a', 'list-poster'); pa.href = dramaUrl(it.drama_id); pa.append(miniCover(d));
-    li.append(pa);
-    const body = el('div', 'list-item-body');
-    const t = el('a', 'list-item-title', (d && d.title_zh) || `#${it.drama_id}`); t.href = dramaUrl(it.drama_id);
-    body.append(t);
-    if (d) body.append(el('p', 'list-item-meta', [d.title_en && d.title_en !== d.title_zh ? d.title_en : null,
-      d.region && d.region !== '待查' ? d.region : null, statusLabel(d.status)].filter(Boolean).join(' · ')));
-    if (it.note) body.append(el('p', 'list-item-note', it.note));
-    if (mine) {
-      const tools = el('div', 'list-tools');
-      const btn = (label, fn, dis) => { const b = el('button', 'pill-btn', label); b.type = 'button'; b.disabled = Boolean(dis); b.onclick = fn; tools.append(b); };
-      btn('上移', async () => { await reorder(i, i - 1); drawItems(); }, i === 0);
-      btn('下移', async () => { await reorder(i, i + 1); drawItems(); }, i === items.length - 1);
-      btn(it.note ? '改推荐语' : '写推荐语', () => {
-        const f = el('form', 'sheet-form');
-        const ta = el('textarea'); ta.maxLength = 100; ta.rows = 3; ta.value = it.note || ''; ta.placeholder = '为什么推荐这部（100 字以内）';
-        const msg = el('p', 'form-msg');
-        const go = el('button', 'btn btn-main', '保存'); go.type = 'submit';
-        f.append(ta, go, msg);
-        const close = dialog(`推荐语 · ${(d && d.title_zh) || ''}`, f);
-        f.onsubmit = async e => {
-          e.preventDefault();
-          try { await L.updateItem(list.id, it.drama_id, { note: ta.value.trim() || null }); it.note = ta.value.trim() || null; close(); drawItems(); }
-          catch (err) { msg.textContent = err.message; }
-        };
-      });
-      btn('移出片单', async () => {
-        if (!confirm(`把「${(d && d.title_zh) || ''}」移出片单？`)) return;
-        await L.removeItem(list.id, it.drama_id);
-        items.splice(i, 1);
-        drawItems();
-      });
-      body.append(tools);
+  // 一格电影画面：上下黑边，推荐语当字幕压在下面的黑边上
+  function still(it, d) {
+    const box = el('div', 'still');
+    const a = el('a', 'still-pic'); a.href = dramaUrl(it.drama_id);
+    a.setAttribute('aria-label', (d && d.title_zh) || '看这部剧');
+    const src = wideSrc(d);
+    if (src) {
+      const img = el('img'); img.alt = ''; img.loading = 'lazy';
+      img.onload = () => box.classList.toggle('is-tall', img.naturalHeight > img.naturalWidth);
+      img.src = src; a.append(img);
+    } else a.append(el('b', 'serif', (d && d.title_zh) || ''));
+    box.append(a);
+    if (it.note) box.append(el('p', 'still-sub', it.note));
+    else if (mine) {
+      const b = el('button', 'still-ask', '给它配一句字幕'); b.type = 'button'; b.onclick = () => writeNote(it, d);
+      const p = el('div', 'still-sub'); p.append(b); box.append(p);
+    } else box.append(el('div', 'still-edge'));
+    return box;
+  }
+
+  function writeNote(it, d) {
+    const f = el('form', 'sheet-form');
+    const ta = el('textarea'); ta.maxLength = 100; ta.rows = 2; ta.value = it.note || ''; ta.placeholder = '像电影里的一句台词';
+    ta.setAttribute('aria-label', '字幕');
+    const msg = el('p', 'form-msg');
+    const go = el('button', 'btn btn-main', '保存'); go.type = 'submit';
+    f.append(el('p', 'sheet-note', '写一句你想说的，会像字幕一样压在画面底下。20 个字上下最好看，最多 100 字。'), ta, go, msg);
+    const close = dialog(`给《${(d && d.title_zh) || ''}》配一句字幕`, f);
+    f.onsubmit = async e => {
+      e.preventDefault();
+      const note = ta.value.replace(/\s+/g, ' ').trim() || null;
+      go.disabled = true;
+      try { await L.updateItem(list.id, it.drama_id, { note }); it.note = note; close(); drawItems(); }
+      catch (err) { msg.textContent = err.message; go.disabled = false; }
+    };
+    setTimeout(() => ta.focus(), 50);
+  }
+
+  function tools(it, i, d) {
+    const box = el('div', 'list-tools');
+    const btn = (label, fn, dis) => { const b = el('button', 'pill-btn', label); b.type = 'button'; b.disabled = Boolean(dis); b.onclick = () => fn(b); box.append(b); };
+    const move = to => async b => {
+      b.disabled = true;
+      try { await reorder(i, to); } catch { await reload(); }
+      drawItems();
+    };
+    btn('上移', move(i - 1), i === 0);
+    btn('下移', move(i + 1), i === items.length - 1);
+    if (it.note) btn('改字幕', () => writeNote(it, d));
+    btn('移出', async b => {
+      if (!confirm(`把「${(d && d.title_zh) || ''}」移出片单？`)) return;
+      b.disabled = true;
+      try { await L.removeItem(list.id, it.drama_id); items = items.filter(x => x !== it); } catch { await reload(); }
+      drawItems();
+    });
+    return box;
+  }
+  async function reload() { try { items = await L.items(list.id); } catch {} }
+
+  function reelRow(it, i) {
+    const d = dmap.get(it.drama_id), li = el('li');
+    const cap = el('div', 'still-cap');
+    cap.append(el('span', 'still-no', String(i + 1)));
+    const h = el('h2', 'serif'), a = el('a', '', (d && d.title_zh) || `#${it.drama_id}`);
+    a.href = dramaUrl(it.drama_id); h.append(a); cap.append(h);
+    if (d) {
+      if (d.title_en && d.title_en !== d.title_zh) cap.append(el('p', '', d.title_en));
+      cap.append(el('p', '', [d.region && d.region !== '待查' ? d.region : null, statusLabel(d.status), (d.genres || []).slice(0, 2).join('、')].filter(Boolean).join(' · ')));
     }
-    li.append(body);
+    if (mine) cap.append(tools(it, i, d));
+    li.append(still(it, d), cap);
     return li;
   }
 
-  let ol;
-  function drawItems() {
-    ol.innerHTML = '';
-    items.forEach((it, i) => ol.append(itemRow(it, i)));
-    if (!items.length) ol.append(el('li', 'message', mine ? '还是空的。用上面的搜索框加剧，或者去剧集详情页点「加入片单」。' : '这个片单还是空的。'));
+  function wallCell(it) {
+    const d = dmap.get(it.drama_id), li = el('li'), a = el('a');
+    a.href = dramaUrl(it.drama_id);
+    a.append(miniCover(d), el('b', '', (d && d.title_zh) || `#${it.drama_id}`));
+    if (it.note) a.append(el('span', '', it.note));
+    li.append(a);
+    return li;
   }
 
-  // 作者专用：搜剧名直接加进来
-  function adder() {
-    const box = el('section', 'list-adder');
-    const input = el('input'); input.type = 'search'; input.placeholder = '搜剧名，加进这个片单';
+  // 两种看法：一部一部看 / 海报墙，记住上次选的
+  const VIEW = 'aibl-list-view-v1';
+  let view = 'reel';
+  try { if (localStorage.getItem(VIEW) === 'wall') view = 'wall'; } catch {}
+  let body, views;
+  function drawItems() {
+    paintHead();
+    views.hidden = !items.length;
+    [...views.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+    body.innerHTML = '';
+    if (!items.length) { body.append(el('p', 'message', mine ? '还是空的。点「加一部剧」，从你最想安利的那部开始。' : '这个片单还是空的。')); return; }
+    const ol = el('ol', view === 'wall' ? 'list-wall' : 'reel');
+    items.forEach((it, i) => ol.append(view === 'wall' ? wallCell(it) : reelRow(it, i)));
+    body.append(ol);
+  }
+  function viewSwitch() {
+    views = el('div', 'list-views');
+    [['reel', '一部一部看'], ['wall', '海报墙']].forEach(([k, t]) => {
+      const b = el('button', '', t); b.type = 'button'; b.dataset.view = k;
+      b.onclick = () => { view = k; try { localStorage.setItem(VIEW, k); } catch {} drawItems(); };
+      views.append(b);
+    });
+    return views;
+  }
+
+  // 作者专用：搜剧名直接加进来，可以连着加
+  function openAdder() {
+    const box = el('div', 'sheet-form list-adder');
+    const input = el('input'); input.type = 'search'; input.placeholder = '搜剧名'; input.setAttribute('aria-label', '搜剧名');
     const res = el('ul', 'adder-results');
-    const msg = el('p', 'form-msg');
-    input.oninput = () => {
+    const msg = el('p', 'form-msg'); msg.setAttribute('role', 'status');
+    const draw = () => {
       const q = input.value.trim().toLowerCase();
       res.innerHTML = '';
       if (!q) return;
       const have = new Set(items.map(x => x.drama_id));
-      [...dmap.values()].filter(d => [d.title_zh, d.title_en, d.title_orig].join(' ').toLowerCase().includes(q)).slice(0, 8).forEach(d => {
+      const hit = [...dmap.values()].filter(d => [d.title_zh, d.title_en, d.title_orig].join(' ').toLowerCase().includes(q)).slice(0, 8);
+      if (!hit.length) res.append(el('li', 'sheet-note', '没搜到这部。'));
+      hit.forEach(d => {
         const li = el('li');
         const b = el('button', 'adder-pick'); b.type = 'button';
         b.append(miniCover(d), el('span', '', d.title_zh));
@@ -200,23 +290,26 @@
           try {
             await L.addItem(list.id, d.id);
             items = await L.items(list.id);
-            drawItems(); input.value = ''; res.innerHTML = ''; msg.textContent = `加好了：${d.title_zh}`;
+            drawItems(); input.value = ''; draw(); input.focus(); msg.textContent = `加好了：${d.title_zh}。可以接着搜下一部。`;
           } catch (e) { msg.textContent = e.message; b.disabled = false; }
         };
         li.append(b); res.append(li);
       });
     };
-    box.append(input, res, msg);
-    return box;
+    input.oninput = draw;
+    box.append(input, msg, res);
+    dialog('加一部剧', box);
+    setTimeout(() => input.focus(), 50);
   }
 
   async function render() {
     if (!(await load())) return fail('找不到这个片单。它可能是私密的、被隐藏了，或者已经删除。');
     root.innerHTML = '';
     root.append(header());
-    if (mine) root.append(adder());
-    ol = el('ol', 'list-items');
-    root.append(ol);
+    const wrap = el('div', 'wrap');
+    body = el('div');
+    wrap.append(viewSwitch(), body);
+    root.append(wrap);
     drawItems();
   }
 
