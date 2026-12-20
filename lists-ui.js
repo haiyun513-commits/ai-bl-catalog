@@ -1,5 +1,5 @@
 'use strict';
-// 片单页面共用的小工具：建元素、读剧集数据、片单卡片（海报切成长条的封面）、弹窗。
+// 片单页面共用的小工具：建元素、读剧集数据、片单卡片、弹窗。
 window.LUI = (() => {
   function el(tag, cls, text) {
     const e = document.createElement(tag);
@@ -43,22 +43,14 @@ window.LUI = (() => {
     const im = d && (d.wide || d.image || d.thumbnail);
     return im && !im.endsWith('placeholder.svg') ? im : null;
   }
-  // 片单卡片：海报切成长条排一排，第一条最宽，鼠标放上去哪条展开哪条
+  // 片单卡片：一张卡里一排完整的海报，彼此分开，放不下的可以横着滑
   function listCard(list, coverIds, dmap, extra) {
     const a = el('a', 'list-card');
     a.href = listUrl(list.id);
-    const fan = el('div', 'fan');
-    fan.setAttribute('aria-hidden', 'true');
-    (coverIds || []).slice(0, 6).forEach((id, i) => {
-      const d = dmap.get(id), strip = el('i');
-      const wide = i === 0 && d && (d.wide || /-yt\.jpg$/.test(d.image || '')) ? wideSrc(d) : null;
-      const src = wide || posterSrc(d);
-      if (wide) strip.className = 'is-wide';
-      if (src) strip.style.backgroundImage = `url("${src}")`;
-      else { strip.className = 'is-text'; strip.append(el('b', '', (d && d.title_zh) || '')); }
-      fan.append(strip);
-    });
-    if (!fan.children.length) { const e = el('i', 'is-text'); e.append(el('b', '', '还没放剧')); fan.append(e); }
+    const row = el('div', 'card-posters');
+    row.setAttribute('aria-hidden', 'true');
+    (coverIds || []).slice(0, 6).forEach(id => row.append(miniCover(dmap.get(id))));
+    if (!row.children.length) { const e = el('div', 'mini-cover is-text'); e.append(el('span', '', '还没放剧')); row.append(e); }
     const body = el('div', 'list-card-body');
     body.append(el('h3', 'serif', list.title));
     if (list.intro) body.append(el('p', 'list-card-intro', list.intro));
@@ -66,7 +58,7 @@ window.LUI = (() => {
       list.saves ? `${list.saves} 人收藏` : null, list.is_public === false ? '私密' : null].filter(Boolean).join(' · ');
     body.append(el('p', 'list-card-meta', meta));
     if (extra) body.append(extra);
-    a.append(fan, body);
+    a.append(row, body);
     return a;
   }
   // 简单弹窗：传进表单内容，返回关闭函数

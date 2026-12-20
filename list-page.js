@@ -194,7 +194,7 @@
       e.preventDefault();
       const note = ta.value.replace(/\s+/g, ' ').trim() || null;
       go.disabled = true;
-      try { await L.updateItem(list.id, it.drama_id, { note }); it.note = note; close(); drawItems(); }
+      try { await L.updateItem(list.id, it.drama_id, { note }); it.note = note; close(); drawItems(items.indexOf(it)); }
       catch (err) { msg.textContent = err.message; go.disabled = false; }
     };
     setTimeout(() => ta.focus(), 50);
@@ -206,16 +206,16 @@
     const move = to => async b => {
       b.disabled = true;
       try { await reorder(i, to); } catch { await reload(); }
-      drawItems();
+      drawItems(Math.max(0, items.findIndex(x => x.drama_id === it.drama_id)));
     };
-    btn('上移', move(i - 1), i === 0);
-    btn('下移', move(i + 1), i === items.length - 1);
+    btn('往前挪', move(i - 1), i === 0);
+    btn('往后挪', move(i + 1), i === items.length - 1);
     if (it.note) btn('改字幕', () => writeNote(it, d));
     btn('移出', async b => {
       if (!confirm(`把「${(d && d.title_zh) || ''}」移出片单？`)) return;
       b.disabled = true;
       try { await L.removeItem(list.id, it.drama_id); items = items.filter(x => x !== it); } catch { await reload(); }
-      drawItems();
+      drawItems(Math.min(i, items.length - 1));
     });
     return box;
   }
@@ -224,7 +224,6 @@
   function reelRow(it, i) {
     const d = dmap.get(it.drama_id), li = el('li');
     const cap = el('div', 'still-cap');
-    cap.append(el('span', 'still-no', String(i + 1)));
     const h = el('h2', 'serif'), a = el('a', '', (d && d.title_zh) || `#${it.drama_id}`);
     a.href = dramaUrl(it.drama_id); h.append(a); cap.append(h);
     if (d) {
@@ -232,6 +231,7 @@
       cap.append(el('p', '', [d.region && d.region !== '待查' ? d.region : null, statusLabel(d.status), (d.genres || []).slice(0, 2).join('、')].filter(Boolean).join(' · ')));
     }
     if (mine) cap.append(tools(it, i, d));
+    li.className = 'reel-card';
     li.append(still(it, d), cap);
     return li;
   }
@@ -250,19 +250,64 @@
   let view = 'reel';
   try { if (localStorage.getItem(VIEW) === 'wall') view = 'wall'; } catch {}
   let body, views;
-  function drawItems() {
+  function drawItems(at = 0) {
     paintHead();
     views.hidden = !items.length;
     [...views.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
     body.innerHTML = '';
     if (!items.length) { body.append(el('p', 'message', mine ? '还是空的。点「加一部剧」，从你最想安利的那部开始。' : '这个片单还是空的。')); return; }
-    const ol = el('ol', view === 'wall' ? 'list-wall' : 'reel');
-    items.forEach((it, i) => ol.append(view === 'wall' ? wallCell(it) : reelRow(it, i)));
-    body.append(ol);
+    if (view === 'wall') {
+      const ol = el('ol', 'list-wall');
+      items.forEach(it => ol.append(wallCell(it)));
+      body.append(ol);
+      return;
+    }
+    body.append(carousel(at));
+  }
+
+  // 一部剧一张卡，左右滑；电脑上有箭头，也能按键盘左右键
+  let current = 0;
+  function carousel(at) {
+    const box = el('section', 'reel-box');
+    box.setAttribute('aria-label', '片单里的剧，左右滑动');
+    const ol = el('ol', 'reel'); ol.tabIndex = 0;
+    items.forEach((it, i) => ol.append(reelRow(it, i)));
+    const cards = [...ol.children];
+    const bar = el('div', 'reel-bar');
+    const prev = el('button', 'reel-arrow', '←'), next = el('button', 'reel-arrow', '→'), count = el('span', 'reel-count');
+    prev.type = next.type = 'button';
+    prev.setAttribute('aria-label', '上一部'); next.setAttribute('aria-label', '下一部');
+    const left = i => cards[i].offsetLeft - cards[0].offsetLeft;
+    const go = (i, smooth = true) => ol.scrollTo({ left: left(Math.max(0, Math.min(i, cards.length - 1))), behavior: smooth ? 'smooth' : 'instant' });
+    const mark = () => {
+      const end = ol.scrollLeft >= ol.scrollWidth - ol.clientWidth - 4;
+      let best = 0;
+      cards.forEach((c, i) => { if (Math.abs(left(i) - ol.scrollLeft) < Math.abs(left(best) - ol.scrollLeft)) best = i; });
+      current = end && ol.scrollLeft > 0 ? cards.length - 1 : best;
+      cards.forEach((c, i) => c.classList.toggle('is-on', i === current));
+      count.textContent = `${current + 1} / ${cards.length}`;
+      prev.disabled = current === 0; next.disabled = current === cards.length - 1;
+    };
+    prev.onclick = () => go(current - 1);
+    next.onclick = () => go(current + 1);
+    ol.onkeydown = e => {
+      if (e.target !== ol || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
+      e.preventDefault(); go(current + (e.key === 'ArrowRight' ? 1 : -1));
+    };
+    // 露出半张的卡，点一下先滑过去，不直接跳走
+    cards.forEach((c, i) => c.addEventListener('click', e => {
+      if (i !== current && e.target.closest('a')) { e.preventDefault(); go(i); }
+    }));
+    let tick = 0;
+    ol.onscroll = () => { cancelAnimationFrame(tick); tick = requestAnimationFrame(mark); };
+    bar.append(prev, count, next);
+    box.append(ol, bar);
+    requestAnimationFrame(() => { if (at) go(at, false); mark(); });
+    return box;
   }
   function viewSwitch() {
     views = el('div', 'list-views');
-    [['reel', '一部一部看'], ['wall', '海报墙']].forEach(([k, t]) => {
+    [['reel', '一张一张滑'], ['wall', '海报墙']].forEach(([k, t]) => {
       const b = el('button', '', t); b.type = 'button'; b.dataset.view = k;
       b.onclick = () => { view = k; try { localStorage.setItem(VIEW, k); } catch {} drawItems(); };
       views.append(b);
@@ -293,7 +338,7 @@
           try {
             await L.addItem(list.id, d.id);
             items = await L.items(list.id);
-            drawItems(); input.value = ''; draw(); input.focus(); msg.textContent = `加好了：${d.title_zh}。可以接着搜下一部。`;
+            drawItems(items.length - 1); input.value = ''; draw(); input.focus(); msg.textContent = `加好了：${d.title_zh}。可以接着搜下一部。`;
           } catch (e) { msg.textContent = e.message; b.disabled = false; }
         };
         li.append(b); res.append(li);
