@@ -55,9 +55,9 @@
     // 一次拿多个片单的前几部，用来拼封面
     async covers(ids) {
       if (!ids.length) return new Map();
-      const rows = (await R.rest(`list_items?select=list_id,drama_id,pos,note&list_id=in.(${ids.join(',')})&order=pos.asc,added_at.asc`)) || [];
+      const rows = (await R.rest(`list_items?select=list_id,drama_id,pos&list_id=in.(${ids.join(',')})&order=pos.asc,added_at.asc`)) || [];
       const m = new Map();
-      rows.forEach(r => { if (!m.has(r.list_id)) m.set(r.list_id, []); if (m.get(r.list_id).length < 6) m.get(r.list_id).push({ id: r.drama_id, note: r.note }); });
+      rows.forEach(r => { if (!m.has(r.list_id)) m.set(r.list_id, []); if (m.get(r.list_id).length < 6) m.get(r.list_id).push(r.drama_id); });
       return m;
     },
     async create({ author, title, intro, is_public = true }) {

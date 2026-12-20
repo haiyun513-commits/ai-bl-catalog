@@ -539,12 +539,15 @@ a.rating-source { border-bottom: 0; }
 .pick.is-on img { filter: none; }
 .pick.is-text { background: linear-gradient(165deg, #2c2538, #17141d); }
 .pick-cap {
-  position: absolute; inset: auto 0 0; padding: 60px 14px 14px; text-align: center; color: #fff; opacity: 0;
-  background: linear-gradient(transparent, rgba(0, 0, 0, .55) 45%, rgba(0, 0, 0, .88));
+  position: absolute; inset: auto 0 0; padding: 70px 14px 20px; text-align: center; color: #fff; opacity: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .6) 45%, rgba(0, 0, 0, .9));
 }
 .pick.is-on .pick-cap { opacity: 1; transition: opacity .3s .22s; }
-.pick-cap p { font-size: 16px; line-height: 1.5; text-wrap: balance; overflow-wrap: anywhere; }
-.pick-cap b { display: block; margin-top: 4px; font-size: 14px; color: #cfc7d9; font-weight: 500; }
+.pick-cap b {
+  display: block; font: 400 28px/1.3 "AB Title Kai", "LXGW WenKai", "Kaiti SC", STKaiti, KaiTi, serif; letter-spacing: .04em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, .9); text-wrap: balance; overflow-wrap: anywhere;
+}
+.pick-cap b.is-long { font-size: 21px; letter-spacing: 0; margin-inline: -7px; }
 .list-card-body { min-width: 0; }
 .list-card h3 { font-size: 27px; line-height: 1.35; margin-top: 20px; }
 .list-card-intro { color: #cfc7d9; font-size: 16px; margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -553,7 +556,8 @@ a.rating-source { border-bottom: 0; }
 @media (min-width: 761px) {
   .is-plaza .list-card:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 40px; align-items: end; }
   .is-plaza .list-card:first-child .picker { --h: clamp(330px, 36vw, 440px); }
-  .is-plaza .list-card:first-child .pick-cap p { font-size: 20px; }
+  .is-plaza .list-card:first-child .pick-cap b { font-size: 36px; }
+  .is-plaza .list-card:first-child .pick-cap b.is-long { font-size: 28px; }
   .is-plaza .list-card:first-child h3 { font-size: clamp(28px, 3.4vw, 42px); margin: 0 0 10px; }
   .is-plaza .list-card:last-child:nth-child(even) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 40px; align-items: end; }
   .is-plaza .list-card:last-child:nth-child(even) .picker { order: 2; --h: clamp(300px, 31vw, 380px); }
@@ -564,7 +568,7 @@ a.rating-source { border-bottom: 0; }
 .list-row .list-card { flex: 0 0 420px; scroll-snap-align: start; }
 .list-row .picker { --h: 230px; gap: 8px; }
 .list-row .list-card h3 { font-size: 21px; margin-top: 14px; }
-.list-row .pick-cap p { font-size: 14px; } .list-row .pick-cap b { font-size: 13px; }
+.list-row .pick-cap b { font-size: 22px; } .list-row .pick-cap b.is-long { font-size: 18px; }
 @media (prefers-reduced-motion: reduce) { .pick, .pick img, .pick.is-on .pick-cap { transition: none; } }
 
 .mini-cover { aspect-ratio: 2 / 3; border-radius: 6px; overflow: hidden; background: var(--surface-2); }
@@ -681,7 +685,7 @@ dialog.sheet::backdrop { background: rgba(0, 0, 0, .6); }
 
 @media (max-width: 760px) {
   .list-grid { grid-template-columns: minmax(0, 1fr); gap: 46px; }
-  .picker { --h: 74vw; gap: 7px; } .pick { border-radius: 10px; } .pick-cap { padding-inline: 10px; }
+  .picker { --h: 74vw; gap: 7px; } .pick { border-radius: 10px; } .pick-cap { padding-inline: 8px; } .pick-cap b { font-size: 23px; } .pick-cap b.is-long { font-size: 18px; }
   .list-row .list-card { flex-basis: 320px; } .list-row .picker { --h: 220px; }
   .lists-actions { flex-direction: row; }
   .list-hero { min-height: 0; }
