@@ -43,17 +43,17 @@ window.LUI = (() => {
     const im = d && (d.wide || d.image || d.thumbnail);
     return im && !im.endsWith('placeholder.svg') ? im : null;
   }
-  // 一排海报，选中的那张放大、提亮、显出剧名和字幕，别的退后。
+  // 一排海报，选中的那张放大、提亮、显出剧名，别的退后。
   // 鼠标滑过哪张选哪张；手指按住横着划也行，点没选中的先选中，点选中的才进片单。
-  function picker(covers, dmap) {
+  function picker(ids, dmap) {
     const row = el('div', 'picker');
-    covers.slice(0, 6).forEach(c => {
-      const d = dmap.get(c.id), it = el('div', 'pick'), src = posterSrc(d);
+    ids.slice(0, 6).forEach(id => {
+      const d = dmap.get(id), it = el('div', 'pick'), src = posterSrc(d);
       if (src) { const img = document.createElement('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.draggable = false; it.append(img); }
       else it.classList.add('is-text');
       const cap = el('div', 'pick-cap');
-      if (c.note) cap.append(el('p', '', c.note));
-      cap.append(el('b', '', (d && d.title_zh) || ''));
+      const name = (d && d.title_zh) || '';
+      cap.append(el('b', /^[\u4e00-\u9fff]{6,}/.test(name) ? 'is-long' : '', name));  // 六个字以上缩小一点，免得从词中间断行
       it.append(cap); row.append(it);
     });
     const all = [...row.children];
@@ -76,10 +76,10 @@ window.LUI = (() => {
     return row;
   }
 
-  function listCard(list, covers, dmap, extra) {
+  function listCard(list, coverIds, dmap, extra) {
     const a = el('a', 'list-card');
     a.href = listUrl(list.id); a.draggable = false;
-    const row = picker(covers || [], dmap);
+    const row = picker(coverIds || [], dmap);
     const body = el('div', 'list-card-body');
     body.append(el('h3', 'serif', list.title));
     if (list.intro) body.append(el('p', 'list-card-intro', list.intro));
