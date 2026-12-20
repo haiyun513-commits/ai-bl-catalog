@@ -43,22 +43,40 @@ window.LUI = (() => {
     const im = d && (d.wide || d.image || d.thumbnail);
     return im && !im.endsWith('placeholder.svg') ? im : null;
   }
-  // 一排海报，选中的那张放大、提亮、显出剧名，别的退后。
+  // 一排海报，选中的那张整张露出来，剧名排在它正下方，别的退后。
   // 鼠标滑过哪张选哪张；手指按住横着划也行，点没选中的先选中，点选中的才进片单。
   function picker(ids, dmap) {
     const row = el('div', 'picker');
     ids.slice(0, 6).forEach(id => {
       const d = dmap.get(id), it = el('div', 'pick'), src = posterSrc(d);
-      if (src) { const img = document.createElement('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.draggable = false; it.append(img); }
+      if (src) { const img = document.createElement('img'); img.alt = ''; img.loading = 'lazy'; img.draggable = false;
+        // 海报大多 2:3，也有更瘦长的；按它自己的比例展开，才不会裁掉
+        img.onload = () => { it.dataset.ar = Math.min(.75, Math.max(.5, img.naturalWidth / img.naturalHeight)); it.style.setProperty('--ar', it.dataset.ar); if (it.classList.contains('is-on')) row.dispatchEvent(new Event('fit')); };
+        img.src = src; it.append(img); }
       else it.classList.add('is-text');
-      const cap = el('div', 'pick-cap');
-      const name = (d && d.title_zh) || '';
-      cap.append(el('b', /^[\u4e00-\u9fff]{6,}/.test(name) ? 'is-long' : '', name));  // 六个字以上缩小一点，免得从词中间断行
-      it.append(cap); row.append(it);
+      it.dataset.name = (d && d.title_zh) || '';
+      row.append(it);
     });
+    const box = el('div', 'picker-box'), name = el('p', 'pick-name');
+    box.append(row, name);
     const all = [...row.children];
-    if (!all.length) { const e = el('div', 'pick is-text is-on'); const c = el('div', 'pick-cap'); c.append(el('b', '', '还没放剧')); e.append(c); row.append(e); return row; }
-    const choose = p => { if (p && !p.classList.contains('is-on')) all.forEach(x => x.classList.toggle('is-on', x === p)); };
+    if (!all.length) { row.append(el('div', 'pick is-text is-on')); name.textContent = '还没放剧'; return box; }
+    // 剧名排在选中的那张正下方，跟着走；靠边时不伸出这一排
+    const place = () => {
+      const p = all.findIndex(x => x.classList.contains('is-on')), W = row.clientWidth; if (!W) return;
+      const gap = parseFloat(getComputedStyle(row).columnGap) || 0;
+      const big = Math.min(row.clientHeight * (Number(all[p].dataset.ar) || 2 / 3), W * .62), small = all.length > 1 ? (W - big - gap * (all.length - 1)) / (all.length - 1) : 0;
+      const mid = p * (small + gap) + big / 2, half = name.offsetWidth / 2;
+      name.style.transform = `translateX(${Math.max(0, Math.min(mid - half, W - half * 2))}px)`;
+    };
+    const choose = p => {
+      if (!p || p.classList.contains('is-on')) return;
+      all.forEach(x => x.classList.toggle('is-on', x === p));
+      name.textContent = p.dataset.name; place();
+    };
+    new ResizeObserver(place).observe(row);
+    row.addEventListener('fit', place);
+    document.fonts?.ready.then(place);
     choose(all[0]);
     const at = x => all.find(p => { const b = p.getBoundingClientRect(); return x >= b.left && x <= b.right; });
     // 展开时别的海报会跟着挪位，等这次展开完再认下一张，免得来回跳
@@ -73,7 +91,7 @@ window.LUI = (() => {
       if (tapped || moved) { e.preventDefault(); if (tapped && !moved) choose(tapped); }
       tapped = null; moved = false;
     });
-    return row;
+    return box;
   }
 
   function listCard(list, coverIds, dmap, extra) {
@@ -87,7 +105,9 @@ window.LUI = (() => {
       list.saves ? `${list.saves} 人收藏` : null, list.is_public === false ? '私密' : null].filter(Boolean).join(' · ');
     body.append(el('p', 'list-card-meta', meta));
     if (extra) body.append(extra);
-    a.append(row, body);
+    const head = el('div', 'list-card-head');
+    head.append(...body.children);
+    a.append(head, row);
     return a;
   }
   // 简单弹窗：传进表单内容，返回关闭函数
