@@ -6,6 +6,7 @@
   const $ = s => document.querySelector(s);
   if (!L || !L.enabled) { $('#off').hidden = false; return; }
 
+  window.AIBL_ACCOUNT.identity($('.lists-top > div'));
   const dmap = await dramas().catch(() => new Map());
   let offset = 0;
 

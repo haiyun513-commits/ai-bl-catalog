@@ -29,6 +29,7 @@
     if (list.intro) h.append(el('p', 'list-intro', list.intro));
     h.append(el('p', 'page-sub', [`${list.author} 整理`, `${items.length} 部`, list.saves ? `${list.saves} 人收藏` : null,
       `更新于 ${shortDate(list.updated_at)}`].filter(Boolean).join(' · ')));
+    window.AIBL_ACCOUNT.identity(h);
     const acts = el('div', 'list-actions');
     const msg = el('span', 'form-msg');
     const share = el('button', 'btn btn-main', '复制分享链接');
@@ -75,7 +76,7 @@
     const f = el('form', 'sheet-form');
     const title = el('input'); title.maxLength = 30; title.value = list.title;
     const intro = el('textarea'); intro.maxLength = 200; intro.rows = 3; intro.value = list.intro || '';
-    const author = el('input'); author.maxLength = 20; author.value = list.author;
+    const author = el('input'); author.value = list.author;
     const pubWrap = el('label', 'check'); const pub = el('input'); pub.type = 'checkbox'; pub.checked = list.is_public;
     pubWrap.append(pub, el('span', '', '公开，别人能看到和收藏'));
     [['片单名字', title], ['简介', intro], ['昵称', author]].forEach(([k, i]) => { const lab = el('label', 'field'); lab.append(el('span', '', k), i); f.append(lab); });
@@ -88,6 +89,7 @@
       if (!title.value.trim() || !author.value.trim()) { msg.textContent = '名字和昵称不能空。'; return; }
       go.disabled = true;
       try {
+        if (author.value.trim() !== list.author) window.AIBL_RATINGS.checkNickname(author.value);
         await L.update(list.id, { title: title.value.trim(), intro: intro.value.trim() || null, author: author.value.trim(), is_public: pub.checked });
         close(); await render();
       } catch (err) { msg.textContent = err.message; go.disabled = false; }

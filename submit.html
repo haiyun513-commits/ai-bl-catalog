@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e0d12">
+<title>提交新剧 · AI BL 韩欧目录</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=20261220A">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="./">AI BL <b>韩欧</b>目录</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="./">首页</a>
+      <a href="rank.html">热度榜</a>
+      <a href="calendar.html">追更日历</a>
+      <a href="lists.html">片单</a>
+      <a href="./#all">全部剧集</a>
+      <a href="./#library">我的收藏</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page-shell submissions">
+  <h1 class="page-h1">提交新剧</h1>
+  <p class="page-sub">提交后由站方核对官方来源，审核通过才会收录。每人每天最多提交 10 部，北京时间零点重置。</p>
+  <section id="submit-gate" class="submission-card" hidden>
+    <p id="gate-note"></p>
+    <button type="button" id="submit-login" class="btn btn-main" hidden>登录 / 第一次来</button>
+  </section>
+  <div id="submit-member" class="submission-grid" hidden>
+    <form class="sheet-form submission-card" id="submission-form">
+      <div class="shelf-head"><h2>剧目资料</h2><a class="login-link jump-mine" href="#mine">我的投稿 ↓</a></div>
+      <fieldset class="submit-titles">
+        <legend>剧名 <span>至少填一个，按官方写法填写</span></legend>
+        <label class="field">中文名<input name="title_zh" maxlength="150"></label>
+        <label class="field">英文名<input name="title_en" maxlength="150" lang="en"></label>
+        <label class="field">原名<input name="title_orig" maxlength="150"></label>
+      </fieldset>
+      <label class="field">制作方（必填）<input name="studio" required maxlength="120" placeholder="官方署名的工作室或创作者"></label>
+      <label class="field">官方链接（必填）<input name="official_url" required type="url" maxlength="2048" placeholder="https://"></label>
+      <label class="check"><input type="checkbox" name="official_is_watch">这也是正片入口</label>
+      <div class="match-note" id="match-note" hidden>
+        <div id="matches" aria-live="polite"></div>
+        <label class="check"><input name="confirmed_different" type="checkbox">我确认不是同一部，仍要提交</label>
+      </div>
+      <div id="catalog-warning" class="match-note" hidden>目录暂时无法加载，查重后才能提交。
+        <button type="button" class="pill-btn" id="retry-catalog">重新加载</button>
+      </div>
+      <label class="field">简介（必填，40 字以内）<textarea name="description" rows="2" required placeholder="一两句话介绍剧情，不剧透结局"></textarea></label>
+      <span id="intro-size" class="sheet-note">0 / 40</span>
+      <label class="field">海报链接<input type="url" name="poster_url" maxlength="2048" placeholder="官方缩略图或官方公开图"></label>
+      <fieldset>
+        <legend>类型 <span>可多选</span></legend>
+        <div class="genre-options" id="genres"></div>
+      </fieldset>
+      <label class="field">剧集状态<select name="status">
+        <option value="">暂不填写</option><option>即将</option><option>连载</option><option>完结</option>
+      </select></label>
+      <details id="submission-more">
+        <summary>更多资料（选填）</summary>
+        <div class="sheet-form">
+          <label class="field">地区 <span>制作方在哪个国家，不是故事发生在哪</span>
+            <select name="region">
+              <option value="">暂不填写</option><option>韩国</option><option>中国</option><option>美国</option>
+              <option>欧洲</option><option>日本</option><option>越南</option><option>其他</option>
+            </select>
+          </label>
+          <label class="field" id="custom-region" hidden>其他地区<input name="region_other" maxlength="60" disabled></label>
+          <label class="field">集数<input name="eps" maxlength="80" placeholder="例如第一季 8 集"></label>
+          <label class="field">首播日期<input type="date" name="premiere_date" min="0001-01-01" max="9999-12-31"></label>
+          <label class="field">标签<input name="tags" maxlength="620" placeholder="用逗号分隔，例如同居、初恋重逢"></label>
+          <label class="field" id="watch-field">正片入口<input type="url" name="watch_url" maxlength="2048" placeholder="官方频道或播放列表"></label>
+          <label class="field">作者动态<input name="creator_url" type="url" maxlength="2048" placeholder="官方社交账号主页"></label>
+          <label class="field">备注<textarea name="notes" maxlength="500" rows="3" placeholder="多季作品请注明当前季，拿不准的资料可以在这里说明"></textarea></label>
+        </div>
+      </details>
+      <p class="sheet-note">拿不准的选填项可以留空。链接只填在链接栏里。</p>
+      <p id="submission-error" role="alert"></p>
+      <button class="btn btn-main" type="submit" disabled>提交审核</button>
+    </form>
+    <section class="submission-card" id="mine" aria-labelledby="my-submissions">
+      <div class="shelf-head">
+        <h2 id="my-submissions">我的投稿</h2>
+        <button class="pill-btn" id="reload-mine" type="button">刷新</button>
+      </div>
+      <p class="sheet-note" id="submission-success" role="status" tabindex="-1"></p>
+      <ol id="submission-list"></ol>
+      <p class="sheet-note" id="mine-note" role="status"></p>
+      <button type="button" class="pill-btn" id="older" hidden>更早的投稿</button>
+    </section>
+  </div>
+</main>
+<footer class="wrap site-foot"><p><a href="./#all">返回全部剧集</a> · <a href="privacy.html">隐私说明</a></p></footer>
+<script src="site-config.js?v=20261214B"></script>
+<script src="ratings.js?v=20261216M"></script>
+<script src="lists-ui.js?v=20261216M"></script>
+<script src="account.js?v=20261220A"></script>
+<script src="submissions.js?v=20261220A"></script>
+</body>
+</html>
