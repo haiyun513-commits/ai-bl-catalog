@@ -46,11 +46,12 @@
   let metaEl, artEl;
   function paintHead() {
     metaEl.textContent = metaText();
-    const src = items.map(it => wideSrc(dmap.get(it.drama_id))).find(Boolean) || '';
+    const first = items.map(it => dmap.get(it.drama_id)).find(wideSrc);
+    const src = wideSrc(first) || '';
     if (artEl.dataset.src === src) return;
     artEl.dataset.src = src;
     artEl.innerHTML = '';
-    if (src) { const img = el('img'); img.src = src; img.alt = ''; artEl.append(img); }
+    if (src) { const img = el('img'); img.src = src; img.alt = ''; if (first.focus != null) img.style.objectPosition = `50% ${first.focus}%`; artEl.append(img); }
   }
 
   function header() {
@@ -168,6 +169,8 @@
     if (src) {
       const img = el('img'); img.alt = ''; img.loading = 'lazy';
       img.onload = () => box.classList.toggle('is-tall', img.naturalHeight > img.naturalWidth);
+      // 竖版海报裁成横画面时，脸不在默认位置的，data.json 里用 focus 写明从上往下的百分比
+      if (d.focus != null) img.style.objectPosition = `50% ${d.focus}%`;
       img.src = src; a.append(img);
     } else a.append(el('b', 'serif', (d && d.title_zh) || ''));
     box.append(a);
