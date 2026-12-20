@@ -85,7 +85,12 @@ window.LUI = (() => {
     row.addEventListener('pointerdown', e => { moved = false; startX = e.clientX; tapped = e.pointerType === 'mouse' ? null : e.target.closest('.pick'); if (tapped && tapped.classList.contains('is-on')) tapped = null; });
     row.addEventListener('pointermove', e => {
       if (e.pointerType !== 'mouse' && Math.abs(e.clientX - startX) > 8) moved = true;
-      if (e.pointerType === 'mouse' || moved) slide(e.clientX);
+      if (e.pointerType === 'mouse') slide(e.clientX);
+      else if (moved) {
+        // 手指划：把这一排平均分成几段，手指到哪段选哪张。不看海报当时挪到哪儿，划多快都跟得上
+        const b = row.getBoundingClientRect(), k = Math.floor((e.clientX - b.left) / b.width * all.length);
+        choose(all[Math.max(0, Math.min(k, all.length - 1))]);
+      }
     });
     row.addEventListener('click', e => {
       if (tapped || moved) { e.preventDefault(); if (tapped && !moved) choose(tapped); }
