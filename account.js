@@ -115,7 +115,99 @@
   }
   const tooShort = p => { if ([...p].length < 8) throw new Error('密码至少 8 位'); };
 
+  // 账号昵称只留在当前页面。undefined 表示还在读，null 表示没读到，空串才是尚未设置。
+  let profile, owner = email() && R.myId();
+  async function loadProfile() {
+    const id = owner;
+    if (!id) return;
+    const name = await R.profileName().catch(() => null);
+    if (id === owner && id === R.myId() && profile === undefined) {
+      profile = name;
+      paint();
+      const field = document.querySelector('.profile-form input');
+      if (field && !field.value) field.value = profile || '';
+    }
+  }
+
+  function paintIdentity(row) {
+    row.replaceChildren();
+    if (!email()) {
+      row.append(el('span', '', '未登录，也可以继续用'), button('登录 / 第一次来', 'login-text', openLogin));
+      return;
+    }
+    row.append(el('span', '', profile ? '已登录 · ' + profile : '已登录'),
+      button('我的账号', 'login-text', openAccount));
+    if (profile === null) row.append(el('span', '', '昵称暂时读不到，可以手填本次署名。'));
+    else if (profile === '' && row.hasAttribute('data-first-name')) {
+      row.append(el('span', '', '第一次填写的昵称会存到账号里。'));
+    }
+  }
+
+  function identity(parent, firstName = false) {
+    if (!enabled) return;
+    const row = el('div', 'member-line');
+    if (firstName) row.dataset.firstName = '';
+    paintIdentity(row);
+    parent.append(row);
+  }
+
+  function paintName(input) {
+    if (!email()) {
+      input.readOnly = false;
+      input.placeholder = '昵称';
+      input.value = R.nickname();
+      return;
+    }
+    input.readOnly = profile === undefined || Boolean(profile);
+    input.placeholder = profile === undefined ? '正在读昵称…' : '昵称';
+    input.value = profile || '';
+  }
+
+  function signature(input, previous) {
+    if (previous) { input.value = previous; return; }
+    input.dataset.signature = '';
+    paintName(input);
+  }
+
+  async function prepareName(value, previous) {
+    if (previous && previous === value) return previous;
+    const name = R.checkNickname(value);
+    if (!email()) {
+      if (!R.current()?.email) R.setNickname(name);
+      return name;
+    }
+    if (previous || profile === null) return name;
+    if (profile === undefined) throw new Error('正在读昵称，请稍后再试');
+    if (!profile) {
+      await saveName(name, true);
+      if (profile !== name) throw new Error('账号昵称刚刚改过，请确认署名后再提交。');
+    }
+    return profile;
+  }
+
+  async function saveName(name, firstOnly) {
+    const id = owner;
+    if (!id || id !== R.myId()) throw new Error('账号已变更，请刷新后再试');
+    const saved = await R.saveProfileName(R.checkNickname(name), firstOnly);
+    if (id !== R.myId()) throw new Error('账号已变更，请刷新后再试');
+    profile = saved;
+    paint();
+  }
+
+  function nicknameField(label) {
+    const wrap = el('label', 'field', label);
+    const input = el('input');
+    Object.assign(input, { autocomplete: 'nickname', placeholder: '1 到 20 字，发表时公开显示' });
+    wrap.append(input);
+    return { wrap, input };
+  }
+
+  function canRefresh() {
+    return !document.querySelector('form[data-dirty]') || confirm('切换账号会刷新页面，未提交的内容会丢失。继续吗？');
+  }
+
   function openLogin() {
+    if (!canRefresh()) return;
     const box = el('div', 'login');
     const close = U.dialog('登录', box);
     show(false, '');
@@ -139,7 +231,8 @@
       const go = el('button', 'btn btn-main login-go', isNew ? '建账号' : '登录');
       const note = el('p', 'login-note'); note.setAttribute('role', 'status');
       f.append(wrap, pass.wrap);
-      if (isNew) f.append(el('p', 'login-warn', '密码自己记好，现在忘了还没法找回。'));
+      const nick = nicknameField('昵称（选填）');
+      if (isNew) f.append(nick.wrap, el('p', 'login-warn', '密码自己记好，现在忘了还没法找回。'));
       f.append(go, note);
       const fine = el('p', 'sheet-note', isNew ? '我们不会往这个邮箱发东西。' : '忘了密码的话，在还登录着的设备上点「我的账号」可以改。');
       if (isNew) { const a = el('a', 'login-link', '隐私说明'); a.href = 'privacy.html'; a.target = '_blank'; fine.append(' ', a); }
@@ -150,20 +243,34 @@
         const mail = input.value.trim().toLowerCase(), pw = pass.input.value;
         busy(go, isNew ? '正在建…' : '正在登录…', note, async () => {
           if (isNew) tooShort(pw);
-          done(await finish(mail, pw, isNew), isNew);
+          const name = isNew && nick.input.value.trim() ? R.checkNickname(nick.input.value) : '';
+          const moved = await finish(mail, pw, isNew);
+          owner = R.myId();
+          profile = undefined;
+          let nameError = '';
+          if (name) await saveName(name, true).catch(err => {
+            profile = null;
+            if (err.message.startsWith('昵称')) nameError = err.message;
+          });
+          else await loadProfile();
+          done(moved, isNew, nameError);
         });
       };
       box.append(f);
       (value ? pass.input : input).focus();
     }
 
-    function done(moved, isNew) {
+    function done(moved, isNew, nameError) {
       paint();
       box.innerHTML = '';
       const n = readSet(FAV).size, s = readSet(SEEN).size;
       box.append(el('p', 'login-lead', `${isNew ? '账号建好了' : '登录好了'}。收藏 ${n} 部，看过 ${s} 部，都存到账号里了。`));
+      if (nameError) box.append(el('p', 'sheet-note', nameError + '。账号已建好，请在「我的账号」里重新设置昵称。'));
+      else if (profile === null) box.append(el('p', 'sheet-note', '账号已登录，昵称暂时没同步，请稍后在「我的账号」里确认。'));
       if (!moved) box.append(el('p', 'sheet-note', '之前在这台设备上打的分和片单没搬过来，片单可以用编辑码找回。'));
-      box.append(button('好', 'btn btn-main login-go', () => { close(); refreshPage(); }));
+      if (!box.isConnected) return refreshPage();
+      box.closest('dialog').addEventListener('close', refreshPage, { once: true });
+      box.append(button('好', 'btn btn-main login-go', close));
     }
   }
 
@@ -175,12 +282,27 @@
   function openAccount() {
     const box = el('div', 'login');
     const close = U.dialog('我的账号', box);
+    box.closest('dialog').classList.add('account-sheet');
     const lead = el('p', 'login-lead'); lead.append(el('b', '', email()));
+    const edit = el('form', 'sheet-form profile-form');
+    const nick = nicknameField('账号昵称');
+    nick.input.value = profile || '';
+    const save = el('button', 'btn btn-main', '保存昵称');
+    const result = el('p', 'login-note'); result.setAttribute('role', 'status');
+    edit.append(nick.wrap, el('p', 'sheet-note', '新短评和新片单会用这个名字，之前的署名不变。'), save, result);
+    edit.onsubmit = e => {
+      e.preventDefault();
+      busy(save, '正在保存…', result, async () => {
+        await saveName(nick.input.value, false);
+        nick.input.value = profile;
+        result.textContent = '昵称已保存。';
+      });
+    };
     const stat = el('p', 'sheet-note', `收藏 ${readSet(FAV).size} 部，看过 ${readSet(SEEN).size} 部` +
       (readSet(DIRTY).size ? `，有 ${readSet(DIRTY).size} 部还没存上，联网后会自动补` : '，都存好了'));
     const note = el('p', 'login-note'); note.setAttribute('role', 'status');
     const out = button('退出登录', 'btn login-go');
-    out.onclick = () => busy(out, '正在退出…', note, async () => { await signOut(); close(); paint(); tell(); refreshPage(); });
+    out.onclick = () => busy(out, '正在退出…', note, async () => { if (!canRefresh()) return; await signOut(); close(); paint(); tell(); refreshPage(); });
     const change = button('改密码', 'login-text', () => {
       box.innerHTML = '';
       const f = el('form', 'sheet-form'), pass = passwordField('新密码', 'new-password', '至少 8 位');
@@ -199,10 +321,11 @@
     });
     const del = button('删除账号', 'login-text login-danger', () => {
       box.innerHTML = '';
-      box.append(el('p', 'login-lead', '删掉以后，账号里的收藏、看过、评分、短评和片单全都没了，找不回来。'));
+      box.append(el('p', 'login-lead', '删掉以后，账号里的昵称、收藏、看过、评分、短评和片单全都没了，找不回来。'));
       const n2 = el('p', 'login-note'); n2.setAttribute('role', 'status');
       const yes = button('确认删除', 'btn btn-danger');
       yes.onclick = () => busy(yes, '正在删…', n2, async () => {
+        if (!canRefresh()) return;
         await R.rest('rpc/delete_my_account', { method: 'POST', auth: true, body: {} });
         R.forget(); [FAV, SEEN, DIRTY, CODES].forEach(drop);
         close(); paint(); tell(); refreshPage();
@@ -211,13 +334,16 @@
       box.append(row, n2);
     });
     const links = el('div', 'login-row'); links.append(change, del);
-    box.append(lead, stat, out, note, el('p', 'sheet-note', '退出以后，这台设备上的收藏会清掉，账号里的还在，再登录就回来。'), links);
+    box.append(lead, stat, edit, out, note, el('p', 'sheet-note', '退出以后，这台设备上的收藏会清掉，账号里的还在，再登录就回来。'), links);
   }
 
   // ---------- 页面上的入口 ----------
   const top = enabled ? button('', 'account-btn', () => (email() ? openAccount() : openLogin())) : null;
   function paint() {
     if (!enabled) return;
+    if (!email()) { owner = ''; profile = undefined; }
+    document.querySelectorAll('.member-line').forEach(paintIdentity);
+    document.querySelectorAll('[data-signature]').forEach(paintName);
     top.textContent = email() ? '我的账号' : '登录';
     document.querySelectorAll('[data-account-note]').forEach(p => {
       p.innerHTML = '';
@@ -230,10 +356,21 @@
   if (enabled) {
     document.querySelector('.topbar .nav')?.append(top);
     paint();
+    loadProfile();
+    document.addEventListener('input', e => {
+      const form = e.target.form;
+      if (form && !form.closest('.login') && form.matches('.review-form, .sheet-form')) form.dataset.dirty = '';
+    });
+    window.addEventListener('storage', e => {
+      if (e.key === 'aibl-session-v1' && owner !== (email() && R.myId())) location.reload();
+    });
     if (email()) queue(async () => { try { await flush(); } catch {} await pull(); }).catch(() => {});
     window.addEventListener('online', () => { if (email()) queue(() => flush().catch(() => {})); });
     // 登录过期了：本机的收藏留着，重新登录就接上
-    window.addEventListener('aibl:expired', paint);
+    window.addEventListener('aibl:expired', () => {
+      document.querySelector('dialog.account-sheet')?.close();
+      paint();
+    });
   }
-  window.AIBL_ACCOUNT = { enabled, email, changed, open: openLogin };
+  window.AIBL_ACCOUNT = { enabled, email, changed, open: openLogin, identity, signature, prepareName };
 })();
