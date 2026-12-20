@@ -70,13 +70,14 @@
     {
       "id": 13,
       "title_zh": "獠牙",
-      "status": "即将",
+      "status": "完结",
       "schedule_type": "官方公布",
-      "schedule_detail": "电影（单片，非连载）：Nocturne 官方宣布完整影片 2026-12-19 在其 YouTube 频道首映，带多语字幕；预告 2026-11-28 发布",
-      "last_ep_date": "",
-      "next_expected": "2026-12-19",
+      "schedule_detail": "电影（单片，非连载）：2026-12-19 在官方 YouTube 频道全片免费公开",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "",
       "evidence": [
-        "https://blglflix.com/?p=8797"
+        "https://blglflix.com/?p=8797",
+        "https://www.youtube.com/watch?v=T20MJezebE8"
       ]
     },
     {
@@ -2334,6 +2335,332 @@
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/pure-obsession",
         "https://watchcliff.com/ko/creator/pureobsession"
+      ]
+    },
+    {
+      "id": 192,
+      "title_zh": "缺席",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF 作品页：第 1 集 12-04，第 2 到 14 集和番外 1 都在 12-05，第 15 集 12-16，第 16 集 12-19（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/work-53l59z",
+        "https://watchcliff.com/en/creator/himalia"
+      ]
+    },
+    {
+      "id": 193,
+      "title_zh": "私密风险",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF 作品页：第 1 到 4 集 11-29，第 5、6 集 12-18（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-18",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/work-syj2k7",
+        "https://watchcliff.com/en/creator/foxtrot"
+      ]
+    },
+    {
+      "id": 194,
+      "title_zh": "咬我",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 11-16、EP.02 11-20、EP.03 12-18（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-18",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Mpw2RAjsMdM",
+        "https://www.youtube.com/watch?v=NULDUpvGFoI",
+        "https://www.youtube.com/watch?v=xjssGap7ERo"
+      ]
+    },
+    {
+      "id": 195,
+      "title_zh": "危险誓约",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube EP.01 12-18；NovelaPlay 作品页写第 2 集 2026-12-25 20:00（北京时间）上线",
+      "last_ep_date": "2026-12-18",
+      "next_expected": "2026-12-25",
+      "evidence": [
+        "https://www.youtube.com/watch?v=vK2RL4x0PQk",
+        "https://novelaplay.app/zh/series/6b0f2e532761f0e84804195f"
+      ]
+    },
+    {
+      "id": 196,
+      "title_zh": "月宴",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "正片日期未公布，2026-12-19 官方放出概念片 OST",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=FLlXJQWgcHI"
+      ]
+    },
+    {
+      "id": 197,
+      "title_zh": "连理",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "正片日期未公布，EP.00 官方预告 2026-12-19",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=7pIxX7t1OqE"
+      ]
+    },
+    {
+      "id": 198,
+      "title_zh": "驱逐",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube EP.1 12-19；官方短视频标题写 EP.02 于 2026-12-20 韩国时间 18:00（北京时间 17:00）放出",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "2026-12-20",
+      "evidence": [
+        "https://www.youtube.com/watch?v=aM1CI5EvAlo",
+        "https://www.youtube.com/watch?v=6gfKrKU1dFg"
+      ]
+    },
+    {
+      "id": 199,
+      "title_zh": "坏血",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方预告写明 EP.01 于 2026-12-24 韩国时间 17:00（北京时间 16:00）上线",
+      "last_ep_date": "",
+      "next_expected": "2026-12-24",
+      "evidence": [
+        "https://www.youtube.com/watch?v=tdCls7YXIew"
+      ]
+    },
+    {
+      "id": 200,
+      "title_zh": "疼痛伤害",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.1 12-03、EP.2 12-04、EP.3 12-10、EP.4 12-14（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-14",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=xwo2-ymHBWo",
+        "https://www.youtube.com/watch?v=EWXJbxZ7kzw",
+        "https://www.youtube.com/watch?v=3WMhx6LXjrA",
+        "https://www.youtube.com/watch?v=ydWz16KP0WY"
+      ]
+    },
+    {
+      "id": 201,
+      "title_zh": "黑色档案",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube：正式预告 12-10，EP.01 12-19（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=it_BWby9-LY"
+      ]
+    },
+    {
+      "id": 202,
+      "title_zh": "劫机",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方预告和频道简介写明 EP.1 于 2026-12-24 上线",
+      "last_ep_date": "",
+      "next_expected": "2026-12-24",
+      "evidence": [
+        "https://www.youtube.com/watch?v=cphJFDzGLKM"
+      ]
+    },
+    {
+      "id": 203,
+      "title_zh": "RUN, REN",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube EP 01 12-19；视频简介写明第 2 集 2026-12-26 上线",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "2026-12-26",
+      "evidence": [
+        "https://www.youtube.com/watch?v=U3N61OO-LBE"
+      ]
+    },
+    {
+      "id": 204,
+      "title_zh": "名为你的旧习惯",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方角色预告写明 EP.01 于 2026-12-20 韩国时间 22:00（北京时间 21:00）上线",
+      "last_ep_date": "",
+      "next_expected": "2026-12-20",
+      "evidence": [
+        "https://www.youtube.com/watch?v=fD0B5uALkAQ"
+      ]
+    },
+    {
+      "id": 205,
+      "title_zh": "旁边的座位",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 12-05、EP.02 12-12、EP.03-1 12-19（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Z5aaZfAdB1I",
+        "https://www.youtube.com/watch?v=zjk8RPPeyEg",
+        "https://www.youtube.com/watch?v=mxjbSifApJ0"
+      ]
+    },
+    {
+      "id": 206,
+      "title_zh": "倒刺",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方写明每周六更新：EP.01 12-05、EP.02 12-12、EP.03 12-19（北京时间）",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "2026-12-26",
+      "evidence": [
+        "https://www.youtube.com/watch?v=nxhQwm-34Lc",
+        "https://www.youtube.com/watch?v=v_-ZJN1QKxU",
+        "https://www.youtube.com/watch?v=Iw0DdWMyq4g"
+      ]
+    },
+    {
+      "id": 207,
+      "title_zh": "八周恋人",
+      "status": "连载",
+      "schedule_type": "节奏推算",
+      "schedule_detail": "官方 YouTube：EP.1 11-28 到 EP.7 12-19，每周三、周六各一集（北京时间）；周期是按已发布的日期推算的，官方没写",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "2026-12-23",
+      "evidence": [
+        "https://www.youtube.com/watch?v=EIdHVVOanxo",
+        "https://www.youtube.com/watch?v=hrKvrD9NTZQ",
+        "https://www.youtube.com/watch?v=1QHK5Dz3OgU"
+      ]
+    },
+    {
+      "id": 208,
+      "title_zh": "凌晨两点遇见你",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 11-21、EP.02 11-28、EP.03 12-12、EP.04 12-19，都在周六（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=PNPQLXfDjSI",
+        "https://www.youtube.com/watch?v=DgCtONftkfE",
+        "https://www.youtube.com/watch?v=CgdD_qLiE5c",
+        "https://www.youtube.com/watch?v=FlxtflMhhyI"
+      ]
+    },
+    {
+      "id": 209,
+      "title_zh": "少爷的秘密禁止条款",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 11-27 到 EP.10 12-18（北京时间），间隔 1 到 5 天；官方未公布更新周期",
+      "last_ep_date": "2026-12-18",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=o-Zw802yJ3Q",
+        "https://www.youtube.com/watch?v=x3SCpd27_ns",
+        "https://www.youtube.com/watch?v=4svi7ooVGAo"
+      ]
+    },
+    {
+      "id": 210,
+      "title_zh": "绕路",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01 12-17（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-17",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=G2lZw6BFTzs"
+      ]
+    },
+    {
+      "id": 211,
+      "title_zh": "幻想曲",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube：EP.01 12-15、EP.02 12-18；官方写明第 3 集 2026-12-22，之后每周二韩国时间 21:00（北京时间 20:00）",
+      "last_ep_date": "2026-12-18",
+      "next_expected": "2026-12-22",
+      "evidence": [
+        "https://www.youtube.com/watch?v=n0mCHKNy8Q4",
+        "https://www.youtube.com/watch?v=KjHSpVpV-9A"
+      ]
+    },
+    {
+      "id": 212,
+      "title_zh": "BURY ME LAST",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.00 序章 2026-12-12（北京时间）；EP.01 日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=yXTrRNQrjX4"
+      ]
+    },
+    {
+      "id": 213,
+      "title_zh": "公爵唯一的向导",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 12-01、EP.02 12-08、EP.03 12-15，都在周二（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-15",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=EikC2DW7yLE",
+        "https://www.youtube.com/watch?v=_KlrukCT20Q",
+        "https://www.youtube.com/watch?v=xlpAfU_Ouqg"
+      ]
+    },
+    {
+      "id": 214,
+      "title_zh": "教天使犯罪",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube EP.01 12-15；官方写明第 2 集 2026-12-26 上线",
+      "last_ep_date": "2026-12-15",
+      "next_expected": "2026-12-26",
+      "evidence": [
+        "https://www.youtube.com/watch?v=rOjEQpOIoRI"
+      ]
+    },
+    {
+      "id": 215,
+      "title_zh": "夏日清单",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.1 12-16、EP.2 12-20（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=6_8ZHA_QsR8",
+        "https://www.youtube.com/watch?v=tbJFGZNLZzI"
+      ]
+    },
+    {
+      "id": 216,
+      "title_zh": "CRUSH ON YOU",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 12-01、EP.02 12-02、EP.03 12-04、EP.04 12-08、EP.05 12-11、EP.06 12-16（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-16",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=sikpA3i8OwE",
+        "https://www.youtube.com/watch?v=nUKKxKelSlk",
+        "https://www.youtube.com/watch?v=mmvV1ygjf40"
       ]
     }
   ]

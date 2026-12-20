@@ -259,10 +259,10 @@
       "title_en": "FANG",
       "title_orig": "송곳니",
       "date": null,
-      "status": "即将",
+      "status": "完结",
       "region": "韩国",
       "studio": "녹턴 (Nocturne)",
-      "eps": "电影 1 部",
+      "eps": "电影 1 部（约 90 分钟）",
       "rating": "⭐ 观众评分：2.7/5",
       "rating_num": 2.7,
       "description": "不能死的人，遇上伸手救他的人。黑暗奇幻吸血鬼恋爱电影。",
@@ -6825,6 +6825,1013 @@
         "CLIFF"
       ],
       "research_note": "中文名为直译，非官方，CLIFF 中文页也用英文名。简介据 CLIFF 韩文简介。CLIFF 分级 19，第 2 集和外传需成人验证，这两支内容未核。制作方国家未写明，地区记待查。总集数未公布。 2026-12-14 欧珩核对，大宝定的收录。"
+    },
+    {
+      "id": 192,
+      "title": "缺席 Absence",
+      "title_zh": "缺席",
+      "title_en": "Absence",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "Himalia",
+      "eps": "已更新 16 集，另有番外 1 集（18+）",
+      "rating": "",
+      "rating_num": null,
+      "description": "无限流副本里，他最恨那个人替他做决定，偏偏那个人抱着他不肯松手，又不肯说自己的私心。",
+      "tags": [
+        "无限流",
+        "群像",
+        "针锋相对",
+        "从敌对到相爱"
+      ],
+      "genres": [
+        "悬疑",
+        "惊悚",
+        "校园"
+      ],
+      "aired": "2026-12-04",
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/work-53l59z"
+      },
+      "image": "covers/192-poster.jpg",
+      "thumbnail": "covers/v/192.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 292,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "中文名据 CLIFF 官方中文页。CLIFF 分级 19，单集 2 到 5 分钟。制作方主页写正在连载。制作方国家未写明，地区记待查。 2026-12-20 欧珩核对，小文交件。"
+    },
+    {
+      "id": 193,
+      "title": "私密风险 Unmanaged Risk",
+      "title_zh": "私密风险",
+      "title_en": "Unmanaged Risk",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "foxtrot",
+      "eps": "已更新 6 集（第 3 集 18+）",
+      "rating": "",
+      "rating_num": null,
+      "description": "工作上是彼此最难缠的同事，私下里却最没有防备。相差十岁的两个人，一段不太好管理的办公室恋爱。",
+      "tags": [
+        "重逢",
+        "年龄差",
+        "傲娇受",
+        "狡黠攻",
+        "同事"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
+      "aired": "2026-11-29",
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/work-syj2k7"
+      },
+      "image": "covers/193-poster.jpg",
+      "thumbnail": "covers/v/193.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 293,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "中文名据 CLIFF 官方中文页。英文名在 CLIFF 有 Private Risk 和 Unmanaged Risk 两种写法，海报和制作方主页用后者。制作方自称 AI BL series creator。制作方国家未写明，地区记待查。 2026-12-20 欧珩核对，小文交件。"
+    },
+    {
+      "id": 194,
+      "title": "咬我 BITE ME",
+      "title_zh": "咬我",
+      "title_en": "BITE ME",
+      "title_orig": "바이트미",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "애햄엔터테인먼트 (Aeham Entertainment)",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "活了千年的吸血鬼，收留了一个没处可去的孩子。二十三年后，当初的救赎变成了执念。",
+      "tags": [
+        "吸血鬼",
+        "执着攻",
+        "救赎",
+        "同居",
+        "年龄差"
+      ],
+      "genres": [
+        "奇幻",
+        "悬疑"
+      ],
+      "aired": "2026-11-16",
+      "links": {
+        "正片入口": "https://www.youtube.com/@aeham-ent",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6ae922655f55f124553a0560",
+        "作者动态": "https://x.com/aehamEnt"
+      },
+      "image": "covers/194-poster.jpg",
+      "thumbnail": "covers/v/194.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 294,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名为直译，非官方。NovelaPlay 中文页也用 Bite Me。NovelaPlay 目前只有第 1 集加长版。地区据官方 YouTube 频道自己填的所在地（韩国）。 2026-12-20 欧珩核对，小文交件。"
+    },
+    {
+      "id": 195,
+      "title": "危险誓约 BAD VOW",
+      "title_zh": "危险誓约",
+      "title_en": "BAD VOW",
+      "title_orig": "배드바우",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "FANTAMANTIC",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "家道中落、被迫接受联姻的人，遇上什么都有、唯独对爱情没兴趣的人。每次见面都要针锋相对。",
+      "tags": [
+        "联姻",
+        "上流社会",
+        "占有欲",
+        "针锋相对"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-18",
+      "links": {
+        "正片入口": "https://www.youtube.com/@fantamantic",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b0f2e532761f0e84804195f"
+      },
+      "image": "covers/195-poster.jpg",
+      "thumbnail": "covers/v/195.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 295,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名据 NovelaPlay 官方中文页。跟《毒杯》（id 10）同一个制作方。YouTube 第 1 集有年龄限制。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，小文交件。"
+    },
+    {
+      "id": 196,
+      "title": "月宴 MOON FEAST",
+      "title_zh": "月宴",
+      "title_en": "MOON FEAST",
+      "title_orig": "월연",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "BAD HABIT",
+      "eps": "未公布（目前只有概念片 OST）",
+      "rating": "",
+      "rating_num": null,
+      "description": "碰到谁就会伤到谁的毒门年轻家主，这世上只有一个武官，是他碰得了的人。",
+      "tags": [
+        "毒体质",
+        "唯一能触碰的人",
+        "家主",
+        "武官"
+      ],
+      "genres": [
+        "古装",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@onebitebadhabit"
+      },
+      "image": "covers/196-yt.jpg",
+      "thumbnail": "covers/v/196.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 296,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名「月宴」是官方封面上写的汉字名。跟《替身》（id 15）、《漂流》（id 22）、《借口》（id 23）同一个制作方。正片日期未公布。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，小文交件。"
+    },
+    {
+      "id": 197,
+      "title": "连理 Yeon-ri",
+      "title_zh": "连理",
+      "title_en": "Yeon-ri",
+      "title_orig": "연리",
+      "date": null,
+      "status": "即将",
+      "region": "日本",
+      "studio": "STUDIO CHA",
+      "eps": "未公布（目前只有 EP.00 预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "力量随时会失控的哨兵，和守在他身边的向导。彼此的气息碰到一起，两个人才活得下来。",
+      "tags": [
+        "向导哨兵",
+        "超能力",
+        "并肩作战"
+      ],
+      "genres": [
+        "奇幻",
+        "动作"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@studiocha_bl",
+        "作者动态": "https://x.com/studiocha_bl"
+      },
+      "image": "covers/197-yt.jpg",
+      "thumbnail": "covers/v/197.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 297,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名据官方汉字名「連理」。正片日期未公布。地区据官方 YouTube 频道自己填的所在地（日本）。剧本是韩语的。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 198,
+      "title": "驱逐 DEPORTED",
+      "title_zh": "驱逐",
+      "title_en": "DEPORTED",
+      "title_orig": "추방",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "project_PJ",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "次元出入境管理局的探员要遣返一个非法入境者。他上报说人跑了，其实人就在他怀里。",
+      "tags": [
+        "异次元",
+        "遣返",
+        "探员"
+      ],
+      "genres": [
+        "科幻",
+        "奇幻"
+      ],
+      "aired": "2026-12-19",
+      "links": {
+        "正片入口": "https://www.youtube.com/@project_PJ-pj"
+      },
+      "image": "covers/198-yt.jpg",
+      "thumbnail": "covers/v/198.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 298,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 199,
+      "title": "坏血 BAD BLOOD",
+      "title_zh": "坏血",
+      "title_en": "BAD BLOOD",
+      "title_orig": "배드 블러드",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "LUMIZ",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "一群猎杀怪物的人。三周前一个人失踪了，另一个人在撒谎。",
+      "tags": [
+        "怪物猎人",
+        "失踪",
+        "谎言"
+      ],
+      "genres": [
+        "悬疑",
+        "奇幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@studiolumiz"
+      },
+      "image": "covers/199-yt.jpg",
+      "thumbnail": "covers/v/199.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 299,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。制作方没写所在地，地区记待查。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 200,
+      "title": "疼痛伤害 PAIN DAMAGE",
+      "title_zh": "疼痛伤害",
+      "title_en": "PAIN DAMAGE",
+      "title_orig": "패인데미지",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "SYNC99",
+      "eps": "已更新 4 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "一个疼了一辈子，一个不知道什么是疼。一年的契约把两个人连在一起，谁也不能走出五十米。",
+      "tags": [
+        "契约",
+        "痛觉共享",
+        "不能分开"
+      ],
+      "genres": [
+        "科幻"
+      ],
+      "aired": "2026-12-03",
+      "links": {
+        "正片入口": "https://www.youtube.com/@SYNC99per"
+      },
+      "image": "covers/200-yt.jpg",
+      "thumbnail": "covers/v/200.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 300,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。频道简介写明借助 AI 制作。地区据官方 YouTube 频道自己填的所在地（韩国）。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 201,
+      "title": "黑色档案 BLACK FILE",
+      "title_zh": "黑色档案",
+      "title_en": "BLACK FILE",
+      "title_orig": "블랙 파일",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "Studio Sans Titre",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "被当成内鬼的情报员调到巴黎，跟一个外勤搭档。两人从防备到靠近，可这场相遇从一开始就不是偶然。",
+      "tags": [
+        "间谍",
+        "搭档",
+        "内鬼",
+        "巴黎"
+      ],
+      "genres": [
+        "动作",
+        "悬疑"
+      ],
+      "aired": "2026-12-19",
+      "links": {
+        "正片入口": "https://www.youtube.com/@StudioSansTitre"
+      },
+      "image": "covers/201-yt.jpg",
+      "thumbnail": "covers/v/201.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 301,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。制作方没写所在地，地区记待查。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 202,
+      "title": "劫机 HIJACK",
+      "title_zh": "劫机",
+      "title_en": "HIJACK",
+      "title_orig": "하이잭",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "FLIGHT DECK",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "三年前的初恋回来了，成了他这趟航班的机长，也成了他的上司。",
+      "tags": [
+        "初恋",
+        "重逢",
+        "机长",
+        "空乘",
+        "上司"
+      ],
+      "genres": [
+        "职场"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@flightdeck_bl"
+      },
+      "image": "covers/202-yt.jpg",
+      "thumbnail": "covers/v/202.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 302,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 203,
+      "title": "RUN, REN",
+      "title_zh": "RUN, REN",
+      "title_en": "RUN, REN",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "DONHANAA",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "异能军官寄宿学校，毕业班的日常。面包还是别人的最好吃。",
+      "tags": [
+        "异能",
+        "寄宿学校",
+        "青春"
+      ],
+      "genres": [
+        "校园",
+        "奇幻"
+      ],
+      "aired": "2026-12-19",
+      "links": {
+        "正片入口": "https://www.youtube.com/@DONHANAA"
+      },
+      "image": "covers/203-yt.jpg",
+      "thumbnail": "covers/v/203.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 303,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 204,
+      "title": "名为你的旧习惯 My Habit, You",
+      "title_zh": "名为你的旧习惯",
+      "title_en": "My Habit, You",
+      "title_orig": "너라는 오랜 습관",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "DEAR SCENE",
+      "eps": "未公布（目前只有角色预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "一直以为他会永远在身边，等人走了，才明白那些日子都是喜欢。",
+      "tags": [
+        "朋友变恋人",
+        "暗恋",
+        "迟来的心动"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@DEAR_SCENE-h7m"
+      },
+      "image": "covers/204-yt.jpg",
+      "thumbnail": "covers/v/204.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 304,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。频道简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 205,
+      "title": "旁边的座位 The Seat Next to Me",
+      "title_zh": "旁边的座位",
+      "title_en": "The Seat Next to Me",
+      "title_orig": "옆자리",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "ANT Studio（안트 스튜디오）",
+      "eps": "已更新 3 集（第 3 集先出了上半）",
+      "rating": "",
+      "rating_num": null,
+      "description": "两年来总靠在他肩上睡觉的那个人，今天第一次让他在意了。",
+      "tags": [
+        "同桌",
+        "暧昧",
+        "日常"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "aired": "2026-12-05",
+      "links": {
+        "正片入口": "https://www.youtube.com/@AI%EB%AC%B4%ED%95%9C%EC%8B%9C%EC%A0%90"
+      },
+      "image": "covers/205-yt.jpg",
+      "thumbnail": "covers/v/205.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 305,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。英文名据官方频道简介。地区据官方 YouTube 频道自己填的所在地（韩国）。频道简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 206,
+      "title": "倒刺 Hangnail",
+      "title_zh": "倒刺",
+      "title_en": "Hangnail",
+      "title_orig": "거스러미",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "DeP's137Story",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "财阀三代和幼儿园老师。一个总忍不住看过去，一个被看得心神不宁。",
+      "tags": [
+        "财阀",
+        "幼儿园老师",
+        "同居",
+        "身份差"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-05",
+      "links": {
+        "正片入口": "https://www.youtube.com/@DePs137Story"
+      },
+      "image": "covers/206-yt.jpg",
+      "thumbnail": "covers/v/206.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 306,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 207,
+      "title": "八周恋人 Eight Weeks",
+      "title_zh": "八周恋人",
+      "title_en": "Eight Weeks",
+      "title_orig": "八週間の恋人",
+      "date": null,
+      "status": "连载",
+      "region": "日本",
+      "studio": "Hanatate Love Stories",
+      "eps": "已更新 7 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "镰仓小面包店的年轻店主，拉住每周六从东京来的客人：这八周，请做我的男朋友。",
+      "tags": [
+        "假扮情侣",
+        "面包店",
+        "镰仓",
+        "慢热",
+        "身高差"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-11-28",
+      "links": {
+        "正片入口": "https://www.youtube.com/@HanatateLoveStories"
+      },
+      "image": "covers/207-yt.jpg",
+      "thumbnail": "covers/v/207.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 307,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（日本）。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 208,
+      "title": "凌晨两点遇见你 When I Met You at 2 AM",
+      "title_zh": "凌晨两点遇见你",
+      "title_en": "When I Met You at 2 AM",
+      "title_orig": "새벽 두 시, 당신을 만났다",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "avid새벽",
+      "eps": "已更新 4 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "一个带着伤硬撑，一个日子空空荡荡。凌晨两点的相遇，让他们慢慢走进对方的生活。",
+      "tags": [
+        "治愈",
+        "便利店",
+        "深夜",
+        "救赎"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-11-21",
+      "links": {
+        "正片入口": "https://www.youtube.com/@avidsaebyeok"
+      },
+      "image": "covers/208-yt.jpg",
+      "thumbnail": "covers/v/208.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 308,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 209,
+      "title": "少爷的秘密禁止条款 The Young Master's Secret Clause",
+      "title_zh": "少爷的秘密禁止条款",
+      "title_en": "The Young Master's Secret Clause",
+      "title_orig": "도련님의 은밀한 금지 조항",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "오늘도 남남",
+      "eps": "已更新 10 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "在这座宅子里，碰到少爷一根手指就会被解雇。新来的管家，得守住这条规矩。",
+      "tags": [
+        "主仆",
+        "管家",
+        "契约",
+        "禁忌"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-11-27",
+      "links": {
+        "正片入口": "https://www.youtube.com/@%EC%98%A4%EB%8A%98%EB%8F%84%EB%82%A8%EB%82%A8"
+      },
+      "image": "covers/209-yt.jpg",
+      "thumbnail": "covers/v/209.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 309,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。12-19 放出第 1 到 10 集合辑，官方没说完结。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 210,
+      "title": "绕路 DETOUR",
+      "title_zh": "绕路",
+      "title_en": "DETOUR",
+      "title_orig": "디투어",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "muremur.studio",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "一个是众人仰慕的对象，一个活在完全不同的世界。平常的一天，一场偶遇让两个人的生活拐了弯。",
+      "tags": [
+        "偶遇",
+        "两个世界"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-17",
+      "links": {
+        "正片入口": "https://www.youtube.com/@muremur.studio"
+      },
+      "image": "covers/210-yt.jpg",
+      "thumbnail": "covers/v/210.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 310,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。制作方没写所在地，地区记待查。频道简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 211,
+      "title": "幻想曲 Fantasia (Por Su Cuenta)",
+      "title_zh": "幻想曲",
+      "title_en": "Fantasia (Por Su Cuenta)",
+      "title_orig": "판타지아",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "히즈필름 HisFeelm",
+      "eps": "已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "没谈过恋爱的小说作者，捡到一支钢笔，写下自己和咖啡馆老板的故事。写什么，什么就成真。",
+      "tags": [
+        "作家",
+        "咖啡馆老板",
+        "写什么成真",
+        "初恋"
+      ],
+      "genres": [
+        "都市",
+        "奇幻"
+      ],
+      "aired": "2026-12-15",
+      "links": {
+        "正片入口": "https://www.youtube.com/@hisfeelm"
+      },
+      "image": "covers/211-yt.jpg",
+      "thumbnail": "covers/v/211.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 311,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。频道简介写明把自己写的 BL 小说做成 AI 剧。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 212,
+      "title": "BURY ME LAST",
+      "title_zh": "BURY ME LAST",
+      "title_en": "BURY ME LAST",
+      "title_orig": "",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "MORIENDI",
+      "eps": "未公布（目前只有 EP.00）",
+      "rating": "",
+      "rating_num": null,
+      "description": "被赶走的儿子，和给老大当了一辈子狗的男人，在父亲的葬礼上面对面站着。",
+      "tags": [
+        "黑手党",
+        "葬礼",
+        "杀父嫌疑"
+      ],
+      "genres": [
+        "犯罪"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@epsmoriendi"
+      },
+      "image": "covers/212-yt.jpg",
+      "thumbnail": "covers/v/212.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 312,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。制作方没写所在地，地区记待查。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 213,
+      "title": "公爵唯一的向导 The Duke's Only Guide",
+      "title_zh": "公爵唯一的向导",
+      "title_en": "The Duke's Only Guide",
+      "title_orig": "공작님의 유일한 가이드",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Stillwater BL Studio",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "神殿派来的向导总是笑着，眼睛却不笑。他来不是为了救公爵，是为了毁掉他。",
+      "tags": [
+        "向导哨兵",
+        "公爵",
+        "复仇",
+        "宫廷",
+        "执着攻"
+      ],
+      "genres": [
+        "奇幻",
+        "古装"
+      ],
+      "aired": "2026-12-01",
+      "links": {
+        "正片入口": "https://www.youtube.com/@stillwater.bl.studio"
+      },
+      "image": "covers/213-yt.jpg",
+      "thumbnail": "covers/v/213.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 313,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 214,
+      "title": "教天使犯罪 Teaching an Angel to Sin",
+      "title_zh": "教天使犯罪",
+      "title_en": "Teaching an Angel to Sin",
+      "title_orig": "천사에게 죄악을 가르치다",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "릴 스튜디오 (Reel Studio)",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "天使掉进拉斯维加斯的后巷，被脱衣舞俱乐部老板捡了回去。老板决定什么都教他，麻烦的是他学得太快。",
+      "tags": [
+        "天使",
+        "俱乐部老板",
+        "天真攻",
+        "拉斯维加斯"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-12-15",
+      "links": {
+        "正片入口": "https://www.youtube.com/@reelstudiobl"
+      },
+      "image": "covers/214-yt.jpg",
+      "thumbnail": "covers/v/214.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 314,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 215,
+      "title": "夏日清单 Summer List",
+      "title_zh": "夏日清单",
+      "title_en": "Summer List",
+      "title_orig": "여름 목록",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Naranhi Films（나란히 필름）",
+      "eps": "已更新 2 集（共 12 集）",
+      "rating": "",
+      "rating_num": null,
+      "description": "2010 年夏天，日本海边小镇。两个少年写下一张清单，有的约定做到了，有的只剩下记得。",
+      "tags": [
+        "海边小镇",
+        "约定",
+        "少年",
+        "小说改编"
+      ],
+      "genres": [],
+      "aired": "2026-12-16",
+      "links": {
+        "正片入口": "https://www.youtube.com/@naranhifilms"
+      },
+      "image": "covers/215-yt.jpg",
+      "thumbnail": "covers/v/215.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 315,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。共 12 集据官方频道简介。有原作小说（Postype）。地区据官方 YouTube 频道自己填的所在地（韩国）。官方视频简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+    },
+    {
+      "id": 216,
+      "title": "CRUSH ON YOU",
+      "title_zh": "CRUSH ON YOU",
+      "title_en": "CRUSH ON YOU",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "딸기파이 (Strawberrypie)",
+      "eps": "已更新 6 集（每集约 1 分钟）",
+      "rating": "",
+      "rating_num": null,
+      "description": "二十三岁的他，和二十二岁的他，大学里一段甜甜的恋爱，两个人都很会吃醋。",
+      "tags": [
+        "忠犬攻",
+        "甜宠",
+        "吃醋"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "aired": "2026-12-01",
+      "links": {
+        "正片入口": "https://www.youtube.com/@strawberrypiebl",
+        "OuToons": "https://outoons.com/series/99100",
+        "作者动态": "https://x.com/strawberrypiebl"
+      },
+      "image": "covers/216-yt.jpg",
+      "thumbnail": "covers/v/216.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 316,
+      "added_at": "2026-12-20T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "OuToons"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。制作方没写所在地，地区记待查。频道简介写明一个人用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
     }
   ]
 }
