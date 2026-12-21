@@ -538,7 +538,7 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "RIMO频道页先列3集、CLIFF发现页后列4集，集数仍在增加，无固定档期证据",
-      "last_ep_date": "2026-12-14",
+      "last_ep_date": "2026-12-20",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-5guuvs",
@@ -1009,12 +1009,13 @@
       "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "YouTube有EP.01（BadPM相关），NovelaPlay有官方系列页；2026-11-25已有EP.03 OST『STAY』、12-05仍有新OST/宣传物料，未见完结标注或固定更新公告，最新正片集数与日期未核实",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-21",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=XWdlI4bLxgU",
         "https://novelaplay.app/series/6af2e7902a0d03cce72d0cd1",
-        "https://www.instagram.com/reel/DgLCiRjy23T/"
+        "https://www.instagram.com/reel/DgLCiRjy23T/",
+        "https://www.youtube.com/watch?v=Xw028y6_uVs"
       ]
     },
     {
@@ -2059,11 +2060,12 @@
       "status": "连载",
       "schedule_type": "官方公布",
       "schedule_detail": "官方公布第1～2集 2026-12-13（周日）21:00 KST 首播",
-      "last_ep_date": "2026-12-13",
+      "last_ep_date": "2026-12-20",
       "next_expected": "2026-12-13",
       "evidence": [
         "https://x.com/epris_bl/status/2129772904925774189",
-        "https://www.youtube.com/@epris_bl/shorts"
+        "https://www.youtube.com/@epris_bl/shorts",
+        "https://novelaplay.app/zh/series/6afef489da3782a78e6bd7c7"
       ]
     },
     {
@@ -2316,8 +2318,8 @@
       "title_zh": "爱在第一个谎言",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19，第 29 集 12-20（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/love-at-first-lie",
@@ -2342,8 +2344,8 @@
       "title_zh": "缺席",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "CLIFF 作品页：第 1 集 12-04，第 2 到 14 集和番外 1 都在 12-05，第 15 集 12-16，第 16 集 12-19（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "CLIFF 作品页：第 1 集 12-04，第 2 到 14 集和番外 1 都在 12-05，第 15 集 12-16，第 16 集 12-19，第 17 集 12-20（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-53l59z",
@@ -2493,13 +2495,14 @@
     {
       "id": 204,
       "title_zh": "名为你的旧习惯",
-      "status": "即将",
+      "status": "连载",
       "schedule_type": "官方公布",
       "schedule_detail": "官方角色预告写明 EP.01 于 2026-12-20 韩国时间 22:00（北京时间 21:00）上线",
-      "last_ep_date": "",
+      "last_ep_date": "2026-12-20",
       "next_expected": "2026-12-20",
       "evidence": [
-        "https://www.youtube.com/watch?v=fD0B5uALkAQ"
+        "https://www.youtube.com/watch?v=fD0B5uALkAQ",
+        "https://www.youtube.com/watch?v=aG1bcIkfzZs"
       ]
     },
     {
