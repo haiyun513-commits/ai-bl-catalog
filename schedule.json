@@ -119,15 +119,16 @@
       "id": 20,
       "title_zh": "虚张声势",
       "status": "连载",
-      "schedule_type": "未知",
-      "schedule_detail": "CLIFF 官方 X 2026-12-05 公告：EP.08 因审议机构内部指引变更未能如期上线，重启日期未公布；本季以 EP.08 收尾，第二季延后。原每月 7/17/27 日 21:00 KST 档期已停用；CLIFF 已出 7 集",
+      "schedule_type": "官方公布",
+      "schedule_detail": "CLIFF 作品页：正片 7 集、特别篇 4 支；官方写第 8 集因韩国审查延长，定于 2026-12-23 韩国时间 20:00（北京时间 19:00）先向全球付费公开。原每月 7/17/27 日档期已停用",
       "last_ep_date": "2026-12-07",
-      "next_expected": "",
+      "next_expected": "2026-12-23",
       "evidence": [
         "https://x.com/watchcliff/status/2129117614421193176",
         "https://www.youtube.com/watch?v=cMndHRl_bc0",
         "https://watchcliff.com/en/creator/watchcliff",
-        "https://blglflix.com/titles/call-my-bluff/"
+        "https://blglflix.com/titles/call-my-bluff/",
+        "https://watchcliff.com/zh-Hans/work/call-my-bluff"
       ]
     },
     {
@@ -883,11 +884,12 @@
       "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "",
-      "last_ep_date": "2026-12-13",
+      "last_ep_date": "2026-12-21",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en",
-        "https://www.youtube.com/watch?v=1RR9mZ_JGKg"
+        "https://www.youtube.com/watch?v=1RR9mZ_JGKg",
+        "https://watchcliff.com/zh-Hans/work/bare"
       ]
     },
     {
@@ -1210,7 +1212,7 @@
       "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "",
-      "last_ep_date": "2026-12-17",
+      "last_ep_date": "2026-12-21",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/two-much-to-handle"
@@ -1269,7 +1271,8 @@
       "evidence": [
         "https://www.youtube.com/watch?v=Nyz4qREWl20",
         "https://www.youtube.com/watch?v=twsJBU-NYMQ",
-        "https://aifilmflix.com/series/defiance?ep=1"
+        "https://aifilmflix.com/series/defiance?ep=1",
+        "https://www.youtube.com/watch?v=DA3FaKqEYfA"
       ]
     },
     {
@@ -1569,11 +1572,12 @@
       "title_zh": "逗你玩呢",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "已见EP.02（约14天前），未见后续完结证据",
-      "last_ep_date": "",
+      "schedule_detail": "官方 YouTube EP.03 2026-12-21（北京时间），NovelaPlay 同日上第 3 集；官方未公布更新周期",
+      "last_ep_date": "2026-12-21",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=c5c4r1CER3o"
+        "https://www.youtube.com/watch?v=c5c4r1CER3o",
+        "https://www.youtube.com/watch?v=YTw8ZbPfxYk"
       ]
     },
     {
@@ -1997,7 +2001,8 @@
       "next_expected": "",
       "evidence": [
         "https://x.com/edge_ofdreams/status/2130300576613179585",
-        "https://www.youtube.com/watch?v=dtbxHN1ZVyk"
+        "https://www.youtube.com/watch?v=dtbxHN1ZVyk",
+        "https://www.youtube.com/watch?v=INfaQ3skisA"
       ]
     },
     {
@@ -2033,11 +2038,12 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "2026-12-14",
+      "last_ep_date": "2026-12-20",
       "next_expected": "",
       "evidence": [
         "https://x.com/SweetieBLover/status/2129900047529591257",
-        "https://www.youtube.com/watch?v=nKiwAld5qAs"
+        "https://www.youtube.com/watch?v=nKiwAld5qAs",
+        "https://www.youtube.com/watch?v=6hk80zREG2Y"
       ]
     },
     {
@@ -2087,11 +2093,12 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "",
-      "last_ep_date": "2026-12-12",
+      "last_ep_date": "2026-12-21",
       "next_expected": "",
       "evidence": [
         "https://x.com/Lalidola_studio/status/2129841431850410153",
-        "https://www.youtube.com/watch?v=Lsa2kKTirNI"
+        "https://www.youtube.com/watch?v=Lsa2kKTirNI",
+        "https://www.youtube.com/watch?v=7nrNFPVv-HI"
       ]
     },
     {
@@ -2181,7 +2188,7 @@
       "status": "连载",
       "schedule_type": "未知",
       "schedule_detail": "EP.01 2026-12-11；官方未公布更新周期",
-      "last_ep_date": "2026-12-14",
+      "last_ep_date": "2026-12-21",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-99d154"
@@ -2246,15 +2253,16 @@
       "title_zh": "宜俊侑安",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线",
+      "last_ep_date": "2026-12-21",
       "next_expected": "2026-12-27",
       "evidence": [
         "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1",
         "https://www.youtube.com/watch?v=MoetIJlz5oo",
         "https://www.youtube.com/watch?v=2ztM02JzHlI",
         "https://www.youtube.com/watch?v=Cf_jbAC5k04",
-        "https://www.youtube.com/watch?v=sJM0DqFWoQc"
+        "https://www.youtube.com/watch?v=sJM0DqFWoQc",
+        "https://www.youtube.com/watch?v=glu7AvZG03E"
       ]
     },
     {
@@ -2664,6 +2672,139 @@
         "https://www.youtube.com/watch?v=sikpA3i8OwE",
         "https://www.youtube.com/watch?v=nUKKxKelSlk",
         "https://www.youtube.com/watch?v=mmvV1ygjf40"
+      ]
+    },
+    {
+      "id": 217,
+      "title_zh": "SWALLOWER",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 作品页：EP01 2026-12-19（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/swallower"
+      ]
+    },
+    {
+      "id": 218,
+      "title_zh": "情书",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "CLIFF 作品页：EP01 12-19、EP02 12-20、EP03 12-21（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-21",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/the-love-letter"
+      ]
+    },
+    {
+      "id": 219,
+      "title_zh": "WATCH ME SINK",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 作品页：EP01 2026-12-19（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-19",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/watch-me-sink"
+      ]
+    },
+    {
+      "id": 220,
+      "title_zh": "NET TOUCH",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方预告 2026-12-21（北京时间）；EP.01 日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=g3vncAfHHvU"
+      ]
+    },
+    {
+      "id": 221,
+      "title_zh": "NO MORE ROMANCE",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 01 2026-12-21（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-21",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=SGJdyIg5MmY"
+      ]
+    },
+    {
+      "id": 222,
+      "title_zh": "时薪两万韩元",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-20（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=J5sEoWmmX4M"
+      ]
+    },
+    {
+      "id": 223,
+      "title_zh": "Standing Here",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP01 2026-12-11（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-11",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=qN5QTPLGxck"
+      ]
+    },
+    {
+      "id": 224,
+      "title_zh": "兼职生是大楼主人",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 12-14、EP.02 12-21（都在周日，北京时间）；官方简介写每周更新，没写星期几",
+      "last_ep_date": "2026-12-21",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Gnj_wvwi9X0",
+        "https://www.youtube.com/watch?v=nmLPUM77tWc"
+      ]
+    },
+    {
+      "id": 225,
+      "title_zh": "我们不是我们的时候",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-12（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-12",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Pj4p6bY-BKQ"
+      ]
+    },
+    {
+      "id": 226,
+      "title_zh": "边界",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube 番外 SIDE STORY EP:01 2026-12-20（北京时间）；官方写 EP.01 于 12 月 25 日韩国时间 21:00（北京时间 20:00）公开",
+      "last_ep_date": "",
+      "next_expected": "2026-12-25",
+      "evidence": [
+        "https://www.youtube.com/watch?v=UepMOKEo6b4"
+      ]
+    },
+    {
+      "id": 227,
+      "title_zh": "终身不拭 谨贺新年",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 前传 Prequel 2026-12-21（北京时间）；EP.01 日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=83kqj3NzSRg"
       ]
     }
   ]
