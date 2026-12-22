@@ -669,6 +669,14 @@ dialog.sheet::backdrop { background: rgba(0, 0, 0, .6); }
 .sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
 .sheet-head h2 { font-size: 19px; }
 .sheet-close { border: 0; background: none; color: var(--dim); cursor: pointer; font-size: 14px; font-weight: 500; }
+.share-box { display: grid; gap: 12px; justify-items: center; }
+.share-tabs { display: flex; gap: 4px; }
+.share-stage { width: min(100%, 330px, calc((100dvh - 330px) * .75)); min-width: 210px; aspect-ratio: 3 / 4; display: grid; place-items: center; background: var(--bg); border-radius: 10px; overflow: hidden; }
+.share-stage img { width: 100%; height: 100%; -webkit-touch-callout: default; }
+.share-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.share-acts .btn { padding: 9px clamp(12px, 3.6vw, 18px); font-size: 15px; }
+.share-acts .btn:disabled { opacity: .4; cursor: default; }
+@media (hover: hover) { .share-tip { display: none; } }
 .sheet-form { display: grid; gap: 12px; }
 .sheet-note { color: var(--muted); font-size: 14px; font-weight: 500; }
 .field { display: grid; gap: 4px; font-size: 14px; font-weight: 500; color: var(--muted); }

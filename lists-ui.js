@@ -134,7 +134,9 @@ window.LUI = (() => {
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); return true; }
     catch {
-      const t = el('textarea'); t.value = text; document.body.append(t); t.select();
+      const t = el('textarea'); t.value = text;
+      // 弹窗开着时，弹窗外面的输入框选不中，要放进弹窗里
+      ([...document.querySelectorAll('dialog[open]')].pop() || document.body).append(t); t.select();
       let ok = false; try { ok = document.execCommand('copy'); } catch {}
       t.remove(); return ok;
     }
