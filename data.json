@@ -8490,6 +8490,122 @@
         "NovelaPlay"
       ],
       "research_note": "中文名据 NovelaPlay 官方中文页，平台标爱情·耽美、未完结、共 3 集。NovelaPlay 是 AI 剧平台，作品页没单独写 AI 声明。首播日期页面没给，查不到。地区待查。海报待补（https://assets.play.novela.so/thumbnails/6b22b8003efeec0745dd2d4f/zh.dcc82096-eb13-48b0-b856-c737d293e63b.webp ）。2026-12-22 欧珩核对，小文交件。"
+    },
+    {
+      "id": 232,
+      "title": "ONE CRASH, TWO WORLDS 원크래시, 투월즈",
+      "title_zh": "ONE CRASH, TWO WORLDS",
+      "title_en": "ONE CRASH, TWO WORLDS",
+      "title_orig": "원크래시, 투월즈",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "SecretTakeStudio",
+      "eps": "已更新 2 集，另有序章",
+      "rating": "",
+      "rating_num": null,
+      "description": "强力系刑警，代表理事，一场车祸撞开两个世界；裂缝那头，是陌生的 ABO 世界。",
+      "tags": [
+        "欧米茄宇宙",
+        "穿越",
+        "执着"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-12-16",
+      "links": {
+        "正片入口": "https://www.youtube.com/@SecretTakeStudio",
+        "作者动态": "https://x.com/mono_x_k"
+      },
+      "image": "covers/232-yt.jpg",
+      "thumbnail": "covers/v/232.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 332,
+      "added_at": "2026-12-22T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名。官方标题写 AI BL Drama。地区据制作方 X 账号资料自己填的「대한민국 서울」，YouTube 频道没写。首播按 EP.01 上传日，序章 12-13。频道简介说改编自作者自己的小说。海报为官方视频封面（序章）。2026-12-22 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 233,
+      "title": "夏天早已结束 여름은 오래전에 끝났다",
+      "title_zh": "夏天早已结束",
+      "title_en": "Summer Ended Long Ago",
+      "title_orig": "여름은 오래전에 끝났다",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "ilovecliche",
+      "eps": "已更新 1 集，另有序章",
+      "rating": "",
+      "rating_num": null,
+      "description": "都说爱起来谁都会变得最糟，那最糟的会是谁。故事从冬天讲起，他们的夏天慢慢补上。",
+      "tags": [
+        "冬天",
+        "慢热"
+      ],
+      "genres": [],
+      "aired": "2026-12-20",
+      "links": {
+        "正片入口": "https://www.youtube.com/@ilovecliche"
+      },
+      "image": "covers/233-yt.jpg",
+      "thumbnail": "covers/v/233.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 333,
+      "added_at": "2026-12-22T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为直译，非官方。官方标题写 [AI BL]。制作方没写所在地，地区记待查；官方没写类型，类型留空。首播按 EP.01 上传日，序章 12-15。海报为官方视频封面（EP.01）。2026-12-22 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 234,
+      "title": "疯批Alpha本部长 Unhinged Alpha",
+      "title_zh": "疯批Alpha本部长",
+      "title_en": "Unhinged Alpha",
+      "title_orig": "또라이 알파 본부장을 피해 사직서를 냈더니 감금당함",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Burn&Bloom",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "递完辞呈，一睁眼脚踝上多了条金锁链。想跑的 beta 新人，和不肯放人的 alpha 本部长。",
+      "tags": [
+        "欧米茄宇宙",
+        "执着",
+        "囚禁",
+        "上司下属"
+      ],
+      "genres": [
+        "职场"
+      ],
+      "aired": "2026-12-07",
+      "links": {
+        "正片入口": "https://www.youtube.com/@burnbloom_bl"
+      },
+      "image": "covers/234-yt.jpg",
+      "thumbnail": "covers/v/234.jpg",
+      "bili": "",
+      "pin": false,
+      "sort": 334,
+      "added_at": "2026-12-22T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名据官方视频的繁中标题「瘋批Alpha本部長」，英文名据官方英文标题，韩文简称「또알본」。地区据官方 YouTube 频道自己填的所在地（韩国）。官方简介写明用生成式 AI 制作。首播按 EP.01 上传日。海报为官方视频封面（横版 EP.01、竖版 EP.03）。2026-12-22 欧珩核对，啵啵 X 巡逻交件。"
     }
   ]
 }
