@@ -1627,7 +1627,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Richebourg Studio (리쉬부르 스튜디오)",
-      "eps": "13 集",
+      "eps": "已更新 14 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "寄宿学校击剑社，马修暗恋挚友伊安，越躲对方越逼近。",
@@ -1706,7 +1706,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "은밀하게 고요하게",
-      "eps": "3 集",
+      "eps": "已更新 4 集",
       "rating": "",
       "rating_num": null,
       "description": "十年后在世子嫔拣择场上，世子与初恋再次相遇。",
@@ -4778,7 +4778,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "PRIME BEFORE DAWN",
-      "eps": "5 集",
+      "eps": "已更新 5 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "",
@@ -4818,7 +4818,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "Halomarg Studio",
-      "eps": "已更新 21 集",
+      "eps": "已更新 22 集",
       "rating": "",
       "rating_num": null,
       "description": "薄荷糖初尝清冽微苦，咬碎后只剩失控的甜与刺痛。",
@@ -4975,7 +4975,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Naughty Jar（욕망의 항아리）",
-      "eps": "已更新 9 集",
+      "eps": "已更新 9 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "一夜情的对象第二天以新人身份进了他的队，若无其事地打招呼，暧昧与猜疑一起开始。",
@@ -6099,7 +6099,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "크럼블 스튜디오",
-      "eps": "已更新 3 集",
+      "eps": "已更新 4 集",
       "rating": "",
       "rating_num": null,
       "description": "四年前被英国首相甩掉的前男友，以在野党党首的身份回到了议会。",
@@ -6327,7 +6327,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Ongyeol Studio",
-      "eps": "已更新 3 集（竖屏短篇）",
+      "eps": "已更新 4 集（竖屏短篇）",
       "rating": "",
       "rating_num": null,
       "description": "《员工通道》的平行世界：名字一样的两个人，这回一个是大学生，一个是公务员，住在对门。",
@@ -6827,7 +6827,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "itsnormalla",
-      "eps": "已更新 29 集，另有特别篇 2 集（第 3、11 集和特别篇 18+）",
+      "eps": "已更新 30 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "纽约的亿万富豪，爱上一个漂亮又神秘的艺术生。到底是一见钟情，还是从谎言开始的。",
@@ -7082,7 +7082,7 @@
       "status": "即将",
       "region": "韩国",
       "studio": "BAD HABIT",
-      "eps": "未公布（目前只有概念片 OST）",
+      "eps": "未公布（目前有官方预告和概念片 OST）",
       "rating": "",
       "rating_num": null,
       "description": "碰到谁就会伤到谁的毒门年轻家主，这世上只有一个武官，是他碰得了的人。",
@@ -8332,6 +8332,164 @@
         "YouTube"
       ],
       "research_note": "中文名用官方汉字标题「終身不拭 謹賀新年」转简体。类型据官方简介「BL · 다크 판타지 · 로맨스」。制作方没写所在地，地区记待查。官方简介写明用生成式 AI 制作。海报待补（官方缩略图 https://i.ytimg.com/vi/83kqj3NzSRg/hqdefault.jpg ）。2026-12-21 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 228,
+      "title": "断层线 FAULT LINE",
+      "title_zh": "断层线",
+      "title_en": "FAULT LINE",
+      "title_orig": "단층선",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "BELL SCENE",
+      "eps": "未公布（目前只有概念片 CONCEPT PILOT）",
+      "rating": "",
+      "rating_num": null,
+      "description": "世界裂开的那天，两个人握住了彼此的手。末世里的生存恋爱。",
+      "tags": [
+        "末世",
+        "生存"
+      ],
+      "genres": [
+        "科幻"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@bellscene"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 328,
+      "added_at": "2026-12-22T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名「断层线」是官方标题里写的汉字名。官方视频简介写明 A BELL SCENE Original AI BL Project、CONCEPT PILOT，标签 #Survival #Apocalypse。跟《不合格监护人》（id 115）同一个制作方。制作方没写所在地，地区记待查；开播日期官方没给。海报待补（官方缩略图 https://i.ytimg.com/vi/4_YiJU3efoA/hqdefault.jpg ）。2026-12-22 欧珩核对，小文交件。"
+    },
+    {
+      "id": 229,
+      "title": "KICK MY ASS",
+      "title_zh": "KICK MY ASS",
+      "title_en": "KICK MY ASS",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "PROFANE FILM",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "美式足球队王牌是宥真最讨厌的人，万圣节匿名之夜，他却遇见了完美契合的陌生男人。",
+      "tags": [
+        "直球攻",
+        "傲娇受",
+        "对手",
+        "青春",
+        "暗恋"
+      ],
+      "genres": [
+        "校园",
+        "体育"
+      ],
+      "aired": "2026-12-20",
+      "links": {
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/kickmyass"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 329,
+      "added_at": "2026-12-22T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "CLIFF 简体中文页也只写 KICK MY ASS，没有中文名。CLIFF 作品页：12-14 先放出 93 秒的免费前导，EP.01「Not Easy」2026-12-20 19:00（北京时间）上线，18+ 需成人验证，内容未核。标签据 CLIFF 官方标签（직진공、까칠수、혐관、청춘、짝사랑）。制作方简介没写所在地，地区记待查。海报待补（https://watchcliff.com/api/assets/1f9b5493-d0a0-4afb-9d43-9182fae5ad18 ）。2026-12-22 欧珩核对，小文交件。"
+    },
+    {
+      "id": 230,
+      "title": "那年夏天，你和我 That Summer, You and I",
+      "title_zh": "那年夏天，你和我",
+      "title_en": "That Summer, You and I",
+      "title_orig": "그 여름, 너와 나",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "FANTAMANTIC",
+      "eps": "已更新 1 集，另有官方预告",
+      "rating": "",
+      "rating_num": null,
+      "description": "《毒杯》两位主角的 AU 青春恋爱：对爱疲惫的道英和对爱笨拙的泰河，在盛夏相爱。",
+      "tags": [
+        "初恋",
+        "青春",
+        "平行世界"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=QnH4FNx7gnk",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b13a69a7a4f5eb58b4797df"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 330,
+      "added_at": "2026-12-22T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名据 NovelaPlay 官方中文页。官方 EP.01 简介写明 FANTAMANTIC ORIGINAL、用生成式 AI 制作，是《毒杯》（id 10）泰河与道英的 AU 青春恋爱，不是《毒杯》的新一集。NovelaPlay 共 2 条 = 官方预告 + EP.01。地区跟《毒杯》同一制作方（韩国）。海报待补（NovelaPlay 预告缩略图 https://assets.play.novela.so/episode-thumbnails/6b13a7490976b75081c72753/display/4b492299-fe48-40b5-b946-cbb6c24165c2.webp ）。2026-12-22 欧珩核对，小文交件。"
+    },
+    {
+      "id": 231,
+      "title": "成名之吻 FAME KISS",
+      "title_zh": "成名之吻",
+      "title_en": "FAME KISS",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "RUBY SCENE（루비씬）",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "天才音乐人里奥去洛杉矶准备偶像出道，已有恋人的他，却对杰斯动了心。",
+      "tags": [
+        "偶像",
+        "旧识重逢"
+      ],
+      "genres": [
+        "演艺圈"
+      ],
+      "aired": null,
+      "links": {
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b22b8003efeec0745dd2d4f"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 331,
+      "added_at": "2026-12-22T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "NovelaPlay"
+      ],
+      "research_note": "中文名据 NovelaPlay 官方中文页，平台标爱情·耽美、未完结、共 3 集。NovelaPlay 是 AI 剧平台，作品页没单独写 AI 声明。首播日期页面没给，查不到。地区待查。海报待补（https://assets.play.novela.so/thumbnails/6b22b8003efeec0745dd2d4f/zh.dcc82096-eb13-48b0-b856-c737d293e63b.webp ）。2026-12-22 欧珩核对，小文交件。"
     }
   ]
 }
