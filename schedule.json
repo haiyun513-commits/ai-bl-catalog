@@ -2862,6 +2862,44 @@
       "evidence": [
         "https://novelaplay.app/zh/series/6b22b8003efeec0745dd2d4f"
       ]
+    },
+    {
+      "id": 232,
+      "title_zh": "ONE CRASH, TWO WORLDS",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-16、EP.02 2026-12-20（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=ZTaJfdFrquc",
+        "https://www.youtube.com/watch?v=QcFp6msEKZg"
+      ]
+    },
+    {
+      "id": 233,
+      "title_zh": "夏天早已结束",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-20（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=046xKLjDULk"
+      ]
+    },
+    {
+      "id": 234,
+      "title_zh": "疯批Alpha本部长",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方频道简介：每周一韩国时间 22:00（北京时间 21:00）更新；EP.03 2026-12-21 已上线",
+      "last_ep_date": "2026-12-21",
+      "next_expected": "2026-12-28",
+      "evidence": [
+        "https://www.youtube.com/@burnbloom_bl",
+        "https://www.youtube.com/watch?v=TLq4EJLnusE"
+      ]
     }
   ]
 }
