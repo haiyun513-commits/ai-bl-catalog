@@ -141,10 +141,10 @@ function shortDate(iso) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
-// 评分框里多一行「观众评分」，带 1-5 星分布
+// 评分框里多一行「喵爪评分」，带 1-5 星分布
 function audienceRow(box, st) {
   const row = el('div', 'rating-row audience-row' + (st && st.votes ? '' : ' is-empty'));
-  row.append(el('span', 'rating-source', '观众评分'));
+  row.append(el('span', 'rating-source', '喵爪评分'));
   const score = el('span', 'rating-score');
   if (st && st.votes) {
     score.append(el('strong', '', String(st.avg5)), el('small', '', ' / 5'));
@@ -365,7 +365,7 @@ async function boot() {
     root.append(el('p', 'message', '找不到这部剧。'));
     return;
   }
-  document.title = `${item.title_zh} · AI BL 韩欧目录`;
+  document.title = `${item.title_zh} · 喵爪剧库`;
 
   const favs = readSet(STORAGE_FAV);
   const seen = readSet(STORAGE_SEEN);

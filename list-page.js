@@ -18,7 +18,7 @@
     if (!list) return false;
     mine = list.owner && list.owner === L.myId();
     items = await L.items(id);
-    document.title = `${list.title} · 片单 · AI BL 韩欧目录`;
+    document.title = `${list.title} · 片单 · 喵爪剧库`;
     return true;
   }
 
