@@ -377,7 +377,7 @@ async function boot() {
 
   const panel = el('div', 'drama-panel');
   panel.append(el('h1', '', item.title_zh));
-  if (item.title_en) panel.append(el('p', 'drama-en', item.title_en));
+  if (item.title_en && item.title_en !== item.title_zh) panel.append(el('p', 'drama-en', item.title_en));
   if (item.title_orig) panel.append(el('p', 'drama-orig', item.title_orig));
   panel.append(ratingBlock(item));
 

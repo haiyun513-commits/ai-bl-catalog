@@ -68,7 +68,7 @@
       if (!Array.isArray(items) || !items.length) throw new Error();
       catalog = items.map(d => ({
         id: d.id, title: d.title_zh || d.title || d.title_orig || d.title_en,
-        names: [...titles, 'title'].map(k => titleKey(d[k])).filter(Boolean),
+        names: [...[...titles, 'title'].map(k => d[k]), ...(d.aliases || [])].map(titleKey).filter(Boolean),
         urls: Object.values(d.links || {}).map(urlKey).filter(Boolean),
       }));
       checkMatches(true);
