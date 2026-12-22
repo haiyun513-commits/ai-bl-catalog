@@ -327,7 +327,7 @@
       res.innerHTML = '';
       if (!q) return;
       const have = new Set(items.map(x => x.drama_id));
-      const hit = [...dmap.values()].filter(d => [d.title_zh, d.title_en, d.title_orig].join(' ').toLowerCase().includes(q)).slice(0, 8);
+      const hit = [...dmap.values()].filter(d => [d.title_zh, d.title_en, d.title_orig, ...(d.aliases || [])].join(' ').toLowerCase().includes(q)).slice(0, 8);
       if (!hit.length) res.append(el('li', 'sheet-note', '没搜到这部。'));
       hit.forEach(d => {
         const li = el('li');

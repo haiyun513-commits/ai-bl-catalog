@@ -293,7 +293,7 @@ function applyFilters() {
     if (activeGenre && !(item.genres || []).includes(activeGenre)) return false;
     if (activeTag && !(item.tags || []).includes(activeTag)) return false;
     if (!query) return true;
-    const hay = [item.title_zh, item.title_en, item.title_orig, item.description, item.studio, ...(item.genres || []), ...(item.tags || [])]
+    const hay = [item.title_zh, item.title_en, item.title_orig, ...(item.aliases || []), item.description, item.studio, ...(item.genres || []), ...(item.tags || [])]
       .join(' ').toLowerCase();
     return hay.includes(query);
   });
