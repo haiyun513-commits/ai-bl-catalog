@@ -196,7 +196,7 @@ function makeCard(item) {
   if (item.description) body.append(el('p', 'card-summary', item.description));
   body.append(el('p', 'rating', ratingText(item)));
   const au = audience.get(item.id);
-  if (au && au.votes) body.append(el('p', 'rating rating-audience', `观众 ★ ${au.avg5} / 5 · ${au.votes} 人`));
+  if (au && au.votes) body.append(el('p', 'rating rating-audience', `喵爪评分 ★ ${au.avg5} / 5 · ${au.votes} 人`));
 
   if (item.genres?.length || item.tags?.length) {
     const tags = el('div', 'card-tags');
