@@ -438,8 +438,8 @@
       "title_zh": "真话、假话，还有",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "EP.05 已于 2026-12 月初在官方 YouTube 上线；NovelaPlay 评论区多名观众称其为双周更新，但未核到官方明示档期与最近 3 集确切日期，不作推算",
-      "last_ep_date": "2026-12-06",
+      "schedule_detail": "EP.05 已于 2026-12 月初在官方 YouTube 上线；NovelaPlay 评论区多名观众称其为双周更新，但未核到官方明示档期与最近 3 集确切日期，不作推算；NovelaPlay 第 6 集 2026-12-22 扫到上线",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=2xpWkOlJf1g",
@@ -622,11 +622,12 @@
       "title_zh": "DO or DIE（镜外：绯簪）",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "创作者在CLIFF频道页称Do or Die规划三季，未完结",
-      "last_ep_date": "2026-12-11",
+      "schedule_detail": "创作者在CLIFF频道页称Do or Die规划三季，未完结；第二季《Do or Die 2（镜外：Cont.）》EP.1 2026-12-22 18:00（北京时间）在 CLIFF 上线",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
-        "https://watchcliff.com/en?view=channels"
+        "https://watchcliff.com/en?view=channels",
+        "https://watchcliff.com/zh-Hans/work/work-e5xf2a"
       ]
     },
     {
@@ -730,8 +731,8 @@
       "title_zh": "出口EXIT",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集",
-      "last_ep_date": "2026-12-17",
+      "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集；Episode 23 2026-12-22 13:25（北京时间）上线",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/work-qcy47q"
@@ -932,12 +933,13 @@
       "title_zh": "MY SEAT",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "CLIFF标注下一集条目（Episode 13）2026-12-08发布，为官方单集档期、无固定周期；该日期不晚于核查日，故next_expected按规则留空。CLIFF页显示Updated 12/3、共12集条目（S1+S2混合编号）",
-      "last_ep_date": "2026-12-16",
+      "schedule_detail": "CLIFF标注下一集条目（Episode 13）2026-12-08发布，为官方单集档期、无固定周期；该日期不晚于核查日，故next_expected按规则留空。CLIFF页显示Updated 12/3、共12集条目（S1+S2混合编号）；CLIFF S2 EP12 2026-12-22 17:00（北京时间）；官方 YouTube 同日到 S2 EP09",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/my-seat",
-        "https://watchcliff.com/en/creator/bellscene"
+        "https://watchcliff.com/en/creator/bellscene",
+        "https://www.youtube.com/watch?v=O-tAYZ6vsoU"
       ]
     },
     {
@@ -1648,11 +1650,12 @@
       "title_zh": "另一半",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "OFFON FILM仅见EPISODE 01公开，未见后续或完结证据",
-      "last_ep_date": "2026-12-13",
+      "schedule_detail": "OFFON FILM仅见EPISODE 01公开，未见后续或完结证据；EPISODE 05 2026-12-22 17:15（北京时间）",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=0GLNRzkLQwU"
+        "https://www.youtube.com/watch?v=0GLNRzkLQwU",
+        "https://www.youtube.com/watch?v=mGJwNVILK2M"
       ]
     },
     {
@@ -2056,12 +2059,13 @@
       "status": "连载",
       "schedule_type": "不定期",
       "schedule_detail": "只发Shorts，官方说通常先发YouTube、约一小时后发X",
-      "last_ep_date": "2026-12-20",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://x.com/TooMuchTaste_BL/status/2129503772636582377",
         "https://www.youtube.com/@toomuchtaste_bl/shorts",
-        "https://www.youtube.com/watch?v=TYuyMmZZMvE"
+        "https://www.youtube.com/watch?v=TYuyMmZZMvE",
+        "https://www.youtube.com/watch?v=KqCY2TthnRE"
       ]
     },
     {
@@ -2205,9 +2209,9 @@
       "title_zh": "枕边对手",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "CLIFF 作品页：第 1 集 12-03，第 2 集 12-12；WENSI 官方频道简介写「每十日更新，EP3 更新时间 12 月 22 日晚间 7 点整」（未标时区）",
-      "last_ep_date": "2026-12-12",
-      "next_expected": "2026-12-22",
+      "schedule_detail": "CLIFF 作品页：第 1 集 12-03，第 2 集 12-12；WENSI 官方频道简介写「每十日更新，EP3 更新时间 12 月 22 日晚间 7 点整」（未标时区）；EP.03 2026-12-22 18:00（北京时间）已上线",
+      "last_ep_date": "2026-12-22",
+      "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/bedside-rivals",
         "https://watchcliff.com/zh-Hans/creator/wensi-9192"
@@ -2259,8 +2263,8 @@
       "title_zh": "宜俊侑安",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线",
+      "last_ep_date": "2026-12-22",
       "next_expected": "2026-12-27",
       "evidence": [
         "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1",
@@ -2268,7 +2272,8 @@
         "https://www.youtube.com/watch?v=2ztM02JzHlI",
         "https://www.youtube.com/watch?v=Cf_jbAC5k04",
         "https://www.youtube.com/watch?v=sJM0DqFWoQc",
-        "https://www.youtube.com/watch?v=glu7AvZG03E"
+        "https://www.youtube.com/watch?v=glu7AvZG03E",
+        "https://www.youtube.com/watch?v=eCJ7lJDExWg"
       ]
     },
     {
@@ -2461,14 +2466,15 @@
       "title_zh": "疼痛伤害",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP.1 12-03、EP.2 12-04、EP.3 12-10、EP.4 12-14（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-14",
+      "schedule_detail": "官方 YouTube：EP.1 12-03、EP.2 12-04、EP.3 12-10、EP.4 12-14（北京时间）；官方未公布更新周期；EP.5 2026-12-22 17:24（北京时间）",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=xwo2-ymHBWo",
         "https://www.youtube.com/watch?v=EWXJbxZ7kzw",
         "https://www.youtube.com/watch?v=3WMhx6LXjrA",
-        "https://www.youtube.com/watch?v=ydWz16KP0WY"
+        "https://www.youtube.com/watch?v=ydWz16KP0WY",
+        "https://www.youtube.com/watch?v=F5os4pS_sTo"
       ]
     },
     {
@@ -2476,11 +2482,12 @@
       "title_zh": "黑色档案",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube：正式预告 12-10，EP.01 12-19（北京时间）；官方未公布更新周期",
+      "schedule_detail": "官方 YouTube：正式预告 12-10，EP.01 12-19（北京时间）；官方未公布更新周期；圣诞特别篇 2026-12-22 上线",
       "last_ep_date": "2026-12-19",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=it_BWby9-LY"
+        "https://www.youtube.com/watch?v=it_BWby9-LY",
+        "https://www.youtube.com/watch?v=eF1LeHmLkF8"
       ]
     },
     {
@@ -2608,12 +2615,13 @@
       "title_zh": "幻想曲",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube：EP.01 12-15、EP.02 12-18；官方写明第 3 集 2026-12-22，之后每周二韩国时间 21:00（北京时间 20:00）",
-      "last_ep_date": "2026-12-18",
-      "next_expected": "2026-12-22",
+      "schedule_detail": "官方 YouTube：EP.01 12-15、EP.02 12-18；官方写明第 3 集 2026-12-22，之后每周二韩国时间 21:00（北京时间 20:00）；EP.03 2026-12-22 20:00（北京时间）已上线",
+      "last_ep_date": "2026-12-22",
+      "next_expected": "2026-12-29",
       "evidence": [
         "https://www.youtube.com/watch?v=n0mCHKNy8Q4",
-        "https://www.youtube.com/watch?v=KjHSpVpV-9A"
+        "https://www.youtube.com/watch?v=KjHSpVpV-9A",
+        "https://www.youtube.com/watch?v=Yi9zzunrMVs"
       ]
     },
     {
@@ -2633,13 +2641,14 @@
       "title_zh": "公爵唯一的向导",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP.01 12-01、EP.02 12-08、EP.03 12-15，都在周二（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-15",
+      "schedule_detail": "官方 YouTube：EP.01 12-01、EP.02 12-08、EP.03 12-15，都在周二（北京时间）；官方未公布更新周期；EP.04 2026-12-22（北京时间）",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=EikC2DW7yLE",
         "https://www.youtube.com/watch?v=_KlrukCT20Q",
-        "https://www.youtube.com/watch?v=xlpAfU_Ouqg"
+        "https://www.youtube.com/watch?v=xlpAfU_Ouqg",
+        "https://www.youtube.com/watch?v=ykJubqnG47k"
       ]
     },
     {
@@ -2899,6 +2908,131 @@
       "evidence": [
         "https://www.youtube.com/@burnbloom_bl",
         "https://www.youtube.com/watch?v=TLq4EJLnusE"
+      ]
+    },
+    {
+      "id": 235,
+      "title_zh": "狐狸史话",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-21（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-21",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=MlaouMOin_I"
+      ]
+    },
+    {
+      "id": 236,
+      "title_zh": "LIMINAL",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 预告 2026-12-21（北京时间）；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=NW4dD59MmyQ"
+      ]
+    },
+    {
+      "id": 237,
+      "title_zh": "BAD MANNERS",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 角色片 2026-12-19、2026-12-22（北京时间）；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=JDsixXzDpRM",
+        "https://www.youtube.com/watch?v=I9kbifz67-o"
+      ]
+    },
+    {
+      "id": 238,
+      "title_zh": "Ache",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP1 2026-12-21（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-21",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=YMjtQU4cQe4"
+      ]
+    },
+    {
+      "id": 239,
+      "title_zh": "Pearl & Ryan",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 角色预告 2026-12-12（北京时间）；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=eOjH46KZj4E"
+      ]
+    },
+    {
+      "id": 240,
+      "title_zh": "雨还记得",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube：EP.01 2026-06-20，EP.10 2026-10-16，EP.11 2026-11-15（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-11-15",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=EdnzThx2Ayg",
+        "https://www.youtube.com/watch?v=i18EFFjAC18"
+      ]
+    },
+    {
+      "id": 241,
+      "title_zh": "NAME",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube：EP.01 2026-12-04，EP.02 2026-12-14；官方未公布更新周期",
+      "last_ep_date": "2026-12-14",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=ABC9SQUpAD0",
+        "https://www.youtube.com/watch?v=YzMy5vFk4b0"
+      ]
+    },
+    {
+      "id": 242,
+      "title_zh": "巡航中机身可能晃动",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube：ep.1 2026-12-18，ep.2 2026-12-20（北京时间）；官方 ep.2 简介写第 3 集周五上传，第 4 集起每 7 到 10 天一集",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "2026-12-25",
+      "evidence": [
+        "https://www.youtube.com/watch?v=Ky2eoq8-HCw",
+        "https://www.youtube.com/watch?v=3iBch9Q2XZw"
+      ]
+    },
+    {
+      "id": 243,
+      "title_zh": "CONTROL:017",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube EP01 2026-12-11 20:00（北京时间）；官方短视频写 EP.02 12 月 25 日韩国时间 21:00（北京时间 20:00）公开",
+      "last_ep_date": "2026-12-11",
+      "next_expected": "2026-12-25",
+      "evidence": [
+        "https://www.youtube.com/watch?v=QAEpL4xmgJo",
+        "https://www.youtube.com/shorts/ez118jTeasQ"
+      ]
+    },
+    {
+      "id": 244,
+      "title_zh": "Off Air",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "Heavenly 作品页写 12 月 25 日（周五）韩国时间 13:00（北京时间 12:00）起上线",
+      "last_ep_date": "",
+      "next_expected": "2026-12-25",
+      "evidence": [
+        "https://heavenly.tv/detail/1205/off-air"
       ]
     }
   ]
