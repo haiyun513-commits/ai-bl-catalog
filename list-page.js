@@ -69,7 +69,7 @@
     share.type = 'button';
     share.onclick = async () => {
       const url = new URL(listUrl(list.id), location.href).href;
-      if (items.length && window.AIBL_LIST_SHARE) return window.AIBL_LIST_SHARE.open(list, items, dmap, url);
+      if (items.length && window.AIBL_LIST_SHARE) return window.AIBL_LIST_SHARE.open(list, items, dmap, url, mine);
       msg.textContent = (await copy(`${list.title}｜${list.author} 整理的 AI BL 片单 ${url}`)) ? '链接复制好了，去粘贴给朋友吧。' : url;
     };
     if (mine) {
