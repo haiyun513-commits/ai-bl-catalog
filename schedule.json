@@ -136,9 +136,9 @@
       "title_zh": "越界",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "CLIFF 发布日期：EP.01 2026-11-02、EP.02 11-12、EP.03 11-22、EP.04 12-02，原先间隔 10 天；但 2026-12-12 CLIFF 仍只有 4 集（Updated 12/2），当天官方 YouTube 公开的是 EP.04，不是新一集。下一集日期未知",
+      "schedule_detail": "CLIFF 发布日期：EP.01 2026-11-02、EP.02 11-12、EP.03 11-22、EP.04 12-02，原先间隔 10 天；但 2026-12-12 CLIFF 仍只有 4 集（Updated 12/2），当天官方 YouTube 公开的是 EP.04，不是新一集。下一集日期未知；CLIFF 作品页：EP.05 定于 2026-12-24 19:00（北京时间）上线；EP.06 2027-01-05 全球公开，之后改为每周二更新；YouTube 公开日期未定",
       "last_ep_date": "2026-12-02",
-      "next_expected": "",
+      "next_expected": "2026-12-24",
       "evidence": [
         "https://watchcliff.com/en/work/out-of-line",
         "https://stringers.io/en/apps/play_com.netty.cliff.html",
@@ -189,15 +189,16 @@
       "title_zh": "T台宝贝",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "竖屏短篇：官方预告称 EP.1 于 2026-11-19 在 YouTube 首播；官方 Instagram 12-01 发 EP.04、12-05 发 EP.05、12-06 发 EP.06，YouTube 12-12 发 EP.7、12-13 发 EP.8、12-19 发 EP.9，间隔不规律，无官方固定档期",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "竖屏短篇：官方预告称 EP.1 于 2026-11-19 在 YouTube 首播；官方 Instagram 12-01 发 EP.04、12-05 发 EP.05、12-06 发 EP.06，YouTube 12-12 发 EP.7、12-13 发 EP.8、12-19 发 EP.9，间隔不规律，无官方固定档期；YouTube 12-22 发 EP.10",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=zjka3R-1qQ8",
         "https://www.instagram.com/reel/DgmMehkhlrl/",
         "https://www.youtube.com/watch?v=MnqHy7tkHDs",
         "https://www.youtube.com/watch?v=-G6RG-vE7iE",
-        "https://www.youtube.com/watch?v=tzvbGK69MVE"
+        "https://www.youtube.com/watch?v=tzvbGK69MVE",
+        "https://www.youtube.com/watch?v=geKCwqRCz3g"
       ]
     },
     {
@@ -1042,13 +1043,14 @@
       "title_zh": "My Lovable Boy",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "YouTube最新核到EP.22（EP.21、EP.20及EP.13-20合集亦在），未见finale标注；SCENEDIA旧快照记NovelaPlay版17集、Ongoing、Every Thu（Next expected Nov 19，已过期），该星期口径未获近3集确切日期验证，故不作推算",
-      "last_ep_date": "",
+      "schedule_detail": "YouTube最新核到EP.22（EP.21、EP.20及EP.13-20合集亦在），未见finale标注；SCENEDIA旧快照记NovelaPlay版17集、Ongoing、Every Thu（Next expected Nov 19，已过期），该星期口径未获近3集确切日期验证，故不作推算；官方 YouTube EP 23 2026-12-22 23:39（北京时间）上线",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=vVR6pWoOkx8",
         "https://www.youtube.com/watch?v=60D1gfiwsJY",
-        "https://scenedia.com/en/work/np-28-my-lovable-boy"
+        "https://scenedia.com/en/work/np-28-my-lovable-boy",
+        "https://www.youtube.com/watch?v=FcDPeyC4iXs"
       ]
     },
     {
@@ -1142,7 +1144,7 @@
       "title_zh": "水面之外",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube 频道公告「《물 밖에서》 시즌 2 연재 일정 안내」：第二季从 EP.08 接着第一季（EP.01–07）往下排，不定期连载；EP08 于 2026-12-12 在官方 YouTube 公开。下一集未公布日期",
+      "schedule_detail": "官方 YouTube 频道公告「《물 밖에서》 시즌 2 연재 일정 안내」：第二季从 EP.08 接着第一季（EP.01–07）往下排，不定期连载；EP08 于 2026-12-12 在官方 YouTube 公开。下一集未公布日期；NovelaPlay 2026-12-22 已见 EP.09（第二季第 2 集），上线日期页面没写",
       "last_ep_date": "2026-12-12",
       "next_expected": "",
       "evidence": [
@@ -1151,7 +1153,8 @@
         "https://novelaplay.app/s/6a9c274d52b9420fa35d5a03",
         "https://mydramalist.com/813608-out-of-the-water/episodes",
         "https://www.iq.com/album/out-of-water-2026-29wtnvecgkl?lang=en_us",
-        "https://neurowd.com/t/out-of-the-water"
+        "https://neurowd.com/t/out-of-the-water",
+        "https://novelaplay.app/zh/series/6a9c274d52b9420fa35d5a03"
       ]
     },
     {
@@ -1326,10 +1329,12 @@
       "title_zh": "OFFSIDE",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-12",
+      "schedule_detail": "CLIFF：EP.13 2026-12-22 19:05（北京时间）上线",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/offside"
+      ]
     },
     {
       "id": 115,
@@ -1364,14 +1369,15 @@
       "title_zh": "近距离接触",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-12",
+      "schedule_detail": "官方 YouTube EP.10 2026-12-22 22:39（北京时间）上线",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=8UorkXaK2Vk",
         "https://www.youtube.com/watch?v=a6UNjBdPosE",
         "https://novelaplay.app/series/6b10113e9487345d9e23c40e",
-        "https://www.youtube.com/watch?v=OK3LFjzn1Mk"
+        "https://www.youtube.com/watch?v=OK3LFjzn1Mk",
+        "https://www.youtube.com/watch?v=Dnkq-WLRSbc"
       ]
     },
     {
@@ -1536,11 +1542,12 @@
       "title_zh": "我将救赎",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "NovelaPlay 官方页标连载，第二季《具元哈利》已上 3 集，页面未写更新日期和更新节奏",
+      "schedule_detail": "NovelaPlay 官方页标连载，第二季《具元哈利》已上 4 集（2026-12-23 核），页面未写更新日期和更新节奏",
       "last_ep_date": "",
       "next_expected": "",
       "evidence": [
-        "https://novelaplay.app/zh/series/6aedba9cf7cf4749ee4c7d34"
+        "https://novelaplay.app/zh/series/6aedba9cf7cf4749ee4c7d34",
+        "https://novelaplay.app/zh/series/6aa17886e5710b2a1726deb1"
       ]
     },
     {
@@ -2263,8 +2270,8 @@
       "title_zh": "宜俊侑安",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线",
-      "last_ep_date": "2026-12-22",
+      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线；第二季第 4 集 YouTube 2026-12-23 上线",
+      "last_ep_date": "2026-12-23",
       "next_expected": "2026-12-27",
       "evidence": [
         "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1",
@@ -2273,7 +2280,8 @@
         "https://www.youtube.com/watch?v=Cf_jbAC5k04",
         "https://www.youtube.com/watch?v=sJM0DqFWoQc",
         "https://www.youtube.com/watch?v=glu7AvZG03E",
-        "https://www.youtube.com/watch?v=eCJ7lJDExWg"
+        "https://www.youtube.com/watch?v=eCJ7lJDExWg",
+        "https://www.youtube.com/watch?v=fad229AUMpk"
       ]
     },
     {
@@ -2337,8 +2345,8 @@
       "title_zh": "爱在第一个谎言",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19，第 29 集 12-20，第 30 集 12-21（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19，第 29 集 12-20，第 30 集 12-21，第 31 集 12-22（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/love-at-first-lie",
@@ -2350,8 +2358,8 @@
       "title_zh": "纯粹执念",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "制作方 CLIFF 主页写明每周更新（매주 새 에피소드 공개），没说周几。第 1 集 12-13，第 2 集 12-14，第 3 集 12-17（北京时间）",
-      "last_ep_date": "2026-12-17",
+      "schedule_detail": "制作方 CLIFF 主页写明每周更新（매주 새 에피소드 공개），没说周几。第 1 集 12-13，第 2 集 12-14，第 3 集 12-17，第 4 集 12-23（北京时间）",
+      "last_ep_date": "2026-12-23",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/pure-obsession",
@@ -3033,6 +3041,19 @@
       "next_expected": "2026-12-25",
       "evidence": [
         "https://heavenly.tv/detail/1205/off-air"
+      ]
+    },
+    {
+      "id": 245,
+      "title_zh": "白夜",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube：EP.01 12-10、EP.02 12-17（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-17",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=yM3IRXeDPuI",
+        "https://www.youtube.com/watch?v=lydSCzaRzY8"
       ]
     }
   ]

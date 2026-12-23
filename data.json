@@ -616,7 +616,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Beluluga Film",
-      "eps": "已更新 9 集（YouTube 竖屏版，总集数未核实）",
+      "eps": "已更新 10 集（YouTube 竖屏版，总集数未核实）",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "《夜曲》角色的现代时装平行短篇。",
@@ -2186,7 +2186,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "SugarCube",
-      "eps": "22 集",
+      "eps": "已更新 23 集",
       "rating": "",
       "rating_num": null,
       "description": "飞行员 Ren 与相差十二岁的大学生 Haru 再次同住，各怀心事，感情慢慢起了变化。",
@@ -2472,7 +2472,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "MOVEND Studios",
-      "eps": "第一季 7 集，第二季已更新 1 集",
+      "eps": "第一季 7 集，第二季已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "一个不敢下水，一个不敢靠近人，两人在水之外重新学会活着。",
@@ -2993,7 +2993,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "OGAM AUDIO",
-      "eps": "第一季 6 集，第二季已更新 3 集，另有特别篇",
+      "eps": "第一季 6 集，第二季已更新 4 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "",
@@ -3230,7 +3230,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Aeham Entertainment（애햄엔터테인먼트）",
-      "eps": "4 集",
+      "eps": "YouTube 版 10 集完结；扩展版 NovelaPlay 已更新 4 集，另有特别篇 2 支",
       "rating": "",
       "rating_num": null,
       "description": "吊车尾丘比特误射自己，爱上总躲开箭的大学生。",
@@ -4357,7 +4357,7 @@
       "title": "僵局 IMPASSE",
       "title_zh": "僵局",
       "title_en": "IMPASSE",
-      "title_orig": "",
+      "title_orig": "임패스",
       "date": null,
       "status": "连载",
       "region": "待查",
@@ -4377,7 +4377,8 @@
         "奇幻"
       ],
       "links": {
-        "正片入口": "https://watchcliff.com/zh-Hans/work/work-my1bcy"
+        "正片入口": "https://watchcliff.com/zh-Hans/work/work-my1bcy",
+        "YouTube 正片": "https://www.youtube.com/@blackbirdtothesky"
       },
       "image": "covers/74-impasse.jpg",
       "thumbnail": "covers/74-impasse.jpg",
@@ -4388,9 +4389,10 @@
       "ratings": [],
       "my_rating": null,
       "platforms": [
-        "CLIFF"
+        "CLIFF",
+        "YouTube"
       ],
-      "research_note": "集数1据CLIFF首页卡片（「最新集数」显示First Contact为首集）。地区未填：制作方所在地未核实。缺：原名、标签、剧集页链接。"
+      "research_note": "集数1据CLIFF首页卡片（「最新集数」显示First Contact为首集）。地区未填：制作方所在地未核实。缺：原名、标签、剧集页链接。 2026-12-23 欧珩核对小文交件：原名据官方 YouTube 标题「임패스 IMPASSE」；YouTube 频道 @blackbirdtothesky 由 foxtrot 的 CLIFF 创作者页标为「IMPASSE (Youtube)」。"
     },
     {
       "id": 76,
@@ -4950,7 +4952,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "studio kiwi",
-      "eps": "已更新 12 集（CLIFF 合并为 8 集上线）",
+      "eps": "已更新 13 集（CLIFF 合并为 9 集上线）",
       "rating": "",
       "rating_num": null,
       "description": "自幼相伴的道兼与宥镇重逢，越过熟悉关系的界线。",
@@ -4989,7 +4991,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Naughty Jar（욕망의 항아리）",
-      "eps": "已更新 9 集，另有特别篇",
+      "eps": "已更新 10 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "一夜情的对象第二天以新人身份进了他的队，若无其事地打招呼，暧昧与猜疑一起开始。",
@@ -6237,7 +6239,8 @@
       ],
       "aired": "2026-11-10",
       "links": {
-        "正片入口": "https://www.youtube.com/@UNMADESCENE"
+        "正片入口": "https://www.youtube.com/@UNMADESCENE",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b0503d24be79145dc95d4e1"
       },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
@@ -6248,7 +6251,8 @@
       "ratings": [],
       "my_rating": null,
       "platforms": [
-        "YouTube"
+        "YouTube",
+        "NovelaPlay"
       ],
       "research_note": "中文名为直译，非官方。频道自述用 AI 制作的原创 BL。官方 YouTube 订阅源：EP.01 2026-11-10、EP.02 2026-11-24、EP.03 2026-12-08（均为北京时间晚 9 点），总集数未公布。官方 X 未找到。类型据官方标签 #IdolBL。 海报待补（官方缩略图 https://i.ytimg.com/vi/CO692RsxsXA/hqdefault.jpg）。啵啵 2026-12-09 X巡逻交件，欧珩核对。"
     },
@@ -6625,7 +6629,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "로베",
-      "eps": "第一季 11 集完结，第二季已更新 3 集",
+      "eps": "第一季 11 集完结，第二季已更新 4 集",
       "rating": "",
       "rating_num": null,
       "description": "新人侑安家里漏水，没地方睡，面无表情的组长宜俊把自己家借给他住一个月，条件是在家不许叫组长。",
@@ -6841,7 +6845,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "itsnormalla",
-      "eps": "已更新 30 集，另有特别篇",
+      "eps": "已更新 31 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "纽约的亿万富豪，爱上一个漂亮又神秘的艺术生。到底是一见钟情，还是从谎言开始的。",
@@ -6882,7 +6886,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "성경김",
-      "eps": "已更新 3 集，另有外传 1 支（第 2 集和外传 18+）",
+      "eps": "已更新 4 集，另有外传 1 支（第 2 集和外传 18+）",
       "rating": "",
       "rating_num": null,
       "description": "伦敦芭蕾舞团的新人舞者艾利，搭档偏偏是小时候认识、却瞒着不说的明星舞者，身边还有一个越来越放不下他的人。",
@@ -8980,6 +8984,46 @@
         "Heavenly"
       ],
       "research_note": "简介据 Heavenly 作品页英文简介；页面标 AI、BL、Korea、10 集，「Korea」是作品标签，制作方页面上没写，地区记待查。页面年份标 2025，跟这次 12-25 上线的关系没核清。标签据页面标签 Younger × Older、아저씨수 和简介里的 obsession。海报待补。2026-12-22 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 245,
+      "title": "白夜 백야",
+      "title_zh": "白夜",
+      "title_en": "",
+      "title_orig": "백야",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "딸기파이 (Strawberrypie)",
+      "eps": "已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "向导宇宙短剧：金毛大狗般的外国能力者，遇上带刺猫系的黑发韩国向导。",
+      "tags": [
+        "向导哨兵",
+        "金毛攻",
+        "傲娇受"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-12-10",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=yM3IRXeDPuI",
+        "作者动态": "https://x.com/strawberrypiebl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 345,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名用官方标题里的汉字「白夜」，官方没给英文名。简介据 EP.01 官方说明（#가이드버스，골든리트리버 금발외국인에스퍼공 X 까칠고양이 흑발한국인가이드수）。标题标 AI BL DRAMA。跟《CRUSH ON YOU》（id 216）同一制作方，制作方没写所在地，地区记待查。首播按官方 YouTube EP.01 上传时间 2026-12-10 23:14（北京时间），小文交件写的 12-11 是第三方口径。海报待补。2026-12-23 欧珩核对，小文交件。"
     }
   ]
 }
