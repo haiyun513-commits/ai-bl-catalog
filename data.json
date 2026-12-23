@@ -725,7 +725,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "DIRTY PLAY",
-      "eps": "已更新 7 集",
+      "eps": "已更新 8 集",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "赛车与对手纠缠。",
@@ -1295,7 +1295,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "HALFLIGHT STUDIO",
-      "eps": "已更新 6 集，另有特别篇",
+      "eps": "已更新 7 集，另有特别篇",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "短篇完结作。",
@@ -3149,7 +3149,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "RI studio",
-      "eps": "已更新 8 集",
+      "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
       "description": "想和好友多待一会儿，他把人约到家里；越走越近，心意也越来越藏不住。",
@@ -6039,7 +6039,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "자급자족 취향과다",
-      "eps": "竖屏短剧，已更新 22 集（总集数未核实）",
+      "eps": "竖屏短剧，已更新 22 集（总集数未核实），另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "濒临暴走的时候，能让他平静下来的向导只有那一个人。全剧是竖屏短片。",
@@ -6263,10 +6263,10 @@
       "title_en": "Tangled By Chance",
       "title_orig": "",
       "date": null,
-      "status": "连载",
+      "status": "完结",
       "region": "待查",
       "studio": "Heat Fiction",
-      "eps": "已更新 8 集",
+      "eps": "9 集",
       "rating": "",
       "rating_num": null,
       "description": "纽约的大学校园里，Ethan 和 Jae 偶然相遇，目光越停越久，感情越来越说不清。",
@@ -6505,7 +6505,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "李肚子圆嘟嘟",
-      "eps": "已更新 5 集（第 3、5 集 18+）",
+      "eps": "已更新 6 集（第 3、5 集 18+），另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "终年阴雨的雷恩福德，新来的学生埃文，被一个活了两百年、还在假装学生的吸血鬼救下。",
@@ -7180,7 +7180,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "project_PJ",
-      "eps": "已更新 2 集",
+      "eps": "已更新 2 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "次元出入境管理局的探员要遣返一个非法入境者。他上报说人跑了，其实人就在他怀里。",
@@ -7534,10 +7534,10 @@
       "title_en": "Eight Weeks",
       "title_orig": "八週間の恋人",
       "date": null,
-      "status": "连载",
+      "status": "完结",
       "region": "日本",
       "studio": "Hanatate Love Stories",
-      "eps": "已更新 7 集",
+      "eps": "8 集",
       "rating": "",
       "rating_num": null,
       "description": "镰仓小面包店的年轻店主，拉住每周六从东京来的客人：这八周，请做我的男朋友。",
@@ -8672,10 +8672,10 @@
       "title_en": "LIMINAL",
       "title_orig": "",
       "date": null,
-      "status": "即将",
+      "status": "连载",
       "region": "待查",
       "studio": "Little Film Diary",
-      "eps": "未公布（目前只有预告）",
+      "eps": "已更新 1 集",
       "rating": "",
       "rating_num": null,
       "description": "",
@@ -8695,7 +8695,8 @@
       "platforms": [
         "YouTube"
       ],
-      "research_note": "官方预告标题写 AI BL DRAMA，简介写明用 AI 制作；还没有剧情简介。频道简介写更新日程未定。交件里的标签出自粉丝帖，没采用。海报待补（官方缩略图 https://i.ytimg.com/vi/NW4dD59MmyQ/hqdefault.jpg ）。2026-12-22 欧珩核对，啵啵 X 巡逻交件。"
+      "research_note": "官方预告标题写 AI BL DRAMA，简介写明用 AI 制作；还没有剧情简介。频道简介写更新日程未定。交件里的标签出自粉丝帖，没采用。海报待补（官方缩略图 https://i.ytimg.com/vi/NW4dD59MmyQ/hqdefault.jpg ）。2026-12-22 欧珩核对，啵啵 X 巡逻交件。 2026-12-23 欧珩核对 EP.01（啵啵 X 巡逻交件）：状态改连载。",
+      "aired": "2026-12-22"
     },
     {
       "id": 237,
@@ -9024,6 +9025,703 @@
         "YouTube"
       ],
       "research_note": "中文名用官方标题里的汉字「白夜」，官方没给英文名。简介据 EP.01 官方说明（#가이드버스，골든리트리버 금발외국인에스퍼공 X 까칠고양이 흑발한국인가이드수）。标题标 AI BL DRAMA。跟《CRUSH ON YOU》（id 216）同一制作方，制作方没写所在地，地区记待查。首播按官方 YouTube EP.01 上传时间 2026-12-10 23:14（北京时间），小文交件写的 12-11 是第三方口径。海报待补。2026-12-23 欧珩核对，小文交件。"
+    },
+    {
+      "id": 246,
+      "title": "聚光灯背后 BEHIND THE SPOTLIGHT",
+      "title_zh": "聚光灯背后",
+      "title_en": "BEHIND THE SPOTLIGHT",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "딸기파이 (Strawberrypie)",
+      "eps": "已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "aired": "2026-12-09",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=H0XRBt0kVY8",
+        "作者动态": "https://x.com/strawberrypiebl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 346,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按英文名译，官方只有英文名。两集标题都标 AI BL DRAMA，简介只有话题标签，官方没写剧情，简介、类型、标签留空。跟《白夜》（id 245）同一制作方，频道没写所在地，地区记待查。EP.01 2026-12-09 23:08、EP.02 12-19 23:00（北京时间）。海报待补。2026-12-23 欧珩核对，小文交件。"
+    },
+    {
+      "id": 247,
+      "title": "白天与夜晚的你 낮과 밤의 너",
+      "title_zh": "白天与夜晚的你",
+      "title_en": "",
+      "title_orig": "낮과 밤의 너",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "오늘도 남남",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "白天装作不认识，夜里却像换了个人；丢了的钥匙扣，也许就在一米之外。",
+      "tags": [
+        "双面"
+      ],
+      "genres": [],
+      "aired": "2026-09-22",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=AwhhR3yT7bU"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 347,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译，官方没给中文名和英文名。三集标题都标 AI BL 드라마。简介据 EP.01–03 官方标题和说明。地区据官方 YouTube 频道页标的国家 South Korea。频道 10-07 之后改发《도련님의 은밀한 금지 조항》，这部没标完结。海报待补。2026-12-23 欧珩核对，小文交件。"
+    },
+    {
+      "id": 248,
+      "title": "橙味苦精 ORANGE BITTERS",
+      "title_zh": "橙味苦精",
+      "title_en": "ORANGE BITTERS",
+      "title_orig": "오렌지 비터스",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "BITTERS 비터스",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [
+        "校园"
+      ],
+      "aired": "2026-12-23",
+      "links": {
+        "正片入口": "https://www.youtube.com/@bittersstudio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 348,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按英文名译。EP.01 简介只有「1화입니다」，没写剧情，简介留空。第二支预告写「AI로 제작한 캠퍼스 BL 드라마」，类型据此记校园。地区据官方 YouTube 频道页标的国家 South Korea。EP.01 2026-12-23 10:13（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 249,
+      "title": "鬼火 Ghost Lights",
+      "title_zh": "鬼火",
+      "title_en": "Ghost Lights",
+      "title_orig": "도깨비불",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "BLACK CAT FILM",
+      "eps": "已更新 1 集，另有角色介绍",
+      "rating": "",
+      "rating_num": null,
+      "description": "失去母亲那天，被追捕的青年逃进传说鬼火会迷惑人的山里，遇见了不老不死的鬼怪。",
+      "tags": [
+        "鬼怪"
+      ],
+      "genres": [
+        "奇幻",
+        "古装"
+      ],
+      "aired": "2026-12-23",
+      "links": {
+        "正片入口": "https://www.youtube.com/@BLACK_CAT_FILM"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 349,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名用官方话题标签里的「鬼火」。EP.01 简介写「한국의 도깨비 설화를 모티브로 한 AI 판타지 사극」，类型据此记奇幻、古装；频道简介写一人制作、所有视频用 AI 工具制作。地区据官方 YouTube 频道页标的国家 South Korea。EP.01 2026-12-23 11:15（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 250,
+      "title": "失焦 OUT OF FOCUS",
+      "title_zh": "失焦",
+      "title_en": "OUT OF FOCUS",
+      "title_orig": "아웃포커스",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "보이즈로그 Boys' Log",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "镜头前连眼神都不对上的两名团员，却在跟拍四年的站姐镜头里露出没人知道的一面。",
+      "tags": [
+        "偶像",
+        "站姐"
+      ],
+      "genres": [
+        "演艺圈"
+      ],
+      "aired": "2026-12-22",
+      "links": {
+        "正片入口": "https://www.youtube.com/@boyslogbl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 350,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译。第 1 话简介写偶像团体 CRESCENT 两名成员和站姐的故事，「이 영상은 AI로 제작된 픽션입니다」。地区据官方 YouTube 频道页标的国家 South Korea。第 1 话 2026-12-22 17:00（北京时间），简介写第 2 话 12/29（周二）18:00，没写时区。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 251,
+      "title": "那截袖口 By the Sleeve",
+      "title_zh": "那截袖口",
+      "title_en": "By the Sleeve",
+      "title_orig": "그소매",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "일부러엔지 NG on Purpose",
+      "eps": "已更新 6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "七点打烊的修改店里，青年遇见袖口总是散开的男人，两条时间线就此交错。",
+      "tags": [
+        "修改店",
+        "时间交错"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-11-20",
+      "links": {
+        "正片入口": "https://www.youtube.com/@onpurposeng"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 351,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译，英文名用官方标题里的 By the Sleeve。第 1 话简介写「일곱 시에 문을 닫는 작은 수선집에서 시작되는 잔잔한 판타지 BL」「이 드라마는 AI로 만들었어요」，原作是作者自己写的网络小说《그 소매 어제 고쳤는데요》。标签「时间交错」据第 6 话简介 1999 年和 27 年后两条线。地区据官方 YouTube 频道页标的国家 South Korea。第 1 话 2026-11-20 14:59，第 6 话 12-23 16:00（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 252,
+      "title": "黑衣护卫 검은 호위",
+      "title_zh": "黑衣护卫",
+      "title_en": "",
+      "title_orig": "검은 호위",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "AI Movie Track",
+      "eps": "已更新 6 集，另有外传",
+      "rating": "",
+      "rating_num": null,
+      "description": "护卫接到「初雪之前取王性命」的密令；王嘴上说他只是工具，却天天给他留一盏茶。",
+      "tags": [
+        "君王与护卫",
+        "身份差",
+        "执着攻"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "aired": "2026-11-14",
+      "links": {
+        "正片入口": "https://www.youtube.com/@AI무비트랙"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 352,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译，官方标题没有英文名。EP.01 标题写「사극 BL」，简介写「AI 도구로 제작되었으며, 등장인물과 사건은 모두 허구입니다」。标签据官方简介「무심공 · 집착공 왕 × 헌신수 · 강수 호위 / 신분차」。另有外传 EP01 和番外短片。地区据官方 YouTube 频道页标的国家 South Korea。EP.01 2026-11-14 10:00，EP.06 12-20 12:00（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 253,
+      "title": "经纪人太帅了 My Manager Is Too Handsome",
+      "title_zh": "经纪人太帅了",
+      "title_en": "My Manager Is Too Handsome",
+      "title_orig": "매니저가 너무 잘생김",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "Snowverse Studio",
+      "eps": "已更新 4 集，另有番外",
+      "rating": "",
+      "rating_num": null,
+      "description": "想当顶流的演员身边，经纪人比他还抢眼，而且这位经纪人不只是长得帅。",
+      "tags": [
+        "经纪人",
+        "演员"
+      ],
+      "genres": [
+        "奇幻",
+        "喜剧",
+        "演艺圈"
+      ],
+      "aired": "2026-10-01",
+      "links": {
+        "正片入口": "https://www.youtube.com/@Snowverse.Studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 353,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译。EP.4 简介写「AI로 제작한 판타지 BL 코미디 시리즈」，类型据此记奇幻、喜剧，主角是演员和经纪人记演艺圈；写「5화 제작 중」。编剧导演制作박현철。地区据官方 YouTube 频道页标的国家 South Korea。EP.1 2026-10-01 14:48，EP.4 12-23 15:13（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 254,
+      "title": "登录我们 Log in to Us",
+      "title_zh": "登录我们",
+      "title_en": "Log in to Us",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "군밤토리 GunbamTori",
+      "eps": "已更新 4 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "网游停服前，他终于答应和公会好友线下见面，结果喝到断片，第二天在陌生的地方醒来。",
+      "tags": [
+        "网游",
+        "前后辈"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "aired": "2026-12-02",
+      "links": {
+        "正片入口": "https://www.youtube.com/@roastbamtory",
+        "作者动态": "https://x.com/roastbamtory"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 354,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按英文名译。简介据 EP.1 官方说明；EP.4 简介写「같은 학교, 같은 과」，类型记校园；写「본 콘텐츠는 AI 기술을 활용하여 제작된 창작물입니다」。X 账号简介挂了这个 YouTube 频道，是制作方本人。频道页没标国家，地区记待查。EP.1 2026-12-02 17:00（北京时间），官方写每周三韩国时间 18:00 更新。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 255,
+      "title": "Slow Leak",
+      "title_zh": "Slow Leak",
+      "title_en": "Slow Leak",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "ROOTLOOK",
+      "eps": "已更新 2 集，另有 2 集序章",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "多攻一受",
+        "美人受",
+        "年下攻"
+      ],
+      "genres": [],
+      "aired": "2026-12-05",
+      "links": {
+        "正片入口": "https://www.youtube.com/@ROOTLOOK00"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 355,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "官方标题标 AI BL；简介只有话题标签「다공일수 미인수 연하공」，标签据此，没写剧情，简介和类型留空。频道页没标国家，地区记待查。序章 11-17、11-23，Ep.01 2026-12-05 22:30，Ep.02 12-14 19:02（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 256,
+      "title": "乙方立场 을의 입장",
+      "title_zh": "乙方立场",
+      "title_en": "",
+      "title_orig": "을의 입장",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "리고",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "花心攻",
+        "暗恋受"
+      ],
+      "genres": [],
+      "aired": "2026-12-22",
+      "links": {
+        "正片入口": "https://www.youtube.com/channel/UCcu6PzX58ZKzS4bGNeYkN1Q"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 356,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译。标题标 AI BL；EP.1 简介只有「서도현 × 윤이설 / 문란공 × 짝사랑수」，标签据此，没写剧情，简介和类型留空。同频道还有《질식》《버릇없는 순애》《여름날의 실수》，目录里都没有。频道页没标国家，地区记待查。EP.1 2026-12-22 14:59（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 257,
+      "title": "京城夜会 경성야회",
+      "title_zh": "京城夜会",
+      "title_en": "",
+      "title_orig": "경성야회",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "SOONMOO STUDIO",
+      "eps": "已更新上篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "1930 年代的京城，宴会正盛的夜里，两个男人相遇了。",
+      "tags": [
+        "京城",
+        "1930年代"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "aired": "2026-12-22",
+      "links": {
+        "正片入口": "https://www.youtube.com/@bysoonmoo"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 357,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名用官方标题里的汉字「京城夜會」。简介据官方说明「1930년대 경성 / 화려한 연회가 한창인 밤, 경화루에서 마주한 두 사내」，写「AI 기반 창작 픽션 콘텐츠」。标题写「(上)」，下篇日期未公布。地区据官方 YouTube 频道页标的国家 South Korea。上篇 2026-12-22 07:31（北京时间）。同频道另有短篇《메론 소다 블랑》，目录里没有。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 258,
+      "title": "专有 POSSESSION",
+      "title_zh": "专有",
+      "title_en": "POSSESSION",
+      "title_orig": "전유",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "로에(ROE)",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "分不清爱和占有的男人，和拼命想逃离这份爱的男人。",
+      "tags": [
+        "执着",
+        "占有欲"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@lovelyRoe"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 358,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名用官方标题里的汉字「專有」，英文名用官方写法 POSSESSION。预告简介写「해당 영상은 AI로 제작한 허구의 인물, 허구의 장소, 허구의 이야기 입니다」，话题 #집착 #소유욕。频道页没标国家，地区记待查。预告 2026-12-22 18:43（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 259,
+      "title": "十七岁的某一天 열일곱의 어느 날",
+      "title_zh": "十七岁的某一天",
+      "title_en": "",
+      "title_orig": "열일곱의 어느 날",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "OMO",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "十七岁樱花飘落的四月，韩国转学生来到日本海边小镇，有个少年的心渐渐被他吸引。",
+      "tags": [
+        "初恋",
+        "转学生"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@OMO_BL"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 359,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按官方日文标题「十七歳のある日」。预告简介写「본 영상은 AI 기술을 활용하여 제작한 오리지널 창작 드라마의 트레일러입니다」。故事是高中生，类型记校园。地区据官方 YouTube 频道页标的国家 South Korea。预告 2026-12-22 16:49（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 260,
+      "title": "6.75m 你与我 6.75m 너와 나 US",
+      "title_zh": "6.75m 你与我",
+      "title_en": "",
+      "title_orig": "6.75m 너와 나 US",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "REDZONE STUDIO 레드존 스튜디오",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "儿时彼此是全部；家被对方父亲毁掉后他远走海外，八年后回来复仇，却越靠近越动摇。",
+      "tags": [
+        "篮球",
+        "青梅竹马",
+        "复仇",
+        "重逢"
+      ],
+      "genres": [
+        "体育"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@blredzone.studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 360,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译。简介据官方预告说明，写「본 영상은 AI로 제작된 픽션입니다」，话题 #농구BL #소꿉친구BL #복수BL #재회BL。频道页没标国家，地区记待查。预告 2026-12-16 10:40（北京时间）。同频道另有预告《붉은 심장》，目录里没有。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 261,
+      "title": "守护关系的方法 관계를 지키는 방법",
+      "title_zh": "守护关系的方法",
+      "title_en": "",
+      "title_orig": "관계를 지키는 방법",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "UNWRITTEN",
+      "eps": "目前只有序章",
+      "rating": "",
+      "rating_num": null,
+      "description": "从记事起就在一起的两个人，如今依然在一起，可还是从前的样子吗。",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@By.UNWRITTEN"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 361,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译。序章简介写「AI 기술을 활용해 제작한 창작 드라마입니다」。只有序章，状态记即将。频道页没标国家，地区记待查。序章 2026-12-23 03:14（北京时间）。同频道的《미온 A Quiet Simmer》在候选名单里，是另一部。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 262,
+      "title": "白夜兰香 Orchid Scent on a White Night",
+      "title_zh": "白夜兰香",
+      "title_en": "Orchid Scent on a White Night",
+      "title_orig": "백야의 난향",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "MUGAM FILM",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "统治都城黑夜的帮派首领，遇上看不见他的盲眼屠户；人人闻到血腥，只有他闻到甜香。",
+      "tags": [
+        "执着攻",
+        "美人受",
+        "身份差"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@MUGAMFILM",
+        "作者动态": "https://x.com/MUGAMFILM"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 362,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名译，英文名用官方写法。预告简介写「조선 사극 BL · 집착공 · 미인수 · 신분차이 · 다크 로맨스」。频道简介写用 AI 制作 BL 短剧、每部 2 到 5 集。频道页没标国家，地区记待查。预告 2026-12-23 12:58（北京时间）。跟《白夜》（id 245）不是同一部。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 263,
+      "title": "我们的第一个圣诞节 OUR FIRST CHRISTMAS",
+      "title_zh": "我们的第一个圣诞节",
+      "title_en": "OUR FIRST CHRISTMAS",
+      "title_orig": "",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "EVERFRAME STUDIO（mau8313）",
+      "eps": "共 2 篇（前篇 12-24 上线）",
+      "rating": "",
+      "rating_num": null,
+      "description": "两人一起迎来只属于彼此的第一个圣诞节。",
+      "tags": [
+        "圣诞"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/channel/UCWdpf0nGqeqK7ksjXtNg3wQ",
+        "作者动态": "https://x.com/akiakikoto1515"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 363,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按英文名译。官方预告简介写「An original two-part Korean AI BL romance」「PART 1 — December 24, 2026 / PART 2 — Coming Soon」，没写几点。X 账号简介挂了这个 YouTube 频道。频道页没标国家，地区记待查。预告 2026-12-23 18:00（北京时间）。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 264,
+      "title": "我们之间 BETWEEN US",
+      "title_zh": "我们之间",
+      "title_en": "BETWEEN US",
+      "title_orig": "",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "FTE Entertainment",
+      "eps": "未公布（官方写 2027 年上线）",
+      "rating": "",
+      "rating_num": null,
+      "description": "分开一年后的意外重逢，一段从未真正结束的故事。",
+      "tags": [
+        "重逢"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@fte_entertainment",
+        "作者动态": "https://x.com/FTEEnt99"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 364,
+      "added_at": "2026-12-23T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [],
+      "research_note": "中文名按英文名译。只有制作方官方 X 发的预告：「BETWEEN US — Official Teaser … Presented by FTE Entertainment. Coming in 2027.」话题 #AI #BL #BLdrama，账号简介写「Original AI series & virtual artists」，并挂了 YouTube 频道。跟目录里制作方叫 BETWEEN US 的《未完的我们》（id 37）、《白色的界线》（id 75）不是一回事。地区记待查。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
     }
   ]
 }
