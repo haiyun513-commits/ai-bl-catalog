@@ -962,14 +962,15 @@
       "title_zh": "NO WAY OUT",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方简介标注每周四在YouTube/CLIFF更新，但作者发过改期公告（原定周四改为短特别篇），实际以作者公告为准；下集日期未确认",
-      "last_ep_date": "2026-12-17",
+      "schedule_detail": "官方简介标注每周四在YouTube/CLIFF更新，但作者发过改期公告（原定周四改为短特别篇），实际以作者公告为准；下集日期未确认；EP.08 2026-12-24（北京时间）",
+      "last_ep_date": "2026-12-24",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/creator/rimo",
         "https://www.youtube.com/@rimomov",
         "https://watchcliff.com/zh-Hans/work/no-way-out",
-        "https://x.com/rimo_mov/status/2127739475715633413"
+        "https://x.com/rimo_mov/status/2127739475715633413",
+        "https://www.youtube.com/watch?v=7qb0VPCSuSU"
       ]
     },
     {
@@ -1344,8 +1345,8 @@
       "title_zh": "不合格监护人",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "YouTube最新EP.04发布于2026-11-26（EP.03为11-08）；CLIFF已上全6集：EP.01-03于11-18、EP.05于11-26、EP.06于12-03更新，另有番外短片。用户表4集为YouTube口径；EP.06未标finale，未见固定更新日",
-      "last_ep_date": "2026-12-17",
+      "schedule_detail": "YouTube最新EP.04发布于2026-11-26（EP.03为11-08）；CLIFF已上全6集：EP.01-03于11-18、EP.05于11-26、EP.06于12-03更新，另有番外短片。用户表4集为YouTube口径；EP.06未标finale，未见固定更新日；CLIFF EP09 2026-12-24 17:00（北京时间）",
+      "last_ep_date": "2026-12-24",
       "next_expected": "",
       "evidence": [
         "https://aifilmflix.com/watch/unfit-to-protect-2",
@@ -2471,13 +2472,14 @@
     {
       "id": 199,
       "title_zh": "坏血",
-      "status": "即将",
-      "schedule_type": "官方公布",
-      "schedule_detail": "官方预告写明 EP.01 于 2026-12-24 韩国时间 17:00（北京时间 16:00）上线",
-      "last_ep_date": "",
-      "next_expected": "2026-12-24",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.01 2026-12-24 16:00（北京时间）上线；EP.02 官方写 COMING SOON，日期未公布",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=tdCls7YXIew"
+        "https://www.youtube.com/watch?v=tdCls7YXIew",
+        "https://www.youtube.com/watch?v=5OmHzCiG51E"
       ]
     },
     {
@@ -2512,13 +2514,14 @@
     {
       "id": 202,
       "title_zh": "劫机",
-      "status": "即将",
+      "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方预告和频道简介写明 EP.1 于 2026-12-24 上线",
-      "last_ep_date": "",
-      "next_expected": "2026-12-24",
+      "schedule_detail": "官方 EP.1 2026-12-24 13:00（北京时间）上线；EP.1 简介写 EP.2 定于 1 月 7 日（周四，韩国时间）上传，具体时间另行公告",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "2027-01-07",
       "evidence": [
-        "https://www.youtube.com/watch?v=cphJFDzGLKM"
+        "https://www.youtube.com/watch?v=cphJFDzGLKM",
+        "https://www.youtube.com/watch?v=aeCr38iPmAs"
       ]
     },
     {
@@ -3287,14 +3290,15 @@
     {
       "id": 263,
       "title_zh": "我们的第一个圣诞节",
-      "status": "即将",
-      "schedule_type": "官方公布",
-      "schedule_detail": "官方写前篇 2026-12-24 公开（没写几点），后篇日期未公布",
-      "last_ep_date": "",
-      "next_expected": "2026-12-24",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "前篇 PART 1 2026-12-24 20:00（北京时间）上线；后篇官方写 Coming Soon，日期未公布",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=TIlx4TMS_Lg",
-        "https://x.com/akiakikoto1515/status/2135576537814765819"
+        "https://x.com/akiakikoto1515/status/2135576537814765819",
+        "https://www.youtube.com/watch?v=MBDQk1NxJmU"
       ]
     },
     {
@@ -3370,6 +3374,136 @@
       "evidence": [
         "https://www.youtube.com/watch?v=EzwAURcTpyE"
       ]
+    },
+    {
+      "id": 270,
+      "title_zh": "全都是夏天的错",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 预告 2026-12-24（北京时间）；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=s-VUcjXK5fg",
+        "https://x.com/aehamEnt/status/2136051251460661651"
+      ]
+    },
+    {
+      "id": 271,
+      "title_zh": "今天也没能杀死少爷",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.01 2026-12-23 16:06（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-23",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=pHbLGYMmCKI"
+      ]
+    },
+    {
+      "id": 272,
+      "title_zh": "噪音消除",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.1 2026-12-24 09:23（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=TsYFGGgHHBY"
+      ]
+    },
+    {
+      "id": 273,
+      "title_zh": "鱼",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.00 预告 2026-12-24（北京时间）；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=HHN_xiB5POU"
+      ]
+    },
+    {
+      "id": 274,
+      "title_zh": "UNMARKED",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方预告 2026-12-23（北京时间），写 EP.01 即将公开；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=lyHcDkWjqjM",
+        "https://www.youtube.com/watch?v=xvQbgWbonjs"
+      ]
+    },
+    {
+      "id": 275,
+      "title_zh": "ALL BETS OFF",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "Episode 1 2026-12-23 17:13（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-23",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=OJOTVe9XTRQ"
+      ]
+    },
+    {
+      "id": 276,
+      "title_zh": "有效期限",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.01 2026-12-24（北京时间），19:36 重传剪辑版；官方未公布更新周期",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=aXdausYLdmA",
+        "https://www.youtube.com/watch?v=FdTxXBjQB8Q"
+      ]
+    },
+    {
+      "id": 277,
+      "title_zh": "TOP DOWN",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方预告 2026-12-24（北京时间）；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=ho3tINVK0Qc"
+      ]
+    },
+    {
+      "id": 278,
+      "title_zh": "听不见塞壬",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "EP.1 2026-12-23 13:03（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-23",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=qkNmxYQCYfQ"
+      ]
+    },
+    {
+      "id": 279,
+      "title_zh": "RE:MATCH",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "EP.01 11-20、EP.02 11-27、EP.03 12-03、EP.04 12-11、EP.05 12-18（北京时间）；频道简介写每周五 18:00（韩国时间）更新",
+      "last_ep_date": "2026-12-18",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=MvR6qrfr2y8",
+        "https://www.youtube.com/watch?v=GwRVgq8L0G0",
+        "https://www.youtube.com/@bl_unsaid"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 5,
+        "label": "每周五"
+      }
     }
   ]
 }

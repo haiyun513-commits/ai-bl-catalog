@@ -167,7 +167,7 @@
       "status": "完结",
       "region": "韩国",
       "studio": "MORAK STUDIO",
-      "eps": "6 集",
+      "eps": "6 集，另有特别篇",
       "rating": "⭐ 观众评分：2.3/5",
       "rating_num": 2.3,
       "description": "虚构朝鲜时期少爷与贴身仆人的秘密恋爱，外加一桩包办婚事。",
@@ -1087,7 +1087,7 @@
       "status": "完结",
       "region": "韩国",
       "studio": "Ongyeol Studio",
-      "eps": "第一季 6 集",
+      "eps": "第一季 6 集，另有特别篇",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "演艺圈与暗恋。",
@@ -1950,7 +1950,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "RIMO",
-      "eps": "已更新 7 集，另有 1 集特别篇",
+      "eps": "已更新 8 集，另有 1 集特别篇",
       "rating": "",
       "rating_num": null,
       "description": "韩宰熙为接近心理学教授李泰新考进研究生院，一段危险的迷恋在大学实验室里展开。",
@@ -2791,7 +2791,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BELL SCENE",
-      "eps": "已更新 8 集",
+      "eps": "已更新 9 集",
       "rating": "",
       "rating_num": null,
       "description": "六年后重逢，曾经的守护者与想保护他的人，关系开始逆转。",
@@ -7218,10 +7218,10 @@
       "title_en": "BAD BLOOD",
       "title_orig": "배드 블러드",
       "date": null,
-      "status": "即将",
+      "status": "连载",
       "region": "待查",
       "studio": "LUMIZ",
-      "eps": "未公布（目前只有预告）",
+      "eps": "已更新 1 集",
       "rating": "",
       "rating_num": null,
       "description": "一群猎杀怪物的人。三周前一个人失踪了，另一个人在撒谎。",
@@ -7234,6 +7234,7 @@
         "悬疑",
         "奇幻"
       ],
+      "aired": "2026-12-24",
       "links": {
         "正片入口": "https://www.youtube.com/@studiolumiz"
       },
@@ -7338,10 +7339,10 @@
       "title_en": "HIJACK",
       "title_orig": "하이잭",
       "date": null,
-      "status": "即将",
+      "status": "连载",
       "region": "韩国",
       "studio": "FLIGHT DECK",
-      "eps": "未公布（目前只有预告）",
+      "eps": "已更新 1 集",
       "rating": "",
       "rating_num": null,
       "description": "三年前的初恋回来了，成了他这趟航班的机长，也成了他的上司。",
@@ -7355,6 +7356,7 @@
       "genres": [
         "职场"
       ],
+      "aired": "2026-12-24",
       "links": {
         "正片入口": "https://www.youtube.com/@flightdeck_bl"
       },
@@ -9663,10 +9665,10 @@
       "title_en": "OUR FIRST CHRISTMAS",
       "title_orig": "",
       "date": null,
-      "status": "即将",
+      "status": "连载",
       "region": "待查",
       "studio": "EVERFRAME STUDIO（mau8313）",
-      "eps": "共 2 篇（前篇 12-24 上线）",
+      "eps": "共 2 篇，前篇已上线，后篇日期未公布",
       "rating": "",
       "rating_num": null,
       "description": "两人一起迎来只属于彼此的第一个圣诞节。",
@@ -9674,6 +9676,7 @@
         "圣诞"
       ],
       "genres": [],
+      "aired": "2026-12-24",
       "links": {
         "正片入口": "https://www.youtube.com/channel/UCWdpf0nGqeqK7ksjXtNg3wQ",
         "作者动态": "https://x.com/akiakikoto1515"
@@ -9914,6 +9917,371 @@
         "YouTube"
       ],
       "research_note": "中文名为原名直译，非官方。官方标题写 [단편]…(상)、AI BL Drama，简介只写 Original Korean AI BL Drama，没给剧情，简介先空着。上集 2026-12-23 15:00（北京时间），9 分 45 秒；下集日期官方没写。跟《不该爱上的人》（id 188）同一个制作方。地区记待查。海报待补。2026-12-24 欧珩核对，小文交件。"
+    },
+    {
+      "id": 270,
+      "title": "全都是夏天的错 여름 때문이었다",
+      "title_zh": "全都是夏天的错",
+      "title_en": "",
+      "title_orig": "여름 때문이었다",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "애햄엔터테인먼트 (Aeham Entertainment)",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "一直在身边的青梅竹马，原以为是友情；在最耀眼的青春里，爱情像夏天一样来了。",
+      "tags": [
+        "青梅竹马",
+        "朋友变恋人",
+        "初恋"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@aeham-ent",
+        "作者动态": "https://x.com/aehamEnt"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 370,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按官方日文副题「ぜんぶ、夏のせい。」直译，非官方；官方没有英文名。预告 2026-12-24 18:46（北京时间），简介写「애햄엔터 오리지널 시리즈」，话题有 #청게물 #소꿉친구 #친구에서연인으로 #첫사랑。主演유시온、표유겸跟《丘比特坠入爱河的方法》（id 138）同一对。地区按同制作方已收录的 id 138、194 记韩国。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 271,
+      "title": "今天也没能杀死少爷 I Failed to Kill Him Again",
+      "title_zh": "今天也没能杀死少爷",
+      "title_en": "I Failed to Kill Him Again",
+      "title_orig": "오늘도 도련님을 못 죽였다",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "던 스튜디오 (Dawn Studio)",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "从不失手的杀手受雇去杀刚继承公司的富家少爷，少爷却雇他当了保镖。",
+      "tags": [
+        "杀手与目标",
+        "保镖"
+      ],
+      "genres": [],
+      "aired": "2026-12-23",
+      "links": {
+        "正片入口": "https://www.youtube.com/@dawnstudiobl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 371,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名直译，非官方。EP.01 2026-12-23 16:06（北京时间），简介写「This video was made with AI.」；频道简介写「AI로 만드는 오리지널 BL 드라마」。官方没写类型，类型先空着。频道页没标国家，地区记待查。官方 X 查不到。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 272,
+      "title": "噪音消除 NOISE CANCELLING",
+      "title_zh": "噪音消除",
+      "title_en": "NOISE CANCELLING",
+      "title_orig": "노이즈 캔슬링",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "홈스 스튜디오 (HOMES STUDIO)",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "能听见别人心声的刑警，面前被带来追了八个月的通缉犯，那张脸他认识。",
+      "tags": [
+        "超能力",
+        "重逢",
+        "同居",
+        "执着"
+      ],
+      "genres": [
+        "犯罪"
+      ],
+      "aired": "2026-12-24",
+      "links": {
+        "正片入口": "https://www.youtube.com/@homes_studio_pd",
+        "作者动态": "https://x.com/homes_studio_pd"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 372,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名直译，非官方。EP.1 2026-12-24 09:23（北京时间），简介写「이 작품은 생성형 AI로 만든 가상의 이야기」，话题有 #능력물 #재회물 #동거물 #집착공 #전문직물(형사)；主角是刑警、对手是通缉犯，类型记犯罪。简介里挂了制作方 X。跟 BL STORY 频道 11-18 的同名作品不是同一部。频道页没标国家，地区记待查。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 273,
+      "title": "鱼 물고기",
+      "title_zh": "鱼",
+      "title_en": "",
+      "title_orig": "물고기",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "Dear.Wayne.",
+      "eps": "未公布（目前只有 EP.00 预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@Dear.Wayne.8"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 373,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名直译，非官方；官方没有英文名。EP.00 约 46 秒，2026-12-24 00:07（北京时间）上传，半小时后又传了一支同名的；简介只有「메리크리스마스_」和话题，没给剧情，简介先空着。频道简介写用 AI 制作、[디어웨인] 13 集完结后出新作。跟同频道的 WAYNE'S BABY 不是同一部。频道页没标国家，地区记待查。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 274,
+      "title": "UNMARKED",
+      "title_zh": "UNMARKED",
+      "title_en": "UNMARKED",
+      "title_orig": "언마크드",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "OVV Ent.",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "人生每到岔路口都做蠢选择的人，被另一个人捡了回来。",
+      "tags": [
+        "欧米茄宇宙",
+        "信息素"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@oVVofficial"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 374,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "名字照官方写 UNMARKED（粉丝帖写的 UNMASKED 不对）。官方预告 2026-12-23 19:45（北京时间），简介写「EP.01 곧 공개됩니다」，没写日期；12-13 的角色访谈简介写「BL 오메가버스 드라마」「AI로 제작된 창작 콘텐츠」。官方没写类型，类型先空着。频道页没标国家，地区记待查。官方 X 查不到。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 275,
+      "title": "ALL BETS OFF",
+      "title_zh": "ALL BETS OFF",
+      "title_en": "ALL BETS OFF",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "벨파민 BELPAMIN",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "为找失踪的哥哥走上地下拳台的青年，引起了危险组织里一个男人的注意。",
+      "tags": [
+        "地下拳击"
+      ],
+      "genres": [
+        "犯罪"
+      ],
+      "aired": "2026-12-23",
+      "links": {
+        "正片入口": "https://www.youtube.com/@belpamin"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 375,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "原名查不到，官方只用英文名。Episode 1 2026-12-23 17:13（北京时间），简介写「본 작품은 생성형 AI를 활용하여 제작된 허구의 이야기입니다」，讲地下拳击和危险组织，类型记犯罪。频道简介写一人创作。频道页没标国家，地区记待查。官方 X 查不到。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 276,
+      "title": "有效期限 VALID UNTIL",
+      "title_zh": "有效期限",
+      "title_en": "VALID UNTIL",
+      "title_orig": "밸리드 언틸",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "bite 바이트",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "以为再也不会碰见的法国交换生，偏偏搬进了自己的宿舍房间。",
+      "tags": [
+        "室友",
+        "交换学生"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "aired": "2026-12-24",
+      "links": {
+        "正片入口": "https://www.youtube.com/@bite_shorts_ai"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 376,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按英文名直译，非官方。EP.01 2026-12-24（北京时间），简介写「한 학기 한정 캠퍼스 BL 로맨스」「본 작품은 생성형 AI를 활용하여 제작한 드라마입니다」。原链接 mnI_RnRDZ44 已打不开，官方 2026-12-24 19:36（北京时间）重传 aXdausYLdmA，简介写因 YouTube 处理剪掉部分画面，完整版在 bite 官网。官方预告 2026-12-17。频道页没标国家，地区记待查。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 277,
+      "title": "TOP DOWN",
+      "title_zh": "TOP DOWN",
+      "title_en": "TOP DOWN",
+      "title_orig": "",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "BAD PLAY ROOM 배드플레이룸",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "美国名门私立大学站在最顶端的六个富家子，某天，一个长黑发的男生从他们面前走过。",
+      "tags": [],
+      "genres": [
+        "校园"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@badplayroom"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 377,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "原名查不到，官方只用英文名，副题 Then They Wanted Him。官方预告 2026-12-24 16:44（北京时间），简介写「오리지널 각본에 생성형 AI 기술을 결합해 제작한 드라마」，背景是美国私立大学。频道简介写「AI로 만드는 미국 배경 BL 드라마」——那是故事背景，制作方所在地查不到，地区记待查。官方 X 查不到。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 278,
+      "title": "听不见塞壬 DEAF TO THE SIREN",
+      "title_zh": "听不见塞壬",
+      "title_en": "DEAF TO THE SIREN",
+      "title_orig": "세이렌이 들리지 않아",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "아포가토 스튜디오 (affogato studio)",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "地中海悬崖别墅的主人一开口人人下跪，只有听不见的摄影师例外。",
+      "tags": [
+        "人外",
+        "执着"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-12-23",
+      "links": {
+        "正片入口": "https://www.youtube.com/@affogato_bl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 378,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名按原名直译，非官方。EP.1 2026-12-23 13:03（北京时间），简介写「이 작품은 AI로 만든 가상의 이야기입니다」，话题写세이렌공、인외공、집착공，类型记奇幻。频道页没标国家，地区记待查。官方 X 查不到。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 279,
+      "title": "RE:MATCH",
+      "title_zh": "RE:MATCH",
+      "title_en": "RE:MATCH",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "UN:SAID 언세드",
+      "eps": "已更新 5 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "入学典礼前夜在约会软件上认识的男人，第二天竟作为新生代表站上讲台。",
+      "tags": [],
+      "genres": [
+        "校园"
+      ],
+      "aired": "2026-11-20",
+      "links": {
+        "正片入口": "https://www.youtube.com/@bl_unsaid"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 379,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "原名查不到，官方只用英文名。EP.01 2026-11-20 17:00、EP.05 2026-12-18（北京时间），简介写「UN:SAID의 오리지널 각본·기획에 생성형 AI 기술을 결합하여 제작」；频道简介写每周五下午 6 点（韩国时间）更新。平台 ifscene 也有续篇。频道页没标国家，地区记待查。官方 X 查不到。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
     }
   ]
 }
