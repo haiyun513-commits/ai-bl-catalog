@@ -3149,7 +3149,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "RI studio",
-      "eps": "已更新 9 集",
+      "eps": "已更新 9 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "想和好友多待一会儿，他把人约到家里；越走越近，心意也越来越藏不住。",
@@ -3521,7 +3521,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "FICTA Dept.",
-      "eps": "第一季 6 集，第二季已更新 2 集",
+      "eps": "第一季 6 集，第二季已更新 3 集",
       "rating": "",
       "rating_num": null,
       "description": "一个会爱自己，一个不会；截然相反的两人相遇相爱，成为彼此生命里缺失的那一环。",
@@ -4715,7 +4715,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BELLSCENE",
-      "eps": "第二季已更新 12 集",
+      "eps": "第二季已更新 12 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "大学篮球队队长伊森和韩国留学生俊偶然成了室友，走进日常的人，不知不觉成了心里的指定席。",
@@ -5918,7 +5918,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "STUDIO GG",
-      "eps": "已更新 3 集",
+      "eps": "已更新 4 集",
       "rating": "",
       "rating_num": null,
       "description": "他通过恋人认识了对方的双胞胎弟弟，同一张脸、不同的眼神，三个人的关系开始错位。",
@@ -6189,7 +6189,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Quiet Hours Studio",
-      "eps": "已更新 4 集",
+      "eps": "已更新 5 集",
       "rating": "",
       "rating_num": null,
       "description": "把生活排得满满、好让自己什么都不必感受的男人，被一场暴风雨困住。",
@@ -6320,7 +6320,8 @@
       "aired": "2026-10-10",
       "links": {
         "正片入口": "https://www.youtube.com/@FOLIEFOLLY",
-        "作者动态": "https://x.com/FOLIEFOLLY"
+        "作者动态": "https://x.com/FOLIEFOLLY",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6af17650c3dbcd181ef860cf"
       },
       "image": "covers/177-yt.jpg",
       "thumbnail": "covers/v/177.jpg",
@@ -6673,7 +6674,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "NOPLAN",
-      "eps": "已更新 4 集",
+      "eps": "已更新 5 集",
       "rating": "",
       "rating_num": null,
       "description": "一个在找过去，一个在找未来。六岁那年的偶然只有一次，后来的重逢都是装成偶然的。",
@@ -6845,7 +6846,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "itsnormalla",
-      "eps": "已更新 31 集，另有特别篇",
+      "eps": "已更新 32 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "纽约的亿万富豪，爱上一个漂亮又神秘的艺术生。到底是一见钟情，还是从谎言开始的。",
@@ -9722,6 +9723,197 @@
       "my_rating": null,
       "platforms": [],
       "research_note": "中文名按英文名译。只有制作方官方 X 发的预告：「BETWEEN US — Official Teaser … Presented by FTE Entertainment. Coming in 2027.」话题 #AI #BL #BLdrama，账号简介写「Original AI series & virtual artists」，并挂了 YouTube 频道。跟目录里制作方叫 BETWEEN US 的《未完的我们》（id 37）、《白色的界线》（id 75）不是一回事。地区记待查。海报待补。2026-12-23 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 265,
+      "title": "完美英雄 PARAGON",
+      "title_zh": "完美英雄",
+      "title_en": "PARAGON",
+      "title_orig": "PARAGON - 완벽한 영웅",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "MORAK STUDIO",
+      "eps": "已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "镜头前完美无缺的两位英雄，第一次联手出动就开始互看不顺眼。",
+      "tags": [
+        "超级英雄",
+        "搭档",
+        "对手"
+      ],
+      "genres": [
+        "动作",
+        "惊悚"
+      ],
+      "aired": "2026-12-01",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=YOeMWblsaAs"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 365,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。官方简介写明 MORAK STUDIO Original、AI Superhero BL Action Thriller、生成型 AI 制作的虚构作品。EP.01 2026-12-01 19:00、EP.02 2026-12-18 19:00（北京时间）。跟《收留了个大个子》（id 11）同一个制作方。地区记待查。海报待补（官方缩略图 https://i.ytimg.com/vi/YOeMWblsaAs/hqdefault.jpg ）。2026-12-24 欧珩核对，小文交件。"
+    },
+    {
+      "id": 266,
+      "title": "脱轨心跳 Escape Beat",
+      "title_zh": "脱轨心跳",
+      "title_en": "Escape Beat",
+      "title_orig": "이탈 박동",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "First love smoke",
+      "eps": "未公布（目前只有 EP.00，约 2 分钟）",
+      "rating": "",
+      "rating_num": null,
+      "description": "最了解彼此的两个人，也最懂怎么伤害对方。",
+      "tags": [
+        "后悔攻",
+        "后悔受"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=-T6iRzBlzyI"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 366,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。官方简介：후회공 × 후회수 / 서로를 가장 잘 알기에, 서로에게 가장 잔인할 수 있었던，写 Original Korean AI BL Drama。目前只有 2026-12-18 15:00（北京时间）的 EP.00（2 分 24 秒），EP.01 未出，状态先记即将。跟《不该爱上的人》（id 188）同一个制作方。地区记待查。海报待补。2026-12-24 欧珩核对，小文交件。"
+    },
+    {
+      "id": 267,
+      "title": "反乌托邦奥兹 DYSTOPIA OZ",
+      "title_zh": "反乌托邦奥兹",
+      "title_en": "DYSTOPIA OZ",
+      "title_orig": "디스토피아 오즈",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "lulalula BL",
+      "eps": "未公布（目前只有官方预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "被强行带进精英军事组织 OZ 的平民，各项考核全不及格。《反乌托邦爱丽丝》前传。",
+      "tags": [
+        "反乌托邦",
+        "军队",
+        "前传"
+      ],
+      "genres": [
+        "科幻",
+        "动作",
+        "喜剧"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@lulalula_bl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 367,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。官方预告简介写明是《DYSTOPIA ALICE》的前传、lulalula BL 新的原创 AI 剧，Action and comedy, friendship and romance，COMING SOON。跟《反乌托邦爱丽丝》（id 33）同一个制作方，是另一部。地区记待查。海报待补。2026-12-24 欧珩核对，小文交件。"
+    },
+    {
+      "id": 268,
+      "title": "隐藏 BATED BREATH",
+      "title_zh": "隐藏",
+      "title_en": "BATED BREATH",
+      "title_orig": "숨김",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "크럼블 스튜디오",
+      "eps": "已更新 4 集（EP.0 至 EP.3）",
+      "rating": "",
+      "rating_num": null,
+      "description": "常年坐板凳的足球选手，走进暗中为他应援了一年的桑拿房老板的店。",
+      "tags": [
+        "年下",
+        "暗恋",
+        "慢热"
+      ],
+      "genres": [
+        "都市",
+        "体育"
+      ],
+      "aired": "2026-11-30",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=9XqyzfUsVVo",
+        "作者动态": "https://x.com/earlgrey_pd"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 368,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方（숨김 也是剧里桑拿房的店名）。官方简介写 This is a fictional story made with AI，标签 Younger × older · footballer × sauna owner · secret fan · slow burn。EP.0 11-30、EP.1 12-04、EP.2 12-11、EP.3 12-23（北京时间）。跟《我尊敬的X》（id 172）同一个制作方。地区记待查。海报待补。2026-12-24 欧珩核对，小文交件。"
+    },
+    {
+      "id": 269,
+      "title": "如果明天地球毁灭 If the World Ends Tomorrow",
+      "title_zh": "如果明天地球毁灭",
+      "title_en": "If the World Ends Tomorrow",
+      "title_orig": "내일 지구가 멸망한다면",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "First love smoke",
+      "eps": "短篇，上集已上线，下集未公布",
+      "rating": "",
+      "rating_num": null,
+      "description": "",
+      "tags": [
+        "短篇"
+      ],
+      "genres": [],
+      "aired": "2026-12-23",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=EzwAURcTpyE"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 369,
+      "added_at": "2026-12-24T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。官方标题写 [단편]…(상)、AI BL Drama，简介只写 Original Korean AI BL Drama，没给剧情，简介先空着。上集 2026-12-23 15:00（北京时间），9 分 45 秒；下集日期官方没写。跟《不该爱上的人》（id 188）同一个制作方。地区记待查。海报待补。2026-12-24 欧珩核对，小文交件。"
     }
   ]
 }
