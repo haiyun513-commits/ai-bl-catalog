@@ -276,12 +276,13 @@
       "title_zh": "结缘",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "EP.01 2026-11-13 上线，EP.03 约 2026-12-06 在 YouTube 上线；EP.02 确切日期未核到，间隔未成稳定规律，无官方档期",
-      "last_ep_date": "2026-12-06",
+      "schedule_detail": "EP.01 2026-11-13 上线，EP.03 约 2026-12-06 在 YouTube 上线；EP.02 确切日期未核到，间隔未成稳定规律，无官方档期；EP.04 2026-12-25 19:00（北京时间）YouTube 和 NovelaPlay 都已上线",
+      "last_ep_date": "2026-12-25",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=sjrlvZ9whLo",
-        "https://aimoviectrl.com/series/bound-by-fate/s1e1/"
+        "https://aimoviectrl.com/series/bound-by-fate/s1e1/",
+        "https://www.youtube.com/watch?v=Y1F5JfKvtbk"
       ]
     },
     {
@@ -327,13 +328,14 @@
       "title_zh": "Level Off",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方社区帖（约2026-12-04发布，已编辑）宣布延期：EP.04 Layover 改为 2026-12-25 20:00 KST 上线，此后改为隔周周五 20:00 KST；另 12-18 20:00 KST 上线 EP.01-EP.03 合集。原隔周周日 21:00 KST 档期已作废。EP.01 2026-10-25、EP.02 11-08、EP.03 11-22，EP.04 截至 2026-12-08 早仍未上线。",
-      "last_ep_date": "2026-11-22",
-      "next_expected": "2026-12-25",
+      "schedule_detail": "官方社区帖（约2026-12-04发布，已编辑）宣布延期：EP.04 Layover 改为 2026-12-25 20:00 KST 上线，此后改为隔周周五 20:00 KST；另 12-18 20:00 KST 上线 EP.01-EP.03 合集。原隔周周日 21:00 KST 档期已作废。EP.01 2026-10-25、EP.02 11-08、EP.03 11-22，EP.04 截至 2026-12-08 早仍未上线。；EP.04 레이오버 已于 2026-12-25 19:00（北京时间）上线",
+      "last_ep_date": "2026-12-25",
+      "next_expected": "2027-01-08",
       "evidence": [
         "https://www.youtube.com/@yoeejoo/videos",
         "https://www.youtube.com/watch?v=zCNLRdI_ioA",
-        "https://blglflix.com/titles/level-off/"
+        "https://blglflix.com/titles/level-off/",
+        "https://www.youtube.com/watch?v=YCRmHMrsScY"
       ],
       "rule": {
         "type": "interval",
@@ -497,7 +499,8 @@
       "next_expected": "",
       "evidence": [
         "https://novelaplay.app/watch/6a574231a1516fcc2e95fe03/6a5ca58ac3bea7b4dcc9fd32",
-        "https://www.youtube.com/channel/UCDCHAkkqniwNX_pFLcARyzw"
+        "https://www.youtube.com/channel/UCDCHAkkqniwNX_pFLcARyzw",
+        "https://www.youtube.com/watch?v=4w7Ek13h7dA"
       ]
     },
     {
@@ -549,7 +552,8 @@
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-5guuvs",
         "https://watchcliff.com/en/creator/rimo",
-        "https://watchcliff.com/en"
+        "https://watchcliff.com/en",
+        "https://www.youtube.com/watch?v=khqtZV8WwRQ"
       ]
     },
     {
@@ -1215,8 +1219,8 @@
       "title_zh": "咬碎薄荷糖",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "CLIFF现18集（任务口径19集，尚差1集）：EP.01 2026-11-26，EP.02-15大多2026-11-30批量上线，EP.16 2026-12-01，EP.17-18 2026-12-03，属批量投放；EP.22 2026-12-21（北京时间）",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "CLIFF现18集（任务口径19集，尚差1集）：EP.01 2026-11-26，EP.02-15大多2026-11-30批量上线，EP.16 2026-12-01，EP.17-18 2026-12-03，属批量投放；EP.22 2026-12-21（北京时间）；CLIFF 作品页 2026-12-25 显示共 23 集，最新一集 16:10（北京时间）上线",
+      "last_ep_date": "2026-12-25",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/crunch-the-mint"
@@ -2268,15 +2272,16 @@
       "title_zh": "伊安 x 载允",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "正片和特别篇从 10-23 起每周五 19:00（北京时间）一支，没断过：EP5 11-06，特别篇 11-13、11-20、11-27，EP6 12-04，EP7 12-11，EP8 12-18；官方未公布更新周期，下集为推算",
-      "last_ep_date": "2026-12-18",
-      "next_expected": "2026-12-25",
+      "schedule_detail": "正片和特别篇从 10-23 起每周五 19:00（北京时间）一支，没断过：EP5 11-06，特别篇 11-13、11-20、11-27，EP6 12-04，EP7 12-11，EP8 12-18；官方未公布更新周期，下集为推算；EP9 2026-12-25 19:00（北京时间）",
+      "last_ep_date": "2026-12-25",
+      "next_expected": "2027-01-01",
       "evidence": [
         "https://www.youtube.com/watch?v=_JdzQtGjl6c",
         "https://www.youtube.com/watch?v=dJpDEhm9TK8",
         "https://www.youtube.com/watch?v=RNr4Pm0td7Y",
         "https://novelaplay.app/zh/series/6ac4b59eafbda21488652225",
-        "https://www.youtube.com/watch?v=UtzFVO7ybcU"
+        "https://www.youtube.com/watch?v=UtzFVO7ybcU",
+        "https://www.youtube.com/watch?v=DnTUcsJ951E"
       ]
     },
     {
@@ -2677,7 +2682,8 @@
         "https://www.youtube.com/watch?v=EikC2DW7yLE",
         "https://www.youtube.com/watch?v=_KlrukCT20Q",
         "https://www.youtube.com/watch?v=xlpAfU_Ouqg",
-        "https://www.youtube.com/watch?v=ykJubqnG47k"
+        "https://www.youtube.com/watch?v=ykJubqnG47k",
+        "https://www.youtube.com/watch?v=7zu0MM0-sEw"
       ]
     },
     {
@@ -3032,12 +3038,13 @@
       "title_zh": "巡航中机身可能晃动",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube：ep.1 2026-12-18，ep.2 2026-12-20（北京时间）；官方 ep.2 简介写第 3 集周五上传，第 4 集起每 7 到 10 天一集",
-      "last_ep_date": "2026-12-20",
-      "next_expected": "2026-12-25",
+      "schedule_detail": "官方 YouTube：ep.1 2026-12-18，ep.2 2026-12-20（北京时间）；官方 ep.2 简介写第 3 集周五上传，第 4 集起每 7 到 10 天一集；ep.3 2026-12-25 15:57（北京时间）",
+      "last_ep_date": "2026-12-25",
+      "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=Ky2eoq8-HCw",
-        "https://www.youtube.com/watch?v=3iBch9Q2XZw"
+        "https://www.youtube.com/watch?v=3iBch9Q2XZw",
+        "https://www.youtube.com/watch?v=405foZTmF5E"
       ]
     },
     {
@@ -3056,13 +3063,14 @@
     {
       "id": 244,
       "title_zh": "Off Air",
-      "status": "即将",
+      "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "Heavenly 作品页写 12 月 25 日（周五）韩国时间 13:00（北京时间 12:00）起上线",
-      "last_ep_date": "",
-      "next_expected": "2026-12-25",
+      "schedule_detail": "Heavenly 作品页写 12 月 25 日（周五）韩国时间 13:00（北京时间 12:00）起上线；Heavenly 官方 X 2026-12-25 12:00（北京时间）写扩展版第 1 集独家公开",
+      "last_ep_date": "2026-12-25",
+      "next_expected": "",
       "evidence": [
-        "https://heavenly.tv/detail/1205/off-air"
+        "https://heavenly.tv/detail/1205/off-air",
+        "https://x.com/heavenly_pick/status/2136310976114794590"
       ]
     },
     {
@@ -3359,14 +3367,15 @@
     {
       "id": 268,
       "title_zh": "隐藏",
-      "status": "连载",
+      "status": "完结",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube EP.0 11-30、EP.1 12-04、EP.2 12-11、EP.3 12-23（北京时间）；官方未公布更新周期",
+      "schedule_detail": "官方 YouTube EP.0 11-30、EP.1 12-04、EP.2 12-11、EP.3 12-23（北京时间）；官方未公布更新周期；2026-12-25 官方合集标题写「0~3화 완결」",
       "last_ep_date": "2026-12-23",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=9XqyzfUsVVo",
-        "https://www.youtube.com/watch?v=cKhIfumZC0k"
+        "https://www.youtube.com/watch?v=cKhIfumZC0k",
+        "https://www.youtube.com/watch?v=7nXOJyrP3AY"
       ]
     },
     {
@@ -3510,6 +3519,117 @@
         "weekday": 5,
         "label": "每周五"
       }
+    },
+    {
+      "id": 280,
+      "title_zh": "拉卡尔米娜的不协和音",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "2026-12-25 11:33（北京时间）官方 YouTube 放出预告；正片日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=jf0WyvMv6Ug"
+      ]
+    },
+    {
+      "id": 281,
+      "title_zh": "在你停留的地方",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01-1 2026-12-24 13:51（北京时间），简介预告下一支 EP.01-2；官方未公布更新周期",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=1yHN9hy619E",
+        "https://www.youtube.com/watch?v=PtntiLWeUho"
+      ]
+    },
+    {
+      "id": 282,
+      "title_zh": "乙方的重构",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01 12-20、EP.02 12-25（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-25",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=obI-a7gd2QY",
+        "https://www.youtube.com/watch?v=LYrtwROldkw",
+        "https://x.com/MIYEOLfilm/status/2136176263136256227"
+      ]
+    },
+    {
+      "id": 283,
+      "title_zh": "呼唤我的夜晚",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube ep1 11-24、ep 9 12-24（北京时间）；频道简介写每周四 20:00（韩国时间）更新",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "2026-12-31",
+      "evidence": [
+        "https://www.youtube.com/watch?v=uwIrrsiFa2Q",
+        "https://www.youtube.com/watch?v=p84md-ucDo0"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 4,
+        "label": "每周四"
+      }
+    },
+    {
+      "id": 284,
+      "title_zh": "我们的关系",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01 11-29、EP.07 12-25（北京时间）；官方 EP.01 简介写在另两部连载结束前更新间隔会比较长",
+      "last_ep_date": "2026-12-25",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=rDfe5AoqWho",
+        "https://www.youtube.com/watch?v=sgDYiWbFKpU"
+      ]
+    },
+    {
+      "id": 285,
+      "title_zh": "盛夏的7号",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 预告 12-24 19:28、EP.01 12-24 21:21（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=SouG7WcLCtY",
+        "https://www.youtube.com/watch?v=aUR7HUYERhs"
+      ]
+    },
+    {
+      "id": 286,
+      "title_zh": "向导资格被取消",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01 12-11、EP.02 12-18（北京时间），EP.00 日期未核到；12-24 圣诞特别篇；官方未公布更新周期",
+      "last_ep_date": "2026-12-18",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=cY3k_vN62FM",
+        "https://www.youtube.com/watch?v=GiAD6ceuhbo",
+        "https://www.youtube.com/watch?v=dFlo87HVJIc"
+      ]
+    },
+    {
+      "id": 287,
+      "title_zh": "本能地",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01 11-23、EP.02 11-27、EP.03 12-09、EP.04 12-20（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=EsgRmL4d8l8",
+        "https://www.youtube.com/watch?v=HpdT4Augfx0",
+        "https://www.youtube.com/watch?v=4SeESRt0hrY"
+      ]
     }
   ]
 }
