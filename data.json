@@ -835,7 +835,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Bittersweet Take",
-      "eps": "已更新 3 集",
+      "eps": "已更新 4 集",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "命运纠缠向的短剧。",
@@ -983,7 +983,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "YOEEJOO CO.",
-      "eps": "已出约 8 集（总集数未核实）",
+      "eps": "已更新 4 集",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "YOEEJOO 连载短剧。",
@@ -1368,7 +1368,7 @@
       "status": "完结",
       "region": "韩国",
       "studio": "lobeCAT studio",
-      "eps": "8 集",
+      "eps": "8 集，另有特别篇",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "救赎主题完结作。",
@@ -1502,7 +1502,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "RIMO",
-      "eps": "已更新 5 集",
+      "eps": "已更新 5 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "哨兵 RED 逃离异能管理局半年后。两个人都知道，靠近彼此只会把对方拖进危险。",
@@ -4833,7 +4833,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "Halomarg Studio",
-      "eps": "已更新 22 集",
+      "eps": "已更新 23 集",
       "rating": "",
       "rating_num": null,
       "description": "薄荷糖初尝清冽微苦，咬碎后只剩失控的甜与刺痛。",
@@ -6586,7 +6586,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "RAMI",
-      "eps": "正片已更新 8 集，另有特别篇 3 集",
+      "eps": "正片已更新 9 集，另有特别篇 3 集",
       "rating": "",
       "rating_num": null,
       "description": "为了见一个人，每天都去那家咖啡店。后来换了个地方碰上，对方问是不是在哪见过，只好装作第一次见。",
@@ -7778,7 +7778,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Stillwater BL Studio",
-      "eps": "已更新 4 集",
+      "eps": "已更新 4 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "神殿派来的向导总是笑着，眼睛却不笑。他来不是为了救公爵，是为了毁掉他。",
@@ -8890,7 +8890,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "재연 Jaeyeon",
-      "eps": "已更新 2 集",
+      "eps": "已更新 3 集",
       "rating": "",
       "rating_num": null,
       "description": "",
@@ -8958,10 +8958,10 @@
       "title_en": "Off Air",
       "title_orig": "오프에어",
       "date": null,
-      "status": "即将",
+      "status": "连载",
       "region": "待查",
       "studio": "",
-      "eps": "共 10 集（Heavenly 12-25 起上线扩展版）",
+      "eps": "共 10 集（Heavenly 扩展版 12-25 起上线，已公开第 1 集）",
       "rating": "",
       "rating_num": null,
       "description": "关于爱与执念的浪漫惊悚，选择与欲望把人引向毁灭。",
@@ -9849,10 +9849,10 @@
       "title_en": "BATED BREATH",
       "title_orig": "숨김",
       "date": null,
-      "status": "连载",
+      "status": "完结",
       "region": "待查",
       "studio": "크럼블 스튜디오",
-      "eps": "已更新 4 集（EP.0 至 EP.3）",
+      "eps": "4 集（EP.0 至 EP.3）",
       "rating": "",
       "rating_num": null,
       "description": "常年坐板凳的足球选手，走进暗中为他应援了一年的桑拿房老板的店。",
@@ -10282,6 +10282,308 @@
         "YouTube"
       ],
       "research_note": "原名查不到，官方只用英文名。EP.01 2026-11-20 17:00、EP.05 2026-12-18（北京时间），简介写「UN:SAID의 오리지널 각본·기획에 생성형 AI 기술을 결합하여 제작」；频道简介写每周五下午 6 点（韩国时间）更新。平台 ifscene 也有续篇。频道页没标国家，地区记待查。官方 X 查不到。海报待补。2026-12-24 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 280,
+      "title": "拉卡尔米娜的不协和音 Dissonance at La Carmina",
+      "title_zh": "拉卡尔米娜的不协和音",
+      "title_en": "Dissonance at La Carmina",
+      "title_orig": "라 카르미나의 불협화음",
+      "date": null,
+      "status": "即将",
+      "region": "韩国",
+      "studio": "3.5STUDIO",
+      "eps": "未公布（目前只有官方预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "布宜诺斯艾利斯的探戈剧院里一幅名画失窃，最先被怀疑的两个人从此纠缠不清。",
+      "tags": [
+        "对手"
+      ],
+      "genres": [
+        "犯罪",
+        "悬疑",
+        "喜剧"
+      ],
+      "links": {
+        "正片入口": "https://www.youtube.com/@3.5STUDIO"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 380,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。官方预告 2026-12-25 11:33（北京时间），简介写「미술품 절도 × 범죄 미스터리 × 코믹 혐관 로코」，正片还在做，频道简介写「오리지널 AI BL 드라마 스튜디오」。类型按官方简介记犯罪、悬疑、喜剧，「对手」对应官方「혐관」。地区据官方 YouTube 频道自己填的所在地（韩国）。官方 X 查不到。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 281,
+      "title": "在你停留的地方 WHERE YOU STAY",
+      "title_zh": "在你停留的地方",
+      "title_en": "WHERE YOU STAY",
+      "title_orig": "당신이 머무는 곳에",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "bmyguest.studio",
+      "eps": "已更新 1 集（EP.01-1），另有特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "做书封的设计师加班后走上屋顶，那天晚上，对面屋顶上有人。",
+      "tags": [
+        "人外",
+        "温柔攻",
+        "伤痕受"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-12-24",
+      "links": {
+        "正片入口": "https://www.youtube.com/@bmyguest.studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 381,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；英文名照官方简介 WHERE YOU STAY。EP.01-1 2026-12-24 13:51（北京时间），简介写「AI 기술을 활용해 만든 오리지널 창작 드라마」；12-25 08:00 另有圣诞特别影像。官方作品关键词写현대물·판타지물·인외물·다정공·상처수，类型记奇幻。制作方没写所在地，地区记待查。官方 X 查不到。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 282,
+      "title": "乙方的重构 Redefining Us",
+      "title_zh": "乙方的重构",
+      "title_en": "Redefining Us",
+      "title_orig": "을의 재구성",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "MIYEOL FILM",
+      "eps": "已更新 2 集，另有特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "长久暗恋终于换来一场政治联姻，新婚第一天却要分房睡。",
+      "tags": [
+        "先婚后爱",
+        "暗恋",
+        "年龄差"
+      ],
+      "genres": [],
+      "aired": "2026-12-20",
+      "links": {
+        "正片入口": "https://www.youtube.com/@MIYEOLFILM",
+        "作者动态": "https://x.com/MIYEOLfilm"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 382,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；英文名照 EP.02 简介。EP.01 2026-12-20 20:29、EP.02 2026-12-25 02:36（北京时间），简介写「AI 기술을 활용하여 제작한 창작 드라마」；12-25 另有圣诞短片。标签据官方简介정략결혼·짝사랑·나이차·선결후연。跟《乙方立场》（id 256）不是同一部。制作方没写所在地，地区记待查。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 283,
+      "title": "呼唤我的夜晚 Call Me by Night",
+      "title_zh": "呼唤我的夜晚",
+      "title_en": "Call Me by Night",
+      "title_orig": "나를 부르는 밤",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "덕스튜디오 DEOK STUDIO",
+      "eps": "已更新 9 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "被带到北国的少年成了北院公的战利品，在那座宅子里撞见了北院公的夜晚。",
+      "tags": [
+        "身份差"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "aired": "2026-11-24",
+      "links": {
+        "正片入口": "https://www.youtube.com/@덕스튜디오00"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 383,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；英文名照 ep 8 简介。ep1 2026-11-24 04:02、ep 9 2026-12-24 19:00（北京时间），标题写 AI BL 드라마；频道简介写每周四晚 8 点（韩国时间）更新。简介据 ep 6、ep 8 官方简介；类型据官方话题 #사극BL 记古装。「北院公」是북원공的直译。制作方没写所在地，地区记待查。官方 X 查不到。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 284,
+      "title": "我们的关系 Our Relationship",
+      "title_zh": "我们的关系",
+      "title_en": "Our Relationship",
+      "title_orig": "우리 사이는",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "비트윈씬 Between Scene Studio",
+      "eps": "已更新 7 集，另有特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "做了十年朋友的两个人成了床伴，对这段关系的理解却不一样。",
+      "tags": [
+        "青梅竹马",
+        "后悔攻",
+        "暗恋"
+      ],
+      "genres": [],
+      "aired": "2026-11-29",
+      "links": {
+        "正片入口": "https://www.youtube.com/@betweenscene-bs",
+        "作者动态": "https://x.com/betweenscenebs"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 384,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。EP.01 2026-11-29 16:23、EP.07 2026-12-25 17:00（北京时间）；12-19 另有圣诞特别篇。频道简介写用 AI 做成影像。标签据 EP.01 官方话题 #후회공 #짝사랑수 #소꿉친구。官方 X 账号据 EP.07 简介。跟《我们之间》（id 264）不是同一部。制作方没写所在地，地区记待查。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 285,
+      "title": "盛夏的7号 Summer's No. 7",
+      "title_zh": "盛夏的7号",
+      "title_en": "Summer's No. 7",
+      "title_orig": "한여름의 7번",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "사르르 SARR.FILM",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "2007 年夏天，篮球部王牌、篮球部经理和拿着摄像机的广播部少年。",
+      "tags": [
+        "青梅竹马",
+        "青春"
+      ],
+      "genres": [
+        "校园"
+      ],
+      "aired": "2026-12-24",
+      "links": {
+        "正片入口": "https://www.youtube.com/@sarrfilm"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 385,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方（한여름 也是剧中人名）。预告 2026-12-24 19:28、EP.01 21:21（北京时间），简介写「This is an original fictional series created with AI」，频道简介写연재 중。类型据官方话题 #학원물 记校园。地区据官方 YouTube 频道自己填的所在地（韩国）。官方 X 查不到。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 286,
+      "title": "向导资格被取消 GUIDE STATUS: REVOKED",
+      "title_zh": "向导资格被取消",
+      "title_en": "GUIDE STATUS: REVOKED",
+      "title_orig": "가이드 자격 박탈",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "망망 스튜디오 MANGMANG STUDIO",
+      "eps": "已更新 3 集（EP.00 至 EP.02），另有特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "昏迷一个月醒来，曾是向导的他成了哨兵，S 级哨兵恋人回来却还要他引导。",
+      "tags": [
+        "向导哨兵"
+      ],
+      "genres": [],
+      "links": {
+        "正片入口": "https://www.youtube.com/@mangmang_studio",
+        "作者动态": "https://x.com/MANGMANG_studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 386,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。EP.01 2026-12-11 09:55、EP.02 2026-12-18 17:54（北京时间），12-24 23:01 圣诞特别篇；EP.00 https://www.youtube.com/watch?v=7R7Z8OvbYfQ 上传日期没核到，首播先空着。频道简介写「본 채널의 콘텐츠는 생성형 AI로 표현한 픽션입니다」。地区据官方 YouTube 频道自己填的所在地（韩国）。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 287,
+      "title": "本能地 INSTINCTIVELY",
+      "title_zh": "本能地",
+      "title_en": "INSTINCTIVELY",
+      "title_orig": "본능적으로",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "ONLY US",
+      "eps": "已更新 4 集，另有特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "新职员第一天上班，就对冷淡的企划本部长一见钟情。",
+      "tags": [
+        "办公室恋爱",
+        "上司下属",
+        "年下攻"
+      ],
+      "genres": [
+        "职场"
+      ],
+      "aired": "2026-11-23",
+      "links": {
+        "正片入口": "https://www.youtube.com/@onlyus.studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 387,
+      "added_at": "2026-12-25T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。EP.01 2026-11-23 20:00、EP.04 2026-12-20 00:38（北京时间），12-25 02:19 圣诞特别篇「첫 크리스마스」。官方简介写장르 BL·오피스 로맨스·연상연하、AI Generated Drama，话题有 #연하공 #사내연애。频道 11 月另有一组同角色的 [BL] EP.01–03 短片，没算进集数。制作方没写所在地，地区记待查。官方 X 查不到。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
     }
   ]
 }
