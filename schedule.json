@@ -136,13 +136,14 @@
       "title_zh": "越界",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "CLIFF 发布日期：EP.01 2026-11-02、EP.02 11-12、EP.03 11-22、EP.04 12-02，原先间隔 10 天；但 2026-12-12 CLIFF 仍只有 4 集（Updated 12/2），当天官方 YouTube 公开的是 EP.04，不是新一集。下一集日期未知；CLIFF 作品页：EP.05 定于 2026-12-24 19:00（北京时间）上线；EP.06 2027-01-05 全球公开，之后改为每周二更新；YouTube 公开日期未定",
-      "last_ep_date": "2026-12-02",
+      "schedule_detail": "CLIFF 发布日期：EP.01 2026-11-02、EP.02 11-12、EP.03 11-22、EP.04 12-02，原先间隔 10 天；但 2026-12-12 CLIFF 仍只有 4 集（Updated 12/2），当天官方 YouTube 公开的是 EP.04，不是新一集。下一集日期未知；CLIFF 作品页：EP.05 定于 2026-12-24 19:00（北京时间）上线；EP.06 2027-01-05 全球公开，之后改为每周二更新；YouTube 公开日期未定；EP.05 CLIFF 2026-12-24 19:00（北京时间）上线",
+      "last_ep_date": "2026-12-24",
       "next_expected": "2026-12-24",
       "evidence": [
         "https://watchcliff.com/en/work/out-of-line",
         "https://stringers.io/en/apps/play_com.netty.cliff.html",
-        "https://www.youtube.com/watch?v=6XFR_dc0Vvk"
+        "https://www.youtube.com/watch?v=6XFR_dc0Vvk",
+        "https://watchcliff.com/zh-Hans/work/out-of-line"
       ]
     },
     {
@@ -468,8 +469,8 @@
       "title_zh": "余白",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03、EP.05 12-10（周四）；官方 EP.04 简介与社区帖写「每周四更新」，12-12 已发 EP.06 预告，下一集 2026-12-17 按周四节奏推算。CLIFF 与 NovelaPlay 同步周四更新。",
-      "last_ep_date": "2026-12-17",
+      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03、EP.05 12-10（周四）；官方 EP.04 简介与社区帖写「每周四更新」，12-12 已发 EP.06 预告，下一集 2026-12-17 按周四节奏推算。CLIFF 与 NovelaPlay 同步周四更新。；EP.07 YouTube 2026-12-24 上线（CLIFF、NovelaPlay 同日）",
+      "last_ep_date": "2026-12-24",
       "next_expected": "2026-12-17",
       "evidence": [
         "https://www.youtube.com/@drama.pyotail/videos",
@@ -477,7 +478,8 @@
         "https://www.youtube.com/watch?v=O-ITEQBQJVU",
         "https://aimoviectrl.com/series/yeobaeg/s1e1/",
         "https://www.youtube.com/watch?v=Yeq8rOt-29Y",
-        "https://www.youtube.com/watch?v=kbtHvgqyrqQ"
+        "https://www.youtube.com/watch?v=kbtHvgqyrqQ",
+        "https://www.youtube.com/watch?v=ojwf3GDMvv4"
       ],
       "rule": {
         "type": "weekly",
@@ -844,14 +846,15 @@
       "title_zh": "Well, done.",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "制作方 MTYT STUDIO 2026-12-11 在 X 宣布：之后到完结，每周四 22:00 KST（北京时间 21:00）更新。EP.10 于 2026-12-10 上线（CLIFF 标 12/10 更新，YouTube EP.10 同日 21:00 北京时间）。EP.10 扩展版（9:52，18+）2026-12-17 在 CLIFF 上架，不算新一集；EP.11 2026-12-18 21:00（北京，周五）在 CLIFF 上线，NovelaPlay 同步到第 11 集；下一集按官方每周四写 12-24",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "制作方 MTYT STUDIO 2026-12-11 在 X 宣布：之后到完结，每周四 22:00 KST（北京时间 21:00）更新。EP.10 于 2026-12-10 上线（CLIFF 标 12/10 更新，YouTube EP.10 同日 21:00 北京时间）。EP.10 扩展版（9:52，18+）2026-12-17 在 CLIFF 上架，不算新一集；EP.11 2026-12-18 21:00（北京，周五）在 CLIFF 上线，NovelaPlay 同步到第 11 集；下一集按官方每周四写 12-24；EP.12 CLIFF 2026-12-24 21:00（北京时间）上线，NovelaPlay 同步到第 12 集",
+      "last_ep_date": "2026-12-24",
       "next_expected": "2026-12-24",
       "evidence": [
         "https://watchcliff.com/en/work/welldone",
         "https://novelaplay.app/zh/series/6b12963d605f41ef50d6d866",
         "https://x.com/mtyt_studio/status/2131252566252228722",
-        "https://www.youtube.com/watch?v=AtNOMcx4SHw"
+        "https://www.youtube.com/watch?v=AtNOMcx4SHw",
+        "https://watchcliff.com/zh-Hans/work/welldone"
       ],
       "rule": {
         "type": "weekly",
@@ -950,11 +953,12 @@
       "title_zh": "NOCTIS",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "CLIFF各集日期：EP.01 2026-11-10、EP.02 2026-11-13、EP.03 2026-11-19、EP.04 2026-11-26、EP.05 2026-12-02，间隔3/6/7/6天不稳定",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "CLIFF各集日期：EP.01 2026-11-10、EP.02 2026-11-13、EP.03 2026-11-19、EP.04 2026-11-26、EP.05 2026-12-02，间隔3/6/7/6天不稳定；EP.08（扩展版）CLIFF 2026-12-24 19:20（北京时间）上线",
+      "last_ep_date": "2026-12-24",
       "next_expected": "",
       "evidence": [
-        "https://watchcliff.com/en/work/work-h1d4n7"
+        "https://watchcliff.com/en/work/work-h1d4n7",
+        "https://watchcliff.com/zh-Hans/work/work-h1d4n7"
       ]
     },
     {
@@ -1003,7 +1007,7 @@
       "title_zh": "UNFINISHED",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "NovelaPlay官方系列页标注连载中，已上线正片第1–11集、预告1条、特别篇5条（2026-12-18核）；YouTube官方仅EP.1-3（EP.2为2026-09-20），BLWeekly称EP.4起转NovelaPlay独家。未见固定更新日公告",
+      "schedule_detail": "NovelaPlay官方系列页标注连载中，已上线正片第1–11集、预告1条、特别篇5条（2026-12-18核）；YouTube官方仅EP.1-3（EP.2为2026-09-20），BLWeekly称EP.4起转NovelaPlay独家。未见固定更新日公告；NovelaPlay 正片到第 12 集（2026-12-24 扫描）",
       "last_ep_date": "",
       "next_expected": "",
       "evidence": [
@@ -2202,8 +2206,8 @@
       "title_zh": "意外室友",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1 集 11-28，第 2 集 12-09；官方未公布更新周期",
-      "last_ep_date": "2026-12-09",
+      "schedule_detail": "CLIFF 作品页：第 1 集 11-28，第 2 集 12-09；官方未公布更新周期；EP03 CLIFF 2026-12-24 19:32（北京时间）上线",
+      "last_ep_date": "2026-12-24",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/the-accidental-roommate"
@@ -2280,8 +2284,8 @@
       "title_zh": "宜俊侑安",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线；第二季第 4 集 YouTube 2026-12-23 上线",
-      "last_ep_date": "2026-12-23",
+      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线；第二季第 4 集 YouTube 2026-12-23 上线；第二季第 5 集 YouTube 2026-12-25 上线",
+      "last_ep_date": "2026-12-25",
       "next_expected": "2026-12-27",
       "evidence": [
         "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1",
@@ -2291,7 +2295,8 @@
         "https://www.youtube.com/watch?v=sJM0DqFWoQc",
         "https://www.youtube.com/watch?v=glu7AvZG03E",
         "https://www.youtube.com/watch?v=eCJ7lJDExWg",
-        "https://www.youtube.com/watch?v=fad229AUMpk"
+        "https://www.youtube.com/watch?v=fad229AUMpk",
+        "https://www.youtube.com/watch?v=YE_9ief3cGU"
       ]
     },
     {
@@ -2342,13 +2347,14 @@
     {
       "id": 189,
       "title_zh": "ROWEN",
-      "status": "即将",
-      "schedule_type": "未知",
-      "schedule_detail": "正片日期未公布。NovelaPlay 作品页显示预告 2、预告 3 将在 2026-12-19 18:00（北京时间）放出",
-      "last_ep_date": "",
-      "next_expected": "",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "EP.01 YouTube 2026-12-24 上线；NovelaPlay 作品页预告第 2 集 2026-12-31 20:00（北京时间）",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "2026-12-31",
       "evidence": [
-        "https://novelaplay.app/zh/series/6b12b08e85a4a3d6aea26ef3"
+        "https://novelaplay.app/zh/series/6b12b08e85a4a3d6aea26ef3",
+        "https://www.youtube.com/watch?v=L9WpPeCnEtY"
       ]
     },
     {
