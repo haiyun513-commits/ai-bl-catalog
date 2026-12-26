@@ -138,7 +138,7 @@
       "schedule_type": "节奏推算",
       "schedule_detail": "CLIFF 发布日期：EP.01 2026-11-02、EP.02 11-12、EP.03 11-22、EP.04 12-02，原先间隔 10 天；但 2026-12-12 CLIFF 仍只有 4 集（Updated 12/2），当天官方 YouTube 公开的是 EP.04，不是新一集。下一集日期未知；CLIFF 作品页：EP.05 定于 2026-12-24 19:00（北京时间）上线；EP.06 2027-01-05 全球公开，之后改为每周二更新；YouTube 公开日期未定；EP.05 CLIFF 2026-12-24 19:00（北京时间）上线",
       "last_ep_date": "2026-12-24",
-      "next_expected": "2026-12-24",
+      "next_expected": "2027-01-05",
       "evidence": [
         "https://watchcliff.com/en/work/out-of-line",
         "https://stringers.io/en/apps/play_com.netty.cliff.html",
@@ -443,8 +443,8 @@
       "title_zh": "真话、假话，还有",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "EP.05 已于 2026-12 月初在官方 YouTube 上线；NovelaPlay 评论区多名观众称其为双周更新，但未核到官方明示档期与最近 3 集确切日期，不作推算；NovelaPlay 第 6 集 2026-12-22 扫到上线",
-      "last_ep_date": "2026-12-22",
+      "schedule_detail": "EP.05 已于 2026-12 月初在官方 YouTube 上线；NovelaPlay 评论区多名观众称其为双周更新，但未核到官方明示档期与最近 3 集确切日期，不作推算；NovelaPlay 第 6 集 2026-12-22 扫到上线；NovelaPlay 第 7 集 2026-12-25 扫到上线",
+      "last_ep_date": "2026-12-25",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=2xpWkOlJf1g",
@@ -884,8 +884,8 @@
       "title_zh": "My Father's Favorite Is My Secret Lover",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "CLIFF Ep8 2026-12-26 03:02（北京时间）上线",
+      "last_ep_date": "2026-12-26",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/my-father-s-favorite-is-my-secret-lover"
@@ -1041,8 +1041,8 @@
       "title_zh": "驯服",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "BLEND《Taming》已进入Part 2（Save Me），YouTube最新核到Part 2 EP.6『Desire』，视频文案称新集在NovelaPlay抢先看；Part 2 EP.4曾预告NovelaPlay先行，未见固定星期公告；NovelaPlay 2026-12-18 23:33 巡查时已到 PART 2 EP09「救救我」（作品页第 15 集），页面没写上线时间，最近一集日期没改",
-      "last_ep_date": "2026-12-11",
+      "schedule_detail": "BLEND《Taming》已进入Part 2（Save Me），YouTube最新核到Part 2 EP.6『Desire』，视频文案称新集在NovelaPlay抢先看；Part 2 EP.4曾预告NovelaPlay先行，未见固定星期公告；NovelaPlay 2026-12-18 23:33 巡查时已到 PART 2 EP09「救救我」（作品页第 15 集），页面没写上线时间，最近一集日期没改；NovelaPlay 2026-12-25 22:58 巡查时到 PART 2 EP10（作品页第 16 集）",
+      "last_ep_date": "2026-12-25",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=kGU1eWvK_6s",
@@ -1231,8 +1231,8 @@
       "title_zh": "两倍招架不住",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "CLIFF Episode 28 2026-12-26 08:37（北京时间）上线",
+      "last_ep_date": "2026-12-26",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/two-much-to-handle"
@@ -1541,12 +1541,13 @@
       "title_zh": "OFFSET",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "YouTube 正片 Ep.14「Should I Be Worried?」2026-12-18 上线（12-16、12-17 两支标 EP.14 的是短片和预告）；未见 finale 标注",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "YouTube 正片 Ep.14「Should I Be Worried?」2026-12-18 上线（12-16、12-17 两支标 EP.14 的是短片和预告）；未见 finale 标注；Ep.14 Part 2 2026-12-25 21:58（北京时间）上线，跟 12-18 那支同属第 14 集，集数不变",
+      "last_ep_date": "2026-12-25",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=HitDLlWFCn8",
-        "https://www.youtube.com/watch?v=OCc3rd_SD30"
+        "https://www.youtube.com/watch?v=OCc3rd_SD30",
+        "https://www.youtube.com/watch?v=JHwtpwTX5j8"
       ]
     },
     {
@@ -2380,8 +2381,8 @@
       "title_zh": "纯粹执念",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "制作方 CLIFF 主页写明每周更新（매주 새 에피소드 공개），没说周几。第 1 集 12-13，第 2 集 12-14，第 3 集 12-17，第 4 集 12-23（北京时间）",
-      "last_ep_date": "2026-12-23",
+      "schedule_detail": "制作方 CLIFF 主页写明每周更新（매주 새 에피소드 공개），没说周几。第 1 集 12-13，第 2 集 12-14，第 3 集 12-17，第 4 集 12-23（北京时间）；第 5 集「위험한 밤 Dangerous Night」12-25 23:04（北京时间）",
+      "last_ep_date": "2026-12-25",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/pure-obsession",
@@ -2433,12 +2434,13 @@
       "title_zh": "危险誓约",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube EP.01 12-18；NovelaPlay 作品页写第 2 集 2026-12-25 20:00（北京时间）上线",
-      "last_ep_date": "2026-12-18",
-      "next_expected": "2026-12-25",
+      "schedule_detail": "官方 YouTube EP.01 12-18；NovelaPlay 作品页写第 2 集 2026-12-25 20:00（北京时间）上线；YouTube EP.02 2026-12-25 20:00（北京时间）上线，NovelaPlay 同步到第 2 集；NovelaPlay 作品页预告第 3 集 2027-01-01 20:00（北京时间）",
+      "last_ep_date": "2026-12-25",
+      "next_expected": "2027-01-01",
       "evidence": [
         "https://www.youtube.com/watch?v=vK2RL4x0PQk",
-        "https://novelaplay.app/zh/series/6b0f2e532761f0e84804195f"
+        "https://novelaplay.app/zh/series/6b0f2e532761f0e84804195f",
+        "https://www.youtube.com/watch?v=NGhl0eeDlUA"
       ]
     },
     {
@@ -2691,11 +2693,12 @@
       "title_zh": "教天使犯罪",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube EP.01 12-15；官方写明第 2 集 2026-12-26 上线",
-      "last_ep_date": "2026-12-15",
+      "schedule_detail": "官方 YouTube EP.01 12-15；官方写明第 2 集 2026-12-26 上线；EP.02 2026-12-25 23:00（北京时间）上线",
+      "last_ep_date": "2026-12-25",
       "next_expected": "2026-12-26",
       "evidence": [
-        "https://www.youtube.com/watch?v=rOjEQpOIoRI"
+        "https://www.youtube.com/watch?v=rOjEQpOIoRI",
+        "https://www.youtube.com/watch?v=0YOIh9Vt8dY"
       ]
     },
     {
@@ -3629,6 +3632,19 @@
         "https://www.youtube.com/watch?v=EsgRmL4d8l8",
         "https://www.youtube.com/watch?v=HpdT4Augfx0",
         "https://www.youtube.com/watch?v=4SeESRt0hrY"
+      ]
+    },
+    {
+      "id": 288,
+      "title_zh": "幕后",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方公告：开场片 12-03 21:00，EP.1、EP.2 12-07（周一）21:00 NovelaPlay 先行，EP.4 起每周一 21:00 NovelaPlay 独家（公告没写时区）",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://novelaplay.app/th/series-announcements/6b0c56cc511050a7edb1210c",
+        "https://novelaplay.app/zh/series/6ae83874f04e7f023252f90d"
       ]
     }
   ]
