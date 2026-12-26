@@ -305,7 +305,9 @@
       "title_zh": "逃犬",
       "title_en": "The Runaway Hound",
       "title_orig": "도망친 개",
-      "aliases": ["逃跑的狗"],
+      "aliases": [
+        "逃跑的狗"
+      ],
       "date": null,
       "status": "完结",
       "region": "韩国",
@@ -571,7 +573,7 @@
       "status": "完结",
       "region": "韩国",
       "studio": "Beluluga Film",
-      "eps": "第一季 8 集（合集约 1 小时）",
+      "eps": "第一季 8 集（合集约 1 小时），另有特别篇",
       "rating": "⭐ 观众评分：2.6/5",
       "rating_num": 2.6,
       "description": "以十九世纪末欧洲贵族为背景：钢琴师与大公的秘密恋情被政治婚约撕开。制作方为韩国独立创作者。",
@@ -616,7 +618,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Beluluga Film",
-      "eps": "已更新 10 集（YouTube 竖屏版，总集数未核实）",
+      "eps": "已更新 10 集，另有特别篇（YouTube 竖屏版，总集数未核实）",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "《夜曲》角色的现代时装平行短篇。",
@@ -720,7 +722,9 @@
       "title_zh": "Brake ONE",
       "title_en": "Brake ONE",
       "title_orig": "브레이크 원",
-      "aliases": ["刹车一号"],
+      "aliases": [
+        "刹车一号"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -978,7 +982,9 @@
       "title_zh": "Level Off",
       "title_en": "Level Off",
       "title_orig": "레벨오프",
-      "aliases": ["降档"],
+      "aliases": [
+        "降档"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -1259,7 +1265,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "FOLIE FOLLY",
-      "eps": "已更新 6 集",
+      "eps": "已更新 7 集",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "同居与执着。",
@@ -1823,7 +1829,9 @@
       "title_zh": "白色的界线",
       "title_en": "THE WHITE LINE",
       "title_orig": "",
-      "aliases": ["白色境界"],
+      "aliases": [
+        "白色境界"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -1862,7 +1870,11 @@
       "title_zh": "Well, done.",
       "title_en": "Well, done.",
       "title_orig": "웰던",
-      "aliases": ["全熟", "Well-Done", "Well Done"],
+      "aliases": [
+        "全熟",
+        "Well-Done",
+        "Well Done"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -2144,7 +2156,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BLEND",
-      "eps": "Part 2 已更新 9 集",
+      "eps": "Part 2 已更新 10 集",
       "rating": "",
       "rating_num": null,
       "description": "钢琴家的琴声引来一个男人再度找上门，久别的旧人也重新出现，三人陷入三角纠葛。",
@@ -2186,7 +2198,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "SugarCube",
-      "eps": "已更新 23 集",
+      "eps": "已更新 23 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "飞行员 Ren 与相差十二岁的大学生 Haru 再次同住，各怀心事，感情慢慢起了变化。",
@@ -2467,7 +2479,9 @@
       "title_zh": "水面之外",
       "title_en": "Out of the Water",
       "title_orig": "",
-      "aliases": ["出水"],
+      "aliases": [
+        "出水"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -2622,7 +2636,9 @@
       "title_zh": "命不久矣的皇太子执念于我",
       "title_en": "The Dying Crown Prince Is Obsessed",
       "title_orig": "시한부 황태자가 집착합니다",
-      "aliases": ["限时皇太子的执念"],
+      "aliases": [
+        "限时皇太子的执念"
+      ],
       "date": null,
       "status": "完结",
       "region": "韩国",
@@ -2749,7 +2765,9 @@
       "title_zh": "BREATHE ME",
       "title_en": "BREATHE ME",
       "title_orig": "",
-      "aliases": ["吸入我"],
+      "aliases": [
+        "吸入我"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -2951,7 +2969,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "FLOTCAT",
-      "eps": "已更新 6 集",
+      "eps": "已更新 6 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "巴黎万圣节一夜的对象，三天后成了同机的副机长；「在首尔是陌生人」的约定，在经停地一再动摇。",
@@ -3225,7 +3243,9 @@
       "title_zh": "丘比特坠入爱河的方法",
       "title_en": "How Cupid Falls in Love",
       "title_orig": "큐피드가 사랑에 빠지는 방법",
-      "aliases": ["丘比特之箭"],
+      "aliases": [
+        "丘比特之箭"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -3359,7 +3379,9 @@
       "title_zh": "BODY GAME",
       "title_en": "BODY GAME",
       "title_orig": "BODY GAME",
-      "aliases": ["身体游戏"],
+      "aliases": [
+        "身体游戏"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -3759,7 +3781,9 @@
       "title_zh": "人盯人",
       "title_en": "Man to Man",
       "title_orig": "",
-      "aliases": ["心对心"],
+      "aliases": [
+        "心对心"
+      ],
       "date": null,
       "status": "完结",
       "region": "待查",
@@ -3879,7 +3903,9 @@
       "title_zh": "肉体劳动契约关系",
       "title_en": "Physical Labor Contract Relationship",
       "title_orig": "",
-      "aliases": ["劳动契约关系"],
+      "aliases": [
+        "劳动契约关系"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -4518,7 +4544,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "FanDrama",
-      "eps": "已更新 7 集",
+      "eps": "已更新 8 集",
       "rating": "",
       "rating_num": null,
       "description": "被黑手党大佬收养的孤儿，美貌烫手，却不是他最锋利的牌。",
@@ -4557,7 +4583,7 @@
       "status": "连载",
       "region": "中国",
       "studio": "wuc-dc",
-      "eps": "已更新 10 集",
+      "eps": "已更新 10 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "中国地下拳击手与美国高中男生彼此治愈、互相救赎的故事。",
@@ -4828,7 +4854,9 @@
       "title_zh": "咬碎薄荷糖",
       "title_en": "Crunch the Mint",
       "title_orig": "",
-      "aliases": ["咬碎薄荷"],
+      "aliases": [
+        "咬碎薄荷"
+      ],
       "date": null,
       "status": "连载",
       "region": "待查",
@@ -4867,12 +4895,14 @@
       "title_zh": "两倍招架不住",
       "title_en": "Two much to handle",
       "title_orig": "",
-      "aliases": ["难以承受的双份"],
+      "aliases": [
+        "难以承受的双份"
+      ],
       "date": null,
       "status": "连载",
       "region": "待查",
       "studio": "LucasRianLucius",
-      "eps": "已更新 27 集，另有特别篇",
+      "eps": "已更新 28 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "莱恩一见钟情，却发现暗恋对象有个同卵双胞胎。",
@@ -6887,7 +6917,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "성경김",
-      "eps": "已更新 4 集，另有外传 1 支（第 2 集和外传 18+）",
+      "eps": "已更新 5 集，另有外传 1 支（第 2 集和外传 18+）",
       "rating": "",
       "rating_num": null,
       "description": "伦敦芭蕾舞团的新人舞者艾利，搭档偏偏是小时候认识、却瞒着不说的明星舞者，身边还有一个越来越放不下他的人。",
@@ -7059,7 +7089,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "FANTAMANTIC",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "家道中落、被迫接受联姻的人，遇上什么都有、唯独对爱情没兴趣的人。每次见面都要针锋相对。",
@@ -7257,7 +7287,9 @@
       "title_zh": "PAIN DAMAGE",
       "title_en": "PAIN DAMAGE",
       "title_orig": "패인데미지",
-      "aliases": ["疼痛伤害"],
+      "aliases": [
+        "疼痛伤害"
+      ],
       "date": null,
       "status": "连载",
       "region": "韩国",
@@ -7820,7 +7852,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "릴 스튜디오 (Reel Studio)",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "天使掉进拉斯维加斯的后巷，被脱衣舞俱乐部老板捡了回去。老板决定什么都教他，麻烦的是他学得太快。",
@@ -10584,6 +10616,46 @@
         "YouTube"
       ],
       "research_note": "中文名为原名直译，非官方。EP.01 2026-11-23 20:00、EP.04 2026-12-20 00:38（北京时间），12-25 02:19 圣诞特别篇「첫 크리스마스」。官方简介写장르 BL·오피스 로맨스·연상연하、AI Generated Drama，话题有 #연하공 #사내연애。频道 11 月另有一组同角色的 [BL] EP.01–03 短片，没算进集数。制作方没写所在地，地区记待查。官方 X 查不到。海报待补。2026-12-25 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 288,
+      "title": "幕后 BE:HIND",
+      "title_zh": "幕后",
+      "title_en": "BE:HIND",
+      "title_orig": "비하인드 BE:HIND",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "ODD:ONE STUDIO",
+      "eps": "NovelaPlay 共 11 支（含开场片、预告和特别视频），正片集数待核",
+      "rating": "",
+      "rating_num": null,
+      "description": "《命不久矣的皇太子执念于我》演员阵容出演的 AI BL 恋爱真人秀。",
+      "tags": [
+        "恋爱真人秀",
+        "男演员",
+        "竞争"
+      ],
+      "genres": [
+        "演艺圈"
+      ],
+      "aired": "2026-12-07",
+      "links": {
+        "NovelaPlay": "https://novelaplay.app/zh/series/6ae83874f04e7f023252f90d",
+        "作者动态": "https://x.com/oddoneofficial"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 388,
+      "added_at": "2026-12-26T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "NovelaPlay"
+      ],
+      "research_note": "中文名为 NovelaPlay 中文页标题《BE:HIND 幕后》。官方公告（NovelaPlay，ODD:ONE）写明是 ODD:ONE 宇宙第一部、《命不久矣的皇太子执念于我》（id 109）演员阵容出演的 AI BL 恋爱真人秀：开场片 12-03 21:00，EP.1、EP.2 12-07（周一）21:00 NovelaPlay 先行，EP.4 起每周一 21:00 NovelaPlay 独家（公告没写时区）。作品页要登录验年龄，分集看不到，正片到第几集待核。类型 13 个里只有演艺圈沾边。地区官方没写，记待查。海报待补。2026-12-26 欧珩核对，小文补新剧交件。"
     }
   ]
 }
