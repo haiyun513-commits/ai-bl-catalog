@@ -535,7 +535,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BAD HABIT",
-      "eps": "已出 3 集（总集数未核实）",
+      "eps": "已出 3 集（总集数未核实），另有特别篇",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "BAD HABIT 连载短剧。",
@@ -953,7 +953,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Drama Dot",
-      "eps": "已更新 11 集",
+      "eps": "已更新 12 集",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "朋友以上的拉扯。",
@@ -1836,7 +1836,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BETWEEN US",
-      "eps": "已更新 3 集，另有特别篇",
+      "eps": "已更新 4 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "柳伊宰想逃离囚禁他的徐在民，在民的弟弟徐在河却开始跨过他划下的线。",
@@ -2326,7 +2326,8 @@
       "genres": [],
       "links": {
         "CLIFF": "https://watchcliff.com/de/work/work-a1c7fd",
-        "NovelaPlay": "https://novelaplay.app/zh/series/6acb7efe61817cd5b7f8b1f6"
+        "NovelaPlay": "https://novelaplay.app/zh/series/6acb7efe61817cd5b7f8b1f6",
+        "CLIFF（PART 2）": "https://watchcliff.com/zh-Hans/work/work-95f1c9"
       },
       "image": "covers/97-lacrimosa-day-of-tears.jpg",
       "thumbnail": "covers/v/97-lacrimosa-day-of-tears.jpg",
@@ -2524,7 +2525,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "whatif_irl",
-      "eps": "已更新 7 集",
+      "eps": "已更新 7 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "哨兵向导设定。S级哨兵Kitt与向导Sunwoo相爱，却迟迟不成正式搭档。",
@@ -3826,7 +3827,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "STUDIO_MOSOU",
-      "eps": "已更新 3 集",
+      "eps": "已更新 4 集",
       "rating": "",
       "rating_num": null,
       "description": "李诗安穿进BL小说，成了欺负主受诺埃尔、早早下线的哥哥，弟弟却异常善良。",
@@ -4583,7 +4584,7 @@
       "status": "连载",
       "region": "中国",
       "studio": "wuc-dc",
-      "eps": "已更新 10 集，另有特别篇",
+      "eps": "已更新 11 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "中国地下拳击手与美国高中男生彼此治愈、互相救赎的故事。",
@@ -5160,10 +5161,10 @@
       "title_en": "NOCTURNE IN GREEN",
       "title_orig": "",
       "date": null,
-      "status": "连载",
+      "status": "完结",
       "region": "韩国",
       "studio": "studio rairai",
-      "eps": "已更新 6 集",
+      "eps": "7 集",
       "rating": "",
       "rating_num": null,
       "description": "纽约地下赌场的荷官被诬为传奇赌徒「Nocturne」的同伙，而那个人竟是住对门的上班族。",
@@ -5987,7 +5988,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "HOWII STUDIO（호위스튜디오）",
-      "eps": "已更新 4 集",
+      "eps": "已更新 5 集",
       "rating": "",
       "rating_num": null,
       "description": "明星律师醉后吻了初次见面的男人，酒醒之后，他有了再见对方的理由。",
@@ -7455,7 +7456,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "DEAR SCENE",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "一直以为他会永远在身边，等人走了，才明白那些日子都是喜欢。",
@@ -9553,7 +9554,7 @@
       "status": "即将",
       "region": "韩国",
       "studio": "OMO",
-      "eps": "未公布（目前只有预告）",
+      "eps": "未公布（目前只有预告，官方写 2027-01-04 公开）",
       "rating": "",
       "rating_num": null,
       "description": "十七岁樱花飘落的四月，韩国转学生来到日本海边小镇，有个少年的心渐渐被他吸引。",
@@ -10515,7 +10516,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "사르르 SARR.FILM",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "2007 年夏天，篮球部王牌、篮球部经理和拿着摄像机的广播部少年。",
@@ -10946,16 +10947,16 @@
       "title_en": "DEVOUR",
       "title_orig": "DEVOUR",
       "date": null,
-      "status": "即将",
+      "status": "连载",
       "region": "待查",
       "studio": "WASABI",
-      "eps": "未公布（目前有官方预告和圣诞特别篇）",
+      "eps": "已更新 1 集，另有圣诞特别篇",
       "rating": "",
       "rating_num": null,
       "description": "",
       "tags": [],
       "genres": [],
-      "aired": null,
+      "aired": "2026-12-27",
       "links": {
         "正片入口": "https://www.youtube.com/@wasabi-bl"
       },
@@ -11243,6 +11244,357 @@
         "YouTube"
       ],
       "research_note": "中文名为原名直译，非官方；官方没有英文名。官方标题写 [AI BL 단편]，简介写 AI Drama、Created · Directed by Stillwater BL Studio。第 1 集 2026-12-18、第 2 集 2026-12-26（北京时间），第 2 集官方简介写是圣诞节的后续故事。简介据第 1 集官方简介（견습 사제、300년을 홀로 산 뱀파이어 성주、나무꾼 행세）；类型据官方 #다크판타지 #코믹 #로맨틱코미디；标签据官方 #정체숨김 #쌍방구원。跟《公爵唯一的向导》（id 213）同一个制作方，是另一部。地区按 id 213 记韩国。海报待补。2026-12-27 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 305,
+      "title": "黑色慈悲 BLACK MERCY",
+      "title_zh": "黑色慈悲",
+      "title_en": "BLACK MERCY",
+      "title_orig": "검은 자비",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "YAMI STUDIOS",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "三年前家族以谋反之名被毁的医生，去应聘签下那道敕令的大公的专属主治医生。",
+      "tags": [
+        "复仇"
+      ],
+      "genres": [],
+      "aired": "2026-12-27",
+      "links": {
+        "正片入口": "https://www.youtube.com/@maomao0302-w9m"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 405,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为英文名直译，非官方。EP.01 2026-12-27 17:00（北京时间），标题写 AI Drama，频道简介写用 AI 制作。简介据 EP.01 官方简介（3 年前因반역失去一切、应聘콘스탄틴 대공 전담 주치의）；「复仇」据官方简介。类型官方没写，空着。频道登记国家为韩国。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 306,
+      "title": "reMARKable",
+      "title_zh": "reMARKable",
+      "title_en": "reMARKable",
+      "title_orig": "reMARKable",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "reMARKable | 리마커블",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "导弹轰炸后陷入混乱的城市里，一名哨兵遇见为救人擅自使用能力的另一名哨兵，水与火的初遇。",
+      "tags": [
+        "向导哨兵"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-12-26",
+      "links": {
+        "正片入口": "https://www.youtube.com/@reMARKable_aibl"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 406,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。EP.01 简介写用 AI 制作。简介据 EP.01 官方简介（물을 다루는 센티넬과 불을 다루는 센티넬，官方没说谁控水谁控火，所以没写）；类型据频道简介 Supernatural、标题 Sentinelverse。频道简介写 Korean AI BL 是说作品，频道没登记国家，地区记待查。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 307,
+      "title": "外甥的亲爹喜欢我 My Nephew's Real Dad Has a Crush on Me",
+      "title_zh": "外甥的亲爹喜欢我",
+      "title_en": "My Nephew's Real Dad Has a Crush on Me",
+      "title_orig": "조카의 친부가 나를 좋아한다",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "일사영 ilsao0",
+      "eps": "已更新 3 集，另有圣诞特别篇和 IF 番外",
+      "rating": "",
+      "rating_num": null,
+      "description": "四年后，外甥的亲爹回来了。",
+      "tags": [],
+      "genres": [],
+      "aired": "2026-12-20",
+      "links": {
+        "正片入口": "https://www.youtube.com/@ilsa__o_o"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 407,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名用官方 IF 番外简介里的写法「外甥的亲爹喜欢我」。频道简介写是 BL AI 드라마。简介据 EP.1 合本官方简介（4년 만에 돌아온 조카의 친부）。频道没登记国家，地区记待查。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 308,
+      "title": "大叔与小屁孩 Mister & Kiddo",
+      "title_zh": "大叔与小屁孩",
+      "title_en": "Mister & Kiddo",
+      "title_orig": "아저씨와 얼라",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "수헬필름 SUHEL FILM",
+      "eps": "未公布（目前有 EP.0）",
+      "rating": "",
+      "rating_num": null,
+      "description": "三十三岁的大叔和今天复学的二十三岁小屁孩，相差十岁的恋爱。",
+      "tags": [
+        "年龄差"
+      ],
+      "genres": [
+        "喜剧"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/@suhel_film"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 408,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。频道简介写 AI로 만드는 로맨스 드라마。简介据 EP.0 官方简介（차승준 33、송일랑 23 복학）和频道简介（열 살 차이 로맨스）；类型据官方 #로코；「年龄差」据官方 #나이차커플。EP.0 简介里又写「1화」，按标题记 EP.0、状态记即将。频道没登记国家，地区记待查。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 309,
+      "title": "如果是命运就会再见 If it's Fate, We'll Meet Again",
+      "title_zh": "如果是命运就会再见",
+      "title_en": "If it's Fate, We'll Meet Again",
+      "title_orig": "운명이면 다시 만나",
+      "date": null,
+      "status": "完结",
+      "region": "韩国",
+      "studio": "What you want",
+      "eps": "9 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "对方的恋爱绯闻让他一直放不下心，两人故事的最后一章。",
+      "tags": [],
+      "genres": [],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/@wyw.studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 409,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。标题写 AI BL DRAMA；EP9 标题写 Final，简介写 Final Episode、마지막 이야기，记完结 9 集。简介据 EP9 官方简介，人名拿不准中文译名没写。首播日期没核到，空着。频道登记国家为韩国。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 310,
+      "title": "我的不信任条件 Conditions of My Distrust",
+      "title_zh": "我的不信任条件",
+      "title_en": "Conditions of My Distrust",
+      "title_orig": "내 불신의 조건",
+      "date": null,
+      "status": "完结",
+      "region": "待查",
+      "studio": "군밤토리 GunbamTori",
+      "eps": "第一季 15 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "十年前的暑假，他在奶奶家遇见来乡下疗养的病弱少年。",
+      "tags": [],
+      "genres": [],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/@roastbamtory",
+        "作者动态": "https://x.com/roastbamtory"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 410,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；英文名据官方 X 和视频。频道简介写用 AI 制作 BL 剧。EP.15 标 Season 1 Finale，官方 X 也写第一季结束，按当前季记完结。简介据 EP.15 官方简介，人名拿不准中文译名没写。首播日期没核到，空着。跟《登录我们》（id 254）同一个制作方，是另一部；地区跟 id 254 一样记待查。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 311,
+      "title": "TOO BIG",
+      "title_zh": "TOO BIG",
+      "title_en": "TOO BIG",
+      "title_orig": "투빅",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "he:eh",
+      "eps": "已更新 5 集，另有圣诞特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "高中时比自己矮的学弟，长到一百九十厘米后搬到了隔壁。",
+      "tags": [
+        "年下攻",
+        "初恋",
+        "双向暗恋"
+      ],
+      "genres": [
+        "喜剧"
+      ],
+      "aired": "2026-12-08",
+      "links": {
+        "正片入口": "https://www.youtube.com/@heeh.studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 411,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "官方中文也写《TOO BIG》，沿用。频道简介写 AI로 제작한 창작물。简介据 EP.01 官方简介；类型据官方 로코 / #로맨틱코미디；标签据官方 #쌍방짝사랑 #첫사랑 和角色设定（22 岁 190cm 的도담是공，比 23 岁的해준小）。频道没登记国家，地区记待查。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 312,
+      "title": "门外很危险 Danger Next Door",
+      "title_zh": "门外很危险",
+      "title_en": "Danger Next Door",
+      "title_orig": "문 밖은 위험해",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "묘금 필름 Myogeum Film",
+      "eps": "已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "每天夜里房子都会移动，一墙之隔的两个邻居的故事。",
+      "tags": [
+        "邻居"
+      ],
+      "genres": [],
+      "aired": "2026-12-20",
+      "links": {
+        "正片入口": "https://www.youtube.com/@MyogeumFilm"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 412,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译（我这边没看到官方中文名）；英文名据官方简介 Danger Next Door。官方写영상·목소리·음악은 AI로 만들었습니다。简介据 1화、2화官方简介。频道登记国家为韩国。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 313,
+      "title": "The Stories of Shin",
+      "title_zh": "The Stories of Shin",
+      "title_en": "The Stories of Shin",
+      "title_orig": "신의 서사들",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "blbakerstudio",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "十年之后，他回来了。",
+      "tags": [],
+      "genres": [],
+      "aired": "2026-12-17",
+      "links": {
+        "正片入口": "https://www.youtube.com/@blbakerstudio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 413,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "剧名里的「신」是人名（류신），拿不准中文译名，沿用英文名。官方写用生成式 AI 制作。官方简介没有剧情介绍，简介据官方短视频「10년 만에, 그가 돌아왔다」。频道登记国家为韩国。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 314,
+      "title": "Blue Confession",
+      "title_zh": "Blue Confession",
+      "title_en": "Blue Confession",
+      "title_orig": "청의 고백",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "골방 AI",
+      "eps": "已更新 9 集，另有圣诞特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "被强加的命运和想守护的人之间，他的心开始动摇。",
+      "tags": [],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/@GolbangAI"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 414,
+      "added_at": "2026-12-27T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。官方写图像、视频、声音都用生成式 AI 制作。简介据 EP.09 官方简介，人名拿不准中文译名没写；类型据官方 #aifantasy。交件写 EP.01 2026-10-14、另有 EP.00 序章，我这边没核到，首播日期先空着、序章没记。频道登记国家为韩国。官方 X 查不到。海报待补。2026-12-27 欧珩核对，啵啵 X 巡逻交件。"
     }
   ]
 }
