@@ -318,12 +318,13 @@
       "title_zh": "哪有这种朋友",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "blglflix 标 On air；官方频道已出至少 EP.07（播放列表此前列至 EP.06，其后频道页可见 EP.07），未见 finale 标注与官方档期",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "blglflix 标 On air；官方频道已出至少 EP.07（播放列表此前列至 EP.06，其后频道页可见 EP.07），未见 finale 标注与官方档期；EP.11 YouTube 编辑版 2026-12-27 11:00（北京时间），官方写完整版在 NovelaPlay",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "http://www.youtube.com/playlist?list=PLdDZACtPfuTU",
-        "https://blglflix.com/rankings/on-air/"
+        "https://blglflix.com/rankings/on-air/",
+        "https://www.youtube.com/watch?v=0BQF1PBiLww"
       ]
     },
     {
@@ -647,8 +648,8 @@
       "title_zh": "LEON / NOEL",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "CLIFF EP.06 2026-12-26 21:05（北京时间）",
+      "last_ep_date": "2026-12-26",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/leon-noel"
@@ -659,8 +660,8 @@
       "title_zh": "殿下，您被狐狸绑架了！",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "正片EP1 2026-12-02、EP2-16集中于12-03、EP17 2026-12-04，另有SPECIAL至12-06，属集中投放非稳定周期",
-      "last_ep_date": "2026-12-04",
+      "schedule_detail": "正片EP1 2026-12-02、EP2-16集中于12-03、EP17 2026-12-04，另有SPECIAL至12-06，属集中投放非稳定周期；CLIFF 作品页 EP 18–21 12-14、EP 22 2026-12-26 23:44（北京时间）",
+      "last_ep_date": "2026-12-26",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/fox-hwanyeon1314"
@@ -1307,12 +1308,13 @@
       "title_zh": "导火线",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "YouTube最新EP.6发布于2026-11-22（频道统计页时间戳），EP.5为2026-11-09，间隔约13天且样本不足，不作推算；未见EP.6为完结集或全剧集数的官方标注，故事另在Postype以小说连载，完结状态无法确认",
-      "last_ep_date": "2026-11-22",
+      "schedule_detail": "YouTube最新EP.6发布于2026-11-22（频道统计页时间戳），EP.5为2026-11-09，间隔约13天且样本不足，不作推算；未见EP.6为完结集或全剧集数的官方标注，故事另在Postype以小说连载，完结状态无法确认；EP.7 2026-12-27 10:33（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=_sHNQz1MkiY",
-        "https://sns-rank.com/board/bbs/board.php?bo_table=youtube&wr_id=12692&sst=view_cnt&sod=desc&sop=and&page=9"
+        "https://sns-rank.com/board/bbs/board.php?bo_table=youtube&wr_id=12692&sst=view_cnt&sod=desc&sop=and&page=9",
+        "https://www.youtube.com/watch?v=x2Q8-Y_ZGCk"
       ]
     },
     {
@@ -1852,15 +1854,16 @@
     {
       "id": 153,
       "title_zh": "Ash and Gold",
-      "status": "连载",
+      "status": "完结",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方EP.9及短视频原文：Release Schedule 7th·17th·27th each month (KST)，且预告EP.10于December 7；EP.9于2026-11-27发布，按官方档期EP.10为2026-12-07，下一集2026-12-17",
-      "last_ep_date": "2026-12-07",
+      "schedule_detail": "官方EP.9及短视频原文：Release Schedule 7th·17th·27th each month (KST)，且预告EP.10于December 7；EP.9于2026-11-27发布，按官方档期EP.10为2026-12-07，下一集2026-12-17；EP.10 2026-12-07（官方档期和官方 Shorts）；EP.11 2026-12-17 20:30（北京时间），官方标题写「시즌 1 최종화」，第一季完结；NovelaPlay 的 11 集扩展版官方写稍后公开",
+      "last_ep_date": "2026-12-17",
       "next_expected": "2026-12-17",
       "evidence": [
         "https://www.youtube.com/watch?v=uhvHxkQD6z8",
         "https://www.youtube.com/shorts/P5k9bRZGHJU",
-        "https://www.youtube.com/watch?v=JTqWs5qwvW4"
+        "https://www.youtube.com/watch?v=JTqWs5qwvW4",
+        "https://www.youtube.com/watch?v=up_6GVhNI-s"
       ],
       "rule": {
         "type": "monthly",
@@ -2205,13 +2208,14 @@
       "title_zh": "爱你的邻居",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方简介写明不定期更新（비정기로 찾아옵니다）；EP.01 2026-12-14；EP.02 2026-12-18；EP.04 2026-12-21",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "官方简介写明不定期更新（비정기로 찾아옵니다）；EP.01 2026-12-14；EP.02 2026-12-18；EP.04 2026-12-21；EP.05 2026-12-27 09:00（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=f_kQ2LkKYYE",
         "https://www.youtube.com/watch?v=dCfTnx6iN4o",
-        "https://www.youtube.com/watch?v=bp7yfeD9Dys"
+        "https://www.youtube.com/watch?v=bp7yfeD9Dys",
+        "https://www.youtube.com/watch?v=UZPHhs0sNyM"
       ]
     },
     {
@@ -2298,8 +2302,8 @@
       "title_zh": "宜俊侑安",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线；第二季第 4 集 YouTube 2026-12-23 上线；第二季第 5 集 YouTube 2026-12-25 上线；第二季第 6 集 YouTube 2026-12-26 上线",
-      "last_ep_date": "2026-12-26",
+      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线；第二季第 4 集 YouTube 2026-12-23 上线；第二季第 5 集 YouTube 2026-12-25 上线；第二季第 6 集 YouTube 2026-12-26 上线；第二季第 7 集 YouTube 2026-12-27 上线",
+      "last_ep_date": "2026-12-27",
       "next_expected": "2026-12-27",
       "evidence": [
         "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1",
@@ -2335,14 +2339,15 @@
       "title_zh": "副作用",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP 01 09-27、EP 02 10-03、EP 03 10-10、EP 04 10-17、EP 05 11-07、EP 06 11-16、EP 07 12-01；官方未公布更新周期",
-      "last_ep_date": "2026-12-01",
+      "schedule_detail": "官方 YouTube：EP 01 09-27、EP 02 10-03、EP 03 10-10、EP 04 10-17、EP 05 11-07、EP 06 11-16、EP 07 12-01；官方未公布更新周期；EP 08 2026-12-26 21:15（北京时间）",
+      "last_ep_date": "2026-12-26",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=BxaRx1RB524",
         "https://www.youtube.com/watch?v=USeaG1ex9h4",
         "https://www.youtube.com/watch?v=bku0hlwgq5s",
-        "https://www.youtube.com/watch?v=OWhCf093XgI"
+        "https://www.youtube.com/watch?v=OWhCf093XgI",
+        "https://www.youtube.com/watch?v=3gKA_p8TEmU"
       ]
     },
     {
@@ -2377,8 +2382,8 @@
       "title_zh": "爱在第一个谎言",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19，第 29 集 12-20，第 30 集 12-21，第 31 集 12-22（北京时间）；官方未公布更新周期；第 32 集「随你喜欢」12-23",
-      "last_ep_date": "2026-12-23",
+      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19，第 29 集 12-20，第 30 集 12-21，第 31 集 12-22（北京时间）；官方未公布更新周期；第 32 集「随你喜欢」12-23；第 33 集「好险」12-27 01:19（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/love-at-first-lie",
@@ -2650,11 +2655,12 @@
       "title_zh": "绕路",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.01 12-17（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-17",
+      "schedule_detail": "官方 YouTube EP.01 12-17（北京时间）；官方未公布更新周期；EP.02 2026-12-26 20:30（北京时间）",
+      "last_ep_date": "2026-12-26",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=G2lZw6BFTzs"
+        "https://www.youtube.com/watch?v=G2lZw6BFTzs",
+        "https://www.youtube.com/watch?v=4laYj_2DS-0"
       ]
     },
     {
@@ -2928,12 +2934,13 @@
       "title_zh": "ONE CRASH, TWO WORLDS",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-16、EP.02 2026-12-20（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-16、EP.02 2026-12-20（北京时间）；官方未公布更新周期；EP.03 2026-12-27 00:52（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=ZTaJfdFrquc",
-        "https://www.youtube.com/watch?v=QcFp6msEKZg"
+        "https://www.youtube.com/watch?v=QcFp6msEKZg",
+        "https://www.youtube.com/watch?v=mHN5t6ahBTY"
       ]
     },
     {
@@ -3374,13 +3381,14 @@
     {
       "id": 267,
       "title_zh": "反乌托邦奥兹",
-      "status": "即将",
+      "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "2026-12-22 15:35（北京时间）官方 YouTube 放出预告，写 COMING SOON；正片日期未公布",
-      "last_ep_date": "",
+      "schedule_detail": "2026-12-22 15:35（北京时间）官方 YouTube 放出预告，写 COMING SOON；正片日期未公布；EP 01 2026-12-26 21:05（北京时间）上线",
+      "last_ep_date": "2026-12-26",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=GUG5YtJrgNg"
+        "https://www.youtube.com/watch?v=GUG5YtJrgNg",
+        "https://www.youtube.com/watch?v=3gQT6hRpDFc"
       ]
     },
     {
@@ -3830,6 +3838,44 @@
       "evidence": [
         "https://www.youtube.com/watch?v=-95BB66tZl4",
         "https://www.youtube.com/watch?v=cq_PTMlP2qU"
+      ]
+    },
+    {
+      "id": 302,
+      "title_zh": "嘴唇小偷",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF 正片 EP.1 2026-12-16（北京时间）；Extended Cut 1 标即将上线，日期未公布；YouTube 圣诞特别篇 2026-12-24",
+      "last_ep_date": "2026-12-16",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/work-7b7883",
+        "https://www.youtube.com/watch?v=w-8cPONjkv4"
+      ]
+    },
+    {
+      "id": 303,
+      "title_zh": "愤怒赞歌",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-24（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-24",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=mPdNThVGnGk"
+      ]
+    },
+    {
+      "id": 304,
+      "title_zh": "去猎杀吸血鬼，指路的樵夫就是吸血鬼",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube 第 1 集 2026-12-18、第 2 集（圣诞后续）2026-12-26（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-26",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=PMV5vw2hCAI",
+        "https://www.youtube.com/watch?v=bZLY9FtcwyU"
       ]
     }
   ]
