@@ -165,12 +165,13 @@
       "title_zh": "借口",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "Season 1 已完结：EP.01 2026-11-14、EP.02 11-21、EP.03 11-28，EP.03 官方标注 Season 1 finale 并称 Will be back with Season 2；S2 日期未公布，故整体记连载待 S2",
+      "schedule_detail": "Season 1 已完结：EP.01 2026-11-14、EP.02 11-21、EP.03 11-28，EP.03 官方标注 Season 1 finale 并称 Will be back with Season 2；S2 日期未公布，故整体记连载待 S2；KITSUNE AU 特别篇第 2 集 2026-12-27 韩国时间 19:00 在 NovelaPlay 公开（官方 X）",
       "last_ep_date": "2026-11-28",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=gtN09nVTCas",
-        "https://blglflix.com/titles/excuses-bad-habit/"
+        "https://blglflix.com/titles/excuses-bad-habit/",
+        "https://x.com/onebitebadhabit/status/2137113764701065648"
       ]
     },
     {
@@ -318,13 +319,14 @@
       "title_zh": "哪有这种朋友",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "blglflix 标 On air；官方频道已出至少 EP.07（播放列表此前列至 EP.06，其后频道页可见 EP.07），未见 finale 标注与官方档期；EP.11 YouTube 编辑版 2026-12-27 11:00（北京时间），官方写完整版在 NovelaPlay",
+      "schedule_detail": "blglflix 标 On air；官方频道已出至少 EP.07（播放列表此前列至 EP.06，其后频道页可见 EP.07），未见 finale 标注与官方档期；EP.11 YouTube 编辑版 2026-12-27 11:00（北京时间），官方写完整版在 NovelaPlay；EP.12 YouTube 编辑版 2026-12-27 11:15（北京时间），完整版在 NovelaPlay",
       "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "http://www.youtube.com/playlist?list=PLdDZACtPfuTU",
         "https://blglflix.com/rankings/on-air/",
-        "https://www.youtube.com/watch?v=0BQF1PBiLww"
+        "https://www.youtube.com/watch?v=0BQF1PBiLww",
+        "https://www.youtube.com/watch?v=Y-Iq8MrlMsU"
       ]
     },
     {
@@ -565,10 +567,12 @@
       "title_zh": "穿进耽美小说后，男主们都对我穷追不舍",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "EP.04 2026-12-27 19:00（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://www.youtube.com/watch?v=ZTX7j_3Nh5k"
+      ]
     },
     {
       "id": 54,
@@ -828,10 +832,12 @@
       "title_zh": "白色的界线",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-16",
+      "schedule_detail": "EP.04 2026-12-27 18:30 YouTube、18:31 CLIFF（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://www.youtube.com/watch?v=C9MH_3JNMuI"
+      ]
     },
     {
       "id": 76,
@@ -904,13 +910,14 @@
       "title_zh": "BARE",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "EP11 2026-12-27 12:57 CLIFF、16:51 YouTube（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en",
         "https://www.youtube.com/watch?v=1RR9mZ_JGKg",
-        "https://watchcliff.com/zh-Hans/work/bare"
+        "https://watchcliff.com/zh-Hans/work/bare",
+        "https://www.youtube.com/watch?v=UprqWDOEtY8"
       ]
     },
     {
@@ -1197,7 +1204,7 @@
       "title_zh": "朋友以上",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP 04 2026-11-28、EP 05 12-04、EP 06 12-11（北京时间 19:46）；EP 07 2026-12-19 19:00（北京时间）首映播出，CLIFF 同时上线 EP 07。未见官方固定档期和完结标注",
+      "schedule_detail": "官方 YouTube：EP 04 2026-11-28、EP 05 12-04、EP 06 12-11（北京时间 19:46）；EP 07 2026-12-19 19:00（北京时间）首映播出，CLIFF 同时上线 EP 07。未见官方固定档期和完结标注；Special EP「SAVE ME OR LET ME DIE」2026-12-27 17:29（北京时间）",
       "last_ep_date": "2026-12-19",
       "next_expected": "",
       "evidence": [
@@ -1205,7 +1212,8 @@
         "https://www.youtube.com/watch?v=vvJqz_OM4V0",
         "https://www.youtube.com/watch?v=b5oTLACwOyM",
         "https://www.youtube.com/watch?v=Ohijd8xfG28",
-        "https://watchcliff.com/en/work/friend-with-benefits"
+        "https://watchcliff.com/en/work/friend-with-benefits",
+        "https://www.youtube.com/watch?v=iKt95OlTDoU"
       ]
     },
     {
@@ -1457,15 +1465,16 @@
     {
       "id": 122,
       "title_zh": "绿色夜曲",
-      "status": "连载",
+      "status": "完结",
       "schedule_type": "不定期",
-      "schedule_detail": "CLIFF 和官方 YouTube 都已到 EP.6「Raise」（2026-12-19）；未见固定档期和完结标注",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "CLIFF 和官方 YouTube 都已到 EP.6「Raise」（2026-12-19）；未见固定档期和完结标注；EP.7「Blind」标 [完]，2026-12-27 11:22 YouTube、11:24 CLIFF（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=VIpw2PAHzts",
         "https://www.youtube.com/watch?v=8NRUbJdsZsA",
-        "https://watchcliff.com/en/work/nocturne-in-green"
+        "https://watchcliff.com/en/work/nocturne-in-green",
+        "https://www.youtube.com/watch?v=3lcbkzKOERI"
       ]
     },
     {
@@ -2064,13 +2073,14 @@
       "title_zh": "再见面的理由",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方YouTube简介：每周至少公开一集（未定具体星期）",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "官方YouTube简介：每周至少公开一集（未定具体星期）；EP.05 2026-12-27 16:35（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://x.com/howii_studio/status/2129608089544614187",
         "https://www.youtube.com/watch?v=3fCeNsNW53k",
-        "https://www.youtube.com/watch?v=AVpHLDe41Uo"
+        "https://www.youtube.com/watch?v=AVpHLDe41Uo",
+        "https://www.youtube.com/watch?v=Ujf2a9-nz8E"
       ]
     },
     {
@@ -2569,12 +2579,13 @@
       "title_zh": "名为你的旧习惯",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方角色预告写明 EP.01 于 2026-12-20 韩国时间 22:00（北京时间 21:00）上线",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "官方角色预告写明 EP.01 于 2026-12-20 韩国时间 22:00（北京时间 21:00）上线；EP.02 2026-12-27 19:00（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "2026-12-20",
       "evidence": [
         "https://www.youtube.com/watch?v=fD0B5uALkAQ",
-        "https://www.youtube.com/watch?v=aG1bcIkfzZs"
+        "https://www.youtube.com/watch?v=aG1bcIkfzZs",
+        "https://www.youtube.com/watch?v=ykxUUL3qX0M"
       ]
     },
     {
@@ -3281,11 +3292,12 @@
       "title_zh": "十七岁的某一天",
       "status": "即将",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube 预告 2026-12-22（北京时间）；正片日期未公布",
+      "schedule_detail": "官方 YouTube 预告 2026-12-22（北京时间）；正片日期未公布；官方 X 2026-12-27 写 2027.01.04 공개，没写钟点",
       "last_ep_date": "",
-      "next_expected": "",
+      "next_expected": "2027-01-04",
       "evidence": [
-        "https://www.youtube.com/watch?v=zUAj3_bPKJ4"
+        "https://www.youtube.com/watch?v=zUAj3_bPKJ4",
+        "https://x.com/OMO_BL/status/2137107162036121926"
       ]
     },
     {
@@ -3624,12 +3636,13 @@
       "title_zh": "盛夏的7号",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube 预告 12-24 19:28、EP.01 12-24 21:21（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-24",
+      "schedule_detail": "官方 YouTube 预告 12-24 19:28、EP.01 12-24 21:21（北京时间）；官方未公布更新周期；EP.02 2026-12-27 00:44（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=SouG7WcLCtY",
-        "https://www.youtube.com/watch?v=aUR7HUYERhs"
+        "https://www.youtube.com/watch?v=aUR7HUYERhs",
+        "https://www.youtube.com/watch?v=K80WdTbjNj8"
       ]
     },
     {
@@ -3780,14 +3793,15 @@
     {
       "id": 297,
       "title_zh": "吞噬",
-      "status": "即将",
+      "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube 预告 12-20、圣诞特别篇 12-24（北京时间）；官方写 EP.1 于 2026-12-27 19:00 日本时间（北京时间 18:00）公开",
-      "last_ep_date": "",
-      "next_expected": "2026-12-27",
+      "schedule_detail": "官方 YouTube 预告 12-20、圣诞特别篇 12-24（北京时间）；官方写 EP.1 于 2026-12-27 19:00 日本时间（北京时间 18:00）公开；EP.1 2026-12-27 18:00（北京时间）上线",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=Yh1E4gfUYxk",
-        "https://www.youtube.com/watch?v=YAgXk_EPVC4"
+        "https://www.youtube.com/watch?v=YAgXk_EPVC4",
+        "https://www.youtube.com/watch?v=JtBis4cYj4o"
       ]
     },
     {
@@ -3876,6 +3890,137 @@
       "evidence": [
         "https://www.youtube.com/watch?v=PMV5vw2hCAI",
         "https://www.youtube.com/watch?v=bZLY9FtcwyU"
+      ]
+    },
+    {
+      "id": 305,
+      "title_zh": "黑色慈悲",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 预告 2026-12-13、EP.01 2026-12-27 17:00（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=pCKfgk4Fd18"
+      ]
+    },
+    {
+      "id": 306,
+      "title_zh": "reMARKable",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 预告 2026-12-24 23:08、EP.01 2026-12-26 21:00（北京时间）；频道写按自己的节奏更新",
+      "last_ep_date": "2026-12-26",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=mK9SGAYH9FY",
+        "https://www.youtube.com/watch?v=GHB503c0gCo"
+      ]
+    },
+    {
+      "id": 307,
+      "title_zh": "外甥的亲爹喜欢我",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.1 合本 2026-12-20 20:27、IF 番外 12-21、EP.2 12-24 07:30、圣诞特别篇 12-24 23:17、EP.3 12-26 21:13（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-26",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=FlJN30MiII4",
+        "https://www.youtube.com/watch?v=9Ktz3zYP3EI",
+        "https://www.youtube.com/watch?v=DUviJuyrgww",
+        "https://www.youtube.com/watch?v=0ReIIVNMcgk"
+      ]
+    },
+    {
+      "id": 308,
+      "title_zh": "大叔与小屁孩",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.0 2026-12-27 16:00（北京时间），标题写「본편은 열두 시간 뒤에」（正片在十二小时后），没给具体日期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=n9_weTY2dtg"
+      ]
+    },
+    {
+      "id": 309,
+      "title_zh": "如果是命运就会再见",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP9 (Final) 2026-12-27 15:20（北京时间）；第 1 集日期没核到",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=TtvstMJHp7A"
+      ]
+    },
+    {
+      "id": 310,
+      "title_zh": "我的不信任条件",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.15「Season 1 Finale」2026-12-27 16:00（北京时间）；第 1 集日期没核到；第二季没公布",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=FJyjwY4tXwk",
+        "https://x.com/roastbamtory/status/2137109933900644400"
+      ]
+    },
+    {
+      "id": 311,
+      "title_zh": "TOO BIG",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01 12-08、EP.02 12-11、EP.03 12-15、EP.04 12-23、圣诞特别篇 12-24、EP.05 12-27 17:00（北京时间）；官方按集预告日期，没有固定周期",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=udgdI4ryK84",
+        "https://www.youtube.com/watch?v=Guq3Ge5rNj0",
+        "https://www.youtube.com/watch?v=-K5ZRfQhBnI"
+      ]
+    },
+    {
+      "id": 312,
+      "title_zh": "门外很危险",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 1화 2026-12-20 21:10、2화 12-26 03:15（北京时间）；OST Part 1 12-27；官方未公布更新周期",
+      "last_ep_date": "2026-12-26",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=8sOzSjUxOOE",
+        "https://www.youtube.com/watch?v=vRBbU0B3DSw"
+      ]
+    },
+    {
+      "id": 313,
+      "title_zh": "The Stories of Shin",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-17 21:30、EP.02 12-23 19:00、EP.03 12-27 15:00（北京时间）；官方写 EP.04 于 2027-01-06（周三）韩国时间 20:00（北京时间 19:00）上线",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "2027-01-06",
+      "evidence": [
+        "https://www.youtube.com/watch?v=DrY6PEZ_EeY",
+        "https://www.youtube.com/watch?v=Q14gCV8Rdi0",
+        "https://www.youtube.com/watch?v=S2QV682laLw"
+      ]
+    },
+    {
+      "id": 314,
+      "title_zh": "Blue Confession",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.06 11-27、EP.07 12-04、EP.08 12-13、圣诞特别篇 12-23、EP.09 12-27 14:58（北京时间）；EP.01 日期没核到；官方未公布更新周期",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=3Mq--rbz-_s",
+        "https://www.youtube.com/watch?v=_2IZxbM6w0c"
       ]
     }
   ]
