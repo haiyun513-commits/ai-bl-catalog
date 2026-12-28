@@ -454,7 +454,8 @@
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=2xpWkOlJf1g",
-        "https://novelaplay.app/watch/6ab66d6392da96ca5e0e9b01/6adb33a82a6139ceb1f3880e"
+        "https://novelaplay.app/watch/6ab66d6392da96ca5e0e9b01/6adb33a82a6139ceb1f3880e",
+        "https://www.youtube.com/watch?v=FCUYfQWHt7E"
       ]
     },
     {
@@ -477,7 +478,7 @@
       "title_zh": "余白",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03、EP.05 12-10（周四）；官方 EP.04 简介与社区帖写「每周四更新」，12-12 已发 EP.06 预告，下一集 2026-12-17 按周四节奏推算。CLIFF 与 NovelaPlay 同步周四更新。；EP.07 YouTube 2026-12-24 上线（CLIFF、NovelaPlay 同日）",
+      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03、EP.05 12-10（周四）；官方 EP.04 简介与社区帖写「每周四更新」，12-12 已发 EP.06 预告，下一集 2026-12-17 按周四节奏推算。CLIFF 与 NovelaPlay 同步周四更新。；EP.07 YouTube 2026-12-24 上线（CLIFF、NovelaPlay 同日）；CLIFF 2026-12-27 22:04 上线 EP.06 扩展版（확장판），作品页预告 EP.08 扩展版 2026-12-31 19:00（北京时间）",
       "last_ep_date": "2026-12-24",
       "next_expected": "2026-12-17",
       "evidence": [
@@ -749,8 +750,8 @@
       "title_zh": "出口EXIT",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集；Episode 23 2026-12-22 13:25（北京时间）上线",
-      "last_ep_date": "2026-12-22",
+      "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集；Episode 23 2026-12-22 13:25（北京时间）上线；Episode 24 2026-12-28 01:04（北京时间）上线",
+      "last_ep_date": "2026-12-28",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/work-qcy47q"
@@ -775,10 +776,12 @@
       "title_zh": "神相爱的方式",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "",
+      "schedule_detail": "CLIFF EP.03「Where You Are Not」2026-12-28 10:58（北京时间）",
+      "last_ep_date": "2026-12-28",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/work-l7p357"
+      ]
     },
     {
       "id": 71,
@@ -925,12 +928,13 @@
       "title_zh": "亚当x夏娃",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "CLIFF EP.05「You jerk..」2026-12-27 20:00（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=QDn60ZLQTeo",
-        "https://www.youtube.com/watch?v=p9AVBqGp8B8"
+        "https://www.youtube.com/watch?v=p9AVBqGp8B8",
+        "https://watchcliff.com/zh-Hans/work/work-878d8b"
       ]
     },
     {
@@ -1414,11 +1418,12 @@
       "title_zh": "代价",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "YouTube最新核到EP.9『After the Settlement…』（一般版），未标finale；用户表9-10集+特别片的总数与特别片未获官方页面佐证，是否还有EP.10及完结状态无法确认，各集确切发布日未核实；NovelaPlay 作品页 12-23：正片到第 10 集，含番外、特别篇共 18 集",
-      "last_ep_date": "",
+      "schedule_detail": "YouTube最新核到EP.9『After the Settlement…』（一般版），未标finale；用户表9-10集+特别片的总数与特别片未获官方页面佐证，是否还有EP.10及完结状态无法确认，各集确切发布日未核实；NovelaPlay 作品页 12-23：正片到第 10 集，含番外、特别篇共 18 集；YouTube EP.10 一般版 2026-12-27 22:02（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=9IXjaQC4NrM"
+        "https://www.youtube.com/watch?v=9IXjaQC4NrM",
+        "https://www.youtube.com/watch?v=Fjt8C_JXOTs"
       ]
     },
     {
@@ -1492,10 +1497,12 @@
       "title_zh": "三生缘",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-17",
+      "schedule_detail": "CLIFF EP.05「Best Friends」2026-12-27 20:26（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
-      "evidence": []
+      "evidence": [
+        "https://watchcliff.com/zh-Hans/work/work-9e0eb0"
+      ]
     },
     {
       "id": 125,
@@ -1793,14 +1800,15 @@
       "title_zh": "MISSING LINK",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "第一季EP.01-EP.06已完结（官方Season 1 Full Marathon全集版）；官方Season 2预告原文：S2 EP.01 — 2026.12.11 22:00 KST。另S1官方节奏为每月3/13/23日22:00 KST；S2 EP.03 2026-12-23（北京时间）",
-      "last_ep_date": "2026-12-23",
+      "schedule_detail": "第一季EP.01-EP.06已完结（官方Season 1 Full Marathon全集版）；官方Season 2预告原文：S2 EP.01 — 2026.12.11 22:00 KST。另S1官方节奏为每月3/13/23日22:00 KST；S2 EP.03 2026-12-23（北京时间）；S2 EP.04 2026-12-27 20:00（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "2026-12-11",
       "evidence": [
         "https://www.youtube.com/watch?v=FDTugsrFerg",
         "https://www.youtube.com/watch?v=fd7aAxX98_Y",
         "https://www.youtube.com/shorts/ZS1LumTyZF4",
-        "https://www.youtube.com/watch?v=Rq58bEz6Fz4"
+        "https://www.youtube.com/watch?v=Rq58bEz6Fz4",
+        "https://www.youtube.com/watch?v=94b7Ax_U4P8"
       ]
     },
     {
@@ -2118,13 +2126,14 @@
       "title_zh": "一脉相通",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方公布第1～2集 2026-12-13（周日）21:00 KST 首播",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "官方公布第1～2集 2026-12-13（周日）21:00 KST 首播；NovelaPlay 第 6 集「何故手颤」2026-12-27 19:54 巡查时已上线；YouTube EP.04 2026-12-27 20:00（北京时间）",
+      "last_ep_date": "2026-12-27",
       "next_expected": "2026-12-13",
       "evidence": [
         "https://x.com/epris_bl/status/2129772904925774189",
         "https://www.youtube.com/@epris_bl/shorts",
-        "https://novelaplay.app/zh/series/6afef489da3782a78e6bd7c7"
+        "https://novelaplay.app/zh/series/6afef489da3782a78e6bd7c7",
+        "https://www.youtube.com/watch?v=ZiRyag6fauc"
       ]
     },
     {
@@ -2146,13 +2155,14 @@
       "title_zh": "从那天起",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "EP.4 2026-12-28 07:00（北京时间）",
+      "last_ep_date": "2026-12-28",
       "next_expected": "",
       "evidence": [
         "https://x.com/Lalidola_studio/status/2129841431850410153",
         "https://www.youtube.com/watch?v=Lsa2kKTirNI",
-        "https://www.youtube.com/watch?v=7nrNFPVv-HI"
+        "https://www.youtube.com/watch?v=7nrNFPVv-HI",
+        "https://www.youtube.com/watch?v=AuozGGQl68A"
       ]
     },
     {
@@ -2418,8 +2428,8 @@
       "title_zh": "缺席",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "CLIFF 作品页：第 1 集 12-04，第 2 到 14 集和番外 1 都在 12-05，第 15 集 12-16，第 16 集 12-19，第 17 集 12-20（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "CLIFF 作品页：第 1 集 12-04，第 2 到 14 集和番外 1 都在 12-05，第 15 集 12-16，第 16 集 12-19，第 17 集 12-20（北京时间）；官方未公布更新周期；第 18 集 2026-12-28 00:00（北京时间）",
+      "last_ep_date": "2026-12-28",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-53l59z",
@@ -2516,7 +2526,8 @@
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=tdCls7YXIew",
-        "https://www.youtube.com/watch?v=5OmHzCiG51E"
+        "https://www.youtube.com/watch?v=5OmHzCiG51E",
+        "https://www.youtube.com/watch?v=QJalstvwzEY"
       ]
     },
     {
@@ -2920,22 +2931,23 @@
       "title_zh": "那年夏天，你和我",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.01「여름이 돌아왔다」2026-12-20；官方未公布更新周期",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "官方 YouTube EP.01「여름이 돌아왔다」2026-12-20；官方未公布更新周期；EP.02「이름 모를 열병」2026-12-27 20:00（北京时间），NovelaPlay 同步",
+      "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=QnH4FNx7gnk",
-        "https://novelaplay.app/zh/series/6b13a69a7a4f5eb58b4797df"
+        "https://novelaplay.app/zh/series/6b13a69a7a4f5eb58b4797df",
+        "https://www.youtube.com/watch?v=jRBuJulubnI"
       ]
     },
     {
       "id": 231,
       "title_zh": "成名之吻",
       "status": "连载",
-      "schedule_type": "未知",
-      "schedule_detail": "NovelaPlay 作品页共 3 集，未标完结；各集日期页面没给",
-      "last_ep_date": "",
-      "next_expected": "",
+      "schedule_type": "官方公布",
+      "schedule_detail": "NovelaPlay 作品页共 3 集，未标完结；各集日期页面没给；2026-12-27 19:54 巡查时到第 4 集（第 2 集为加长版）；作品页预告特别篇 2026-12-30 19:00、第 5 集 2027-01-03 19:00（北京时间）",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "2027-01-03",
       "evidence": [
         "https://novelaplay.app/zh/series/6b22b8003efeec0745dd2d4f"
       ]
@@ -2959,11 +2971,12 @@
       "title_zh": "夏天早已结束",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-20（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-20（北京时间）；官方未公布更新周期；EP.02 2026-12-28 02:22（北京时间）",
+      "last_ep_date": "2026-12-28",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=046xKLjDULk"
+        "https://www.youtube.com/watch?v=046xKLjDULk",
+        "https://www.youtube.com/watch?v=AKS3ISwm3QA"
       ]
     },
     {
@@ -3819,13 +3832,14 @@
     {
       "id": 299,
       "title_zh": "饥渴",
-      "status": "即将",
+      "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube 预告 12-20（北京时间）；官方写 EP.01 于 2026-12-27 21:00 韩国时间（北京时间 20:00）公开",
-      "last_ep_date": "",
-      "next_expected": "2026-12-27",
+      "schedule_detail": "官方 YouTube 预告 12-20（北京时间）；官方写 EP.01 于 2026-12-27 21:00 韩国时间（北京时间 20:00）公开；EP.01 2026-12-27 上线",
+      "last_ep_date": "2026-12-27",
+      "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=hRIde4gNxpI"
+        "https://www.youtube.com/watch?v=hRIde4gNxpI",
+        "https://www.youtube.com/watch?v=zrS20wSX7o4"
       ]
     },
     {
@@ -4021,6 +4035,58 @@
       "evidence": [
         "https://www.youtube.com/watch?v=3Mq--rbz-_s",
         "https://www.youtube.com/watch?v=_2IZxbM6w0c"
+      ]
+    },
+    {
+      "id": 315,
+      "title_zh": "最后的琴键",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.07 2026-12-03 23:07、EP.08 12-11 21:11、EP.09 12-20 20:35（北京时间）；圣诞特别篇短片 12-24；官方未公布更新周期",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=JckLPqn0nD4",
+        "https://www.youtube.com/watch?v=e3RYpvNni1U"
+      ]
+    },
+    {
+      "id": 316,
+      "title_zh": "不真实",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP 0 预告、EP 1「Red Flag」已上线（页面日期 12-20、12-24，没标时区）；频道写连载中，未公布更新周期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=_7cBcGRjskQ",
+        "https://www.youtube.com/watch?v=xWW7IKbNLCA"
+      ]
+    },
+    {
+      "id": 317,
+      "title_zh": "另一边",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube Shorts：EP 1 2026-11-25 20:44，EP 12 2026-12-20 20:51（北京时间）；频道写每周更新，没写固定星期",
+      "last_ep_date": "2026-12-20",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=X_pnJBVE8_g",
+        "https://www.youtube.com/watch?v=fNx3mzUfAG8"
+      ]
+    },
+    {
+      "id": 318,
+      "title_zh": "亲爱的天使",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01「Found You」、EP.02「No Way...」已上线（页面日期 12-20、12-22，没标时区）；官方未公布更新周期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=nBpKTljnY9k",
+        "https://www.youtube.com/watch?v=EtvpLnG7jxo"
       ]
     }
   ]
