@@ -2113,7 +2113,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BadPM",
-      "eps": "已更新 6 集",
+      "eps": "已更新 7 集",
       "rating": "",
       "rating_num": null,
       "description": "黑手党王者与隐藏超能力者互相威胁，心理博弈中滋生危险欲望。",
@@ -4087,7 +4087,9 @@
       "links": {
         "正片入口": "https://watchcliff.com/zh-Hans/work/xxdd",
         "作者动态": "https://x.com/xianxiandudu",
-        "CLIFF 第二季": "https://watchcliff.com/zh-Hans/work/work-e5xf2a"
+        "CLIFF 第二季": "https://watchcliff.com/zh-Hans/work/work-e5xf2a",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b22b25c3efeec0745dd08b9",
+        "NovelaPlay 第二季": "https://novelaplay.app/zh/series/6b237d1b3efeec0745df70ff"
       },
       "image": "covers/59-do-or-die.jpg",
       "thumbnail": "covers/59-do-or-die.jpg",
@@ -4098,9 +4100,10 @@
       "ratings": [],
       "my_rating": null,
       "platforms": [
-        "CLIFF"
+        "CLIFF",
+        "NovelaPlay"
       ],
-      "research_note": "集数25据CLIFF首页卡片；制作方频道简介称计划做三季。缺：中文名（镜外：绯簪为副题）、原名、地区、标签、剧集页链接。 地区按制作方（2026-12-17）：原来的「中国」没有写依据，制作方 XXDD 所在地没核到。"
+      "research_note": "集数25据CLIFF首页卡片；制作方频道简介称计划做三季。缺：中文名（镜外：绯簪为副题）、原名、地区、标签、剧集页链接。 地区按制作方（2026-12-17）：原来的「中国」没有写依据，制作方 XXDD 所在地没核到。 NovelaPlay《Do or Die 1 (镜外：红簪)》《Do or Die 2（镜外：续）》创作者同为 XXDD、主角同为车韩洁和汝云，是同一部，2026-12-29 补链接。"
     },
     {
       "id": 60,
@@ -4742,7 +4745,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BELLSCENE",
-      "eps": "第二季已更新 12 集，另有特别篇",
+      "eps": "第二季已更新 13 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "大学篮球队队长伊森和韩国留学生俊偶然成了室友，走进日常的人，不知不觉成了心里的指定席。",
@@ -4862,7 +4865,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "Halomarg Studio",
-      "eps": "已更新 23 集",
+      "eps": "已更新 24 集",
       "rating": "",
       "rating_num": null,
       "description": "薄荷糖初尝清冽微苦，咬碎后只剩失控的甜与刺痛。",
@@ -5094,7 +5097,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Naughty Jar（욕망의 항아리）",
-      "eps": "已更新 12 集（NovelaPlay 先行，YouTube 到第 10 集）",
+      "eps": "已更新 12 集（NovelaPlay 先行，YouTube 到第 11 集）",
       "rating": "",
       "rating_num": null,
       "description": "Jamie低价租进顶层公寓，与Julian、Liam同住，心动在三人间摇摆。",
@@ -6472,7 +6475,8 @@
       "aired": "2026-12-11",
       "links": {
         "CLIFF": "https://watchcliff.com/zh-Hans/work/work-99d154",
-        "作者动态": "https://x.com/Vesper_kr_ytb"
+        "作者动态": "https://x.com/Vesper_kr_ytb",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b2cc0f80675b1c7cbce6489"
       },
       "image": "covers/180-cliff.jpg",
       "thumbnail": "covers/v/180.jpg",
@@ -6483,9 +6487,10 @@
       "ratings": [],
       "my_rating": null,
       "platforms": [
-        "CLIFF"
+        "CLIFF",
+        "NovelaPlay"
       ],
-      "research_note": "中文名据 CLIFF 中文页。EP.01 上线时间 2026-12-11 00:25（北京时间），CLIFF 页面按世界时显示 12-10。CLIFF 分级 15+。总集数未公布。 2026-12-14 欧珩核对（大宝让补）。"
+      "research_note": "中文名据 CLIFF 中文页。EP.01 上线时间 2026-12-11 00:25（北京时间），CLIFF 页面按世界时显示 12-10。CLIFF 分级 15+。总集数未公布。 2026-12-14 欧珩核对（大宝让补）。 NovelaPlay《默会》创作者同为 Vesper_kr、简介相同，2026-12-29 补链接。"
     },
     {
       "id": 181,
@@ -6617,7 +6622,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "RAMI",
-      "eps": "正片已更新 9 集，另有特别篇 3 集",
+      "eps": "正片已更新 10 集（第 10 集 NovelaPlay 先行），另有特别篇 3 集",
       "rating": "",
       "rating_num": null,
       "description": "为了见一个人，每天都去那家咖啡店。后来换了个地方碰上，对方问是不是在哪见过，只好装作第一次见。",
@@ -6661,7 +6666,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "로베",
-      "eps": "第一季 11 集完结，第二季已更新 8 集",
+      "eps": "第一季 11 集完结，第二季已更新 9 集",
       "rating": "",
       "rating_num": null,
       "description": "新人侑安家里漏水，没地方睡，面无表情的组长宜俊把自己家借给他住一个月，条件是在家不许叫组长。",
@@ -7707,7 +7712,8 @@
       ],
       "aired": "2026-12-17",
       "links": {
-        "正片入口": "https://www.youtube.com/@muremur.studio"
+        "正片入口": "https://www.youtube.com/@muremur.studio",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/detour"
       },
       "image": "covers/210-yt.jpg",
       "thumbnail": "covers/v/210.jpg",
@@ -7718,9 +7724,10 @@
       "ratings": [],
       "my_rating": null,
       "platforms": [
-        "YouTube"
+        "YouTube",
+        "CLIFF"
       ],
-      "research_note": "中文名为直译，非官方。制作方没写所在地，地区记待查。频道简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。"
+      "research_note": "中文名为直译，非官方。制作方没写所在地，地区记待查。频道简介写明用 AI 制作。 2026-12-20 欧珩核对，啵啵交件。 CLIFF《DETOUR》创作者 MUREMUR、EP.01 简介跟 YouTube 一致，2026-12-29 补链接。"
     },
     {
       "id": 211,
