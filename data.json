@@ -618,7 +618,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Beluluga Film",
-      "eps": "已更新 11 集，另有特别篇（YouTube 竖屏版，总集数未核实）",
+      "eps": "第一季已更新 12 集，另有特别篇（YouTube 竖屏版）",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "《夜曲》角色的现代时装平行短篇。",
@@ -6459,7 +6459,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Vesper_kr",
-      "eps": "已更新 3 集，另有预告",
+      "eps": "已更新 4 集，另有预告",
       "rating": "",
       "rating_num": null,
       "description": "以艺术之名交易欲望的庞大组织里，两个互为共犯多年的男人，以为不会变的世界开始出现裂痕。",
@@ -7818,7 +7818,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Stillwater BL Studio",
-      "eps": "已更新 4 集，另有特别篇",
+      "eps": "已更新 5 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "神殿派来的向导总是笑着，眼睛却不笑。他来不是为了救公爵，是为了毁掉他。",
@@ -8787,7 +8787,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "Yuer",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "「你和副人格发生的一切，我都感到不甘。」",
@@ -9183,7 +9183,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "BLACK CAT FILM",
-      "eps": "已更新 1 集，另有角色介绍",
+      "eps": "已更新 2 集，另有角色介绍",
       "rating": "",
       "rating_num": null,
       "description": "失去母亲那天，被追捕的青年逃进传说鬼火会迷惑人的山里，遇见了不老不死的鬼怪。",
@@ -9221,7 +9221,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "보이즈로그 Boys' Log",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "镜头前连眼神都不对上的两名团员，却在跟拍四年的站姐镜头里露出没人知道的一面。",
@@ -9415,7 +9415,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "ROOTLOOK",
-      "eps": "已更新 2 集，另有 2 集序章",
+      "eps": "已更新 3 集，另有 2 集序章",
       "rating": "",
       "rating_num": null,
       "description": "",
@@ -10113,10 +10113,10 @@
       "title_en": "UNMARKED",
       "title_orig": "언마크드",
       "date": null,
-      "status": "即将",
+      "status": "连载",
       "region": "待查",
       "studio": "OVV Ent.",
-      "eps": "未公布（目前只有预告）",
+      "eps": "已更新 1 集",
       "rating": "",
       "rating_num": null,
       "description": "人生每到岔路口都做蠢选择的人，被另一个人捡了回来。",
@@ -10125,6 +10125,7 @@
         "信息素"
       ],
       "genres": [],
+      "aired": "2026-12-28",
       "links": {
         "正片入口": "https://www.youtube.com/@oVVofficial"
       },
@@ -10561,7 +10562,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "망망 스튜디오 MANGMANG STUDIO",
-      "eps": "已更新 3 集（EP.00 至 EP.02），另有特别篇",
+      "eps": "已更新 4 集（EP.00 至 EP.03），另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "昏迷一个月醒来，曾是向导的他成了哨兵，S 级哨兵恋人回来却还要他引导。",
@@ -11723,7 +11724,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "nachobo",
-      "eps": "已更新 2 集",
+      "eps": "已更新 3 集",
       "rating": "",
       "rating_num": null,
       "description": "制作方说这是层层铺垫、秘密逐渐揭开的黑色风格故事。",
@@ -11996,6 +11997,384 @@
         "YouTube"
       ],
       "research_note": "中文名为原名直译，非官方。官方写 AI로 제작한 오리지널 BL 드라마。简介据官方 X 和频道简介（퇴근 후 종로에서 만나는 네 친구의 사랑과 우정）。作者动态：X 账号 @Theo_kr_ai 简介写是本剧官方账号，并链到 YouTube @jongronight。没写类型。频道没登记国家，地区待查。海报待补。2026-12-28 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 326,
+      "title": "呼号 CALL SIGN",
+      "title_zh": "呼号",
+      "title_en": "CALL SIGN",
+      "title_orig": "CALL SIGN",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "OGAM STUDIO",
+      "eps": "已更新 1 集，另有预告",
+      "rating": "",
+      "rating_num": null,
+      "description": "蓝天之上最完美的搭档，地面之上最危险的两个男人。",
+      "tags": [
+        "相爱相杀",
+        "朋友变恋人",
+        "占有欲"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "aired": null,
+      "links": {
+        "NovelaPlay": "https://novelaplay.app/zh/series/6b06a52cabb7f651d473f4ee"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 426,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "NovelaPlay"
+      ],
+      "research_note": "中文名、简介、标签据 NovelaPlay 官方中文页（制作方 OGAM STUDIO，归类耽美·动作）。第 1 集标题写 [AI-BL]。作品页列官方预告 1 支、第 1 集，第 2 集排在 2027-01-05 19:00（北京时间）。首播日期页面没给，没记。制作方所在地没核到，地区待查。跟 id 131 的 OGAM AUDIO 是不是同一家没核。海报待补（https://assets.play.novela.so/thumbnails/6b06a52cabb7f651d473f4ee/draft/zh.bbd842b8-fa26-4f92-b823-7220ddc062a4.webp ）。2026-12-29 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 327,
+      "title": "史草 사초",
+      "title_zh": "史草",
+      "title_en": "DRAFTS OF HISTORY",
+      "title_orig": "사초 (史草)",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "PROFANE FILM",
+      "eps": "已更新 7 集（第 1–2 集 YouTube 免费，第 3 集起 NovelaPlay）",
+      "rating": "",
+      "rating_num": null,
+      "description": "新任史官初次入宫，遇见年少的王；此后王夜夜召他到身边。",
+      "tags": [
+        "宫廷",
+        "君臣",
+        "史官"
+      ],
+      "genres": [
+        "古装"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=dHc4MzsWGjQ"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 427,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "NovelaPlay"
+      ],
+      "research_note": "中文名用官方原名里的汉字「史草」。英文名官方写法不一（DRAFTS OF HISTORY、Sacho、The Annals 等），用第 1 集标题的 DRAFTS OF HISTORY。官方简介写 PROFANE FILM Original AI BL Historical Drama Series。第 1 集官方简介写第 2 集 11-09 在 NovelaPlay、11-10 在 YouTube，第 3 集起 NovelaPlay 每周一 19:00（韩国时间）更新；第 7 集预告写 12-21 上线；最终话预告写 12-28 在 NovelaPlay 公开第一季最终话，是否已上线、共几集没核到。首播日期没核准，没记。频道登记国家韩国，地区记韩国。跟 KICK MY ASS（id 229）同一个制作方。海报待补。2026-12-29 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 328,
+      "title": "JUST BE MINE",
+      "title_zh": "JUST BE MINE",
+      "title_en": "JUST BE MINE",
+      "title_orig": "JUST BE MINE",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "mode_2026",
+      "eps": "已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "同为阿尔法的偶像团队队长和忙内，各自单恋落空后，关系越过了界线。",
+      "tags": [
+        "偶像",
+        "欧米茄宇宙",
+        "年下"
+      ],
+      "genres": [
+        "演艺圈"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=X3w4KEr1HZg"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 428,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。官方标题带 #AI #aibldrama，简介写是一人制作的 AI BL 短剧，属于同频道 AI 偶像团 BRAKER'S 的 IF 故事。简介和标签据 EP.01、EP.02 官方简介（알파공×알파수、연하공×연상수、막내공×리더수）。EP.01 12 月初、EP.02 12 月 20 日前后上线，具体北京日期没核准，首播没记；EP.02 另有一支修正重传版（https://www.youtube.com/watch?v=7_jQO-t_F0w ）。频道登记国家韩国，地区记韩国。海报待补。2026-12-29 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 329,
+      "title": "사하소서",
+      "title_zh": "사하소서",
+      "title_en": "",
+      "title_orig": "사하소서",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "SIREN",
+      "eps": "已更新 3 集，另有预告",
+      "rating": "",
+      "rating_num": null,
+      "description": "越查清那个人的事，越被卷进怪事；而那个人总在危难时帮他。",
+      "tags": [],
+      "genres": [
+        "悬疑"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=nnPtF_WrUHQ"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 429,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，中文译名拿不准，沿用原名。官方标题写 AI BL DRAMA，简介带 #AI #aibldrama。简介据 3화 官方简介（越了解사음越被卷进不祥的事，사음总在帮시우），人名没写进简介；类型按这段简介记悬疑。频道上有预告和 1–3화，北京日期没核准，首播没记。频道没登记国家，地区待查。海报待补。2026-12-29 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 330,
+      "title": "NOTES 노트",
+      "title_zh": "NOTES",
+      "title_en": "NOTES",
+      "title_orig": "노트",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "bemyside studio",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "三年没能完成新香水的调香师，遇上了被派来催他交稿的律师。",
+      "tags": [
+        "互相看不顺眼"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-29",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=vut3COQ7eAk"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 430,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。官方简介写 'NOTES' is an original AI BL drama by bemyside studio，并注明用 AI 工具制作。简介据官方简介（3년째 새 향수를 완성하지 못한 조향사. 그를 마감시키러 온 변호사.）；标签据官方 #EnemiesToLovers 记互相看不顺眼；类型按调香师、律师的现代背景记都市。EP.01 2026-12-29 14:00（北京时间）。频道没登记国家，地区待查。官方 X 查不到。海报待补。2026-12-29 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 331,
+      "title": "13层的恋爱故事 13층의 연애담",
+      "title_zh": "13层的恋爱故事",
+      "title_en": "",
+      "title_orig": "13층의 연애담",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "비엘외길인생",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "新房子、新邻居，还有一只小狗：1301 和 1302 室两个人的恋爱故事开始了。",
+      "tags": [
+        "邻居"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-28",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=zGS1ru1OwAw"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 431,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；日文名 13階の恋物語，官方英文名没核到。官方话题带 #AIBL #AI드라마。简介据 EP.01 官方简介，人名（미즈노 하루키、타카세 렌）拿不准中文译名没写；类型按公寓邻居的现代背景记都市。EP.01「하루키의 이사」2026-12-28 18:38（北京时间）。频道登记国家韩国，地区记韩国（话题里的 #일본BL 说的是作品，不是制作方）。海报待补。2026-12-29 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 332,
+      "title": "致我所有的第一次 내 모든 처음에게",
+      "title_zh": "致我所有的第一次",
+      "title_en": "To All My Firsts",
+      "title_orig": "내 모든 처음에게",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "솔티카라멜 스튜디오 (SaltyCaramel Studio)",
+      "eps": "已更新 1 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "首尔的年末聚会上，两人像陌生人一样被介绍认识；七年前，他们在柏林的语言班见过。",
+      "tags": [
+        "重逢"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-28",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=YCC29ZKb3cQ"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 432,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；英文名据官方话题 #ToAllMyFirsts。官方标题写 [AI BL Drama]，简介注明画面、声音、音乐由 AI 制作。简介据 1화 官方简介；类型按首尔现代背景记都市。1화「첫만남」2026-12-28 19:36（北京时间）。频道登记国家韩国，地区记韩国。同频道另有 HYACINTH，是另一部。海报待补。2026-12-29 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 333,
+      "title": "Heat Shimmer 히트쉬머",
+      "title_zh": "Heat Shimmer",
+      "title_en": "Heat Shimmer",
+      "title_orig": "히트쉬머",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "쉬머 (shimmer studio)",
+      "eps": "已更新到第 6 集，另有 EP.00（第 1–3 集另有重制合集）",
+      "rating": "",
+      "rating_num": null,
+      "description": "优性欧米伽和劣性阿尔法，从小就是对手，还被前世绑在了一起。",
+      "tags": [
+        "欧米茄宇宙",
+        "前世今生",
+        "对手"
+      ],
+      "genres": [],
+      "aired": "2026-12-07",
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=vV1aC7TTXEw"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 433,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。官方标题写 [AI BL / ABO]，简介写 An AI-generated Omegaverse (ABO) BL drama。简介据 EP.01 官方英文简介（A dominant omega and a recessive alpha — rivals since childhood, bound by a past life.）；标签据官方 #오메가버스 #前世今生。交件按 #古风 记古装，但正篇是现代背景（EP.06 讲小组作业结束后），古代只是前世回忆，类型先空着。EP.01 2026-12-07 11:25、EP.06 2026-12-28 23:19（北京时间）；频道列表有 EP.00、01、02、04、05、06 和 EP.01-03 Remastered 合集，单独的 EP.03 没见到。频道登记国家韩国，地区记韩国。同频道 Call Off This Wedding、Break This Wedding 是别的作品。海报待补。2026-12-29 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 334,
+      "title": "FLORESCENCE 플로레슨스",
+      "title_zh": "FLORESCENCE",
+      "title_en": "FLORESCENCE",
+      "title_orig": "플로레슨스",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "RUBIT",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "名门美术学院里，追查过去的转学生和藏着伤的雕塑系学生，被一份契约绑在一起。",
+      "tags": [
+        "契约"
+      ],
+      "genres": [
+        "悬疑",
+        "校园"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=KAS4KEsaRa4",
+        "作者动态": "https://x.com/Rubit_studio"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 434,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。官方预告标题写 AI BL Drama，简介写 An original AI BL cinematic drama set in the Pistilverse。简介据官方预告简介；类型据官方 #mystery 和美术学院背景。官方预告 2026-12-29 18:00（北京时间），正片日期未公布。频道没登记国家，地区待查。海报待补。2026-12-29 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 335,
+      "title": "DEAR MENACE",
+      "title_zh": "DEAR MENACE",
+      "title_en": "DEAR MENACE",
+      "title_orig": "DEAR MENACE",
+      "date": null,
+      "status": "即将",
+      "region": "待查",
+      "studio": "Kamille Frame",
+      "eps": "未公布（目前只有预告）",
+      "rating": "",
+      "rating_num": null,
+      "description": "独居大房子的他把空房租了出去，搬进来的二十岁青年却把家里搅得天翻地覆。",
+      "tags": [
+        "租客"
+      ],
+      "genres": [
+        "喜剧"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=Zfu-MvCl2rc",
+        "作者动态": "https://x.com/kamilleframe"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 435,
+      "added_at": "2026-12-29T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。官方简介写 An original AI BL romantic comedy series by Kamille Frame，类型据此记喜剧。简介据官方预告简介，人名（Nello、Ansel）没写进简介。官方预告 2026-12-28 19:00（北京时间），正片日期未公布。频道没登记国家，地区待查。海报待补。2026-12-29 欧珩核对，啵啵 X 巡逻交件（12-28 那次链接打错，这次重交）。"
     }
   ]
 }
