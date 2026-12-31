@@ -1336,7 +1336,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "표태일 (Pyo Tae-il)",
-      "eps": "已更新 7 集（总集数未核实）",
+      "eps": "已更新 7 集，另有特别篇（总集数未核实）",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "留白与关系之间的故事。",
@@ -1508,7 +1508,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "RIMO",
-      "eps": "已更新 5 集，另有特别篇",
+      "eps": "已更新 6 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "哨兵 RED 逃离异能管理局半年后。两个人都知道，靠近彼此只会把对方拖进危险。",
@@ -3482,7 +3482,8 @@
       ],
       "links": {
         "正片入口": "https://www.youtube.com/watch?v=UPHJhyErfuA",
-        "作者动态": "https://x.com/studioveiled"
+        "作者动态": "https://x.com/studioveiled",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/bitemark"
       },
       "image": "covers/144-bite-mark.jpg",
       "thumbnail": "covers/v/144-bite-mark.jpg",
@@ -3911,7 +3912,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "D.FAULT in the COZY BIN",
-      "eps": "11 集",
+      "eps": "已更新 12 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "裕真砸了黑手党老大的车，反被塞进宅邸打工合同里。",
@@ -4312,7 +4313,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "Maruru",
-      "eps": "已更新 24 集",
+      "eps": "已更新 25 集",
       "rating": "",
       "rating_num": null,
       "description": "姜泰禾与韩律困在人口贩卖与权力勾结的地下组织，出口层层是谎。",
@@ -6110,7 +6111,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "EPRIS STUDIO",
-      "eps": "已更新 6 集",
+      "eps": "已更新 6 集（NovelaPlay 先行，YouTube 到第 5 集）",
       "rating": "",
       "rating_num": null,
       "description": "前来毒杀国王的御医，国王的脉搏却只在他手下加快。",
@@ -7396,7 +7397,8 @@
       ],
       "aired": "2026-12-24",
       "links": {
-        "正片入口": "https://www.youtube.com/@flightdeck_bl"
+        "正片入口": "https://www.youtube.com/@flightdeck_bl",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/hijack"
       },
       "image": "covers/202-yt.jpg",
       "thumbnail": "covers/v/202.jpg",
@@ -8977,7 +8979,8 @@
       ],
       "aired": "2026-12-11",
       "links": {
-        "正片入口": "https://www.youtube.com/channel/UCNL5qbtCJUfwkK-LseT93-g"
+        "正片入口": "https://www.youtube.com/channel/UCNL5qbtCJUfwkK-LseT93-g",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/control017"
       },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
@@ -10128,7 +10131,8 @@
       "genres": [],
       "aired": "2026-12-28",
       "links": {
-        "正片入口": "https://www.youtube.com/@oVVofficial"
+        "正片入口": "https://www.youtube.com/@oVVofficial",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/unmarked"
       },
       "image": "covers/placeholder.svg",
       "thumbnail": "covers/placeholder.svg",
@@ -12387,7 +12391,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "NOLLE",
-      "eps": "已更新 4 集，另有特别篇",
+      "eps": "已更新 5 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "一个擅长掌控一切，一个擅长活下去，直到成为彼此的盲区。",
@@ -12720,6 +12724,162 @@
         "YouTube"
       ],
       "research_note": "没有官方中文名，沿用官方英文名（直译：寄宿屋的那些家伙，非官方）。官方简介写《하숙집 그놈들》은 AI 기술을 활용하여 제작한 오리지널 BL 로맨스 코미디 시리즈입니다，类型记喜剧。频道上看到「도원x윤 EP.01」（2026-12-21 19:30）、「해수x윤재 EP.03」（2026-12-29 19:30，北京时间），几对 CP 分开编号，总集数和最早一集没核实，首播日期没记。标签据 EP.03 标题「새로 생긴 룸메이트 형은 이상하다」加了室友。频道没登记国家，地区待查。海报待补。2026-12-30 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 345,
+      "title": "THE KEY",
+      "title_zh": "THE KEY",
+      "title_en": "THE KEY",
+      "title_orig": "",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "KEY",
+      "eps": "已更新 3 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "一把钥匙，把两个人卷进危险的权力游戏，也让他们成了彼此的救赎。",
+      "tags": [
+        "救赎",
+        "从敌对到相爱",
+        "对手",
+        "权力游戏"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": "2026-12-29",
+      "links": {
+        "正片入口": "https://watchcliff.com/zh-Hans/work/the-key",
+        "CLIFF": "https://watchcliff.com/zh-Hans/work/the-key"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 445,
+      "added_at": "2026-12-31T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "CLIFF"
+      ],
+      "research_note": "没有官方中文名，沿用英文名。CLIFF 作品页制作方署名 KEY（交件写的 dimiko 是候选名单口径，作品页没有，按作品页改）；简介据作品页 One key draws Joe and Felix into a dangerous power game—and unexpectedly into a fate of mutual redemption，人名没写进简介；标签据作品页 #Salvation #Enemies to lovers #Rivals in love #Modern-day，类型按现代记都市。作品页 3 episodes、Updated 12/29，EP.01 2026-12-29 19:25（北京时间）。制作方所在地没核到，地区待查。海报待补（CLIFF 官方图 https://watchcliff.com/api/assets/28ff68a6-2820-4ddd-b55e-353bdfcee16d ）。2026-12-31 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 346,
+      "title": "Even After the Scent Fades 향이 사라진 뒤에도",
+      "title_zh": "Even After the Scent Fades",
+      "title_en": "Even After the Scent Fades",
+      "title_orig": "향이 사라진 뒤에도",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "AI푸르다",
+      "eps": "已更新 5 集，另有特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "渐渐失去嗅觉的调香师，和一个从不喷香水的财阀本部长。",
+      "tags": [
+        "调香师",
+        "财阀攻",
+        "上司下属",
+        "暗恋"
+      ],
+      "genres": [
+        "都市",
+        "职场"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=TN8OpNySJAs"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 446,
+      "added_at": "2026-12-31T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用官方英文名（SPECIAL #3 简介写 Even After the Scent Fades；直译：香气消散之后，非官方）。官方标题都带 [AI BL Drama]。简介据官方合集标题「향을 잃어가는 조향사와 그를 사랑하는 남자」和 EP.01 简介（무심공 · 재벌공 · 본부장공 × 다정수 · 조향사수 · 짝사랑수），人名没写进简介。频道上有 EP.01～EP.05、SPECIAL #1～#3、OST 和 EP.01～05 合集；YouTube 视频页被人机验证挡住，各集准确上传日期没核到，首播日期没记。频道没核到国家，地区待查。海报待补（官方缩略图 https://i.ytimg.com/vi/TN8OpNySJAs/hqdefault.jpg ）。2026-12-31 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 347,
+      "title": "My Monster Boyfriend",
+      "title_zh": "My Monster Boyfriend",
+      "title_en": "My Monster Boyfriend",
+      "title_orig": "",
+      "date": null,
+      "status": "完结",
+      "region": "待查",
+      "studio": "Hidden Hearts BL",
+      "eps": "7 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "从最糟糕的初遇开始，脾气暴躁的老板和他的阳光助理。",
+      "tags": [
+        "上司下属"
+      ],
+      "genres": [
+        "职场"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=95e-QIEltnM"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 447,
+      "added_at": "2026-12-31T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "没有官方中文名，沿用官方英文名（直译：我的怪物男友，非官方）。AI 依据：官方标题「(AI BL) My Monster Boyfriend | Episode 1」「Hindi AI BL Love Story」和 #AIDrama。简介据官方分集标题 The Worst First Meeting、The Boss & His Sunshine Assistant、My Grumpy Boss，人名没写进简介。Episode 7 标 The Last Episode，另有 All Episodes 合集，记完结 7 集。印地语对白，但制作方所在地没核到，地区待查。YouTube 视频页被人机验证挡住，首播日期没记。海报待补（官方缩略图 https://i.ytimg.com/vi/95e-QIEltnM/hqdefault.jpg ）。2026-12-31 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 348,
+      "title": "捉迷藏 숨바꼭질",
+      "title_zh": "捉迷藏",
+      "title_en": "",
+      "title_orig": "숨바꼭질 (かくれんぼ)",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "AONAGI STUDIO",
+      "eps": "已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "在母亲一次次再婚里受了伤的少年，承受不起「喜欢」这两个字的分量。",
+      "tags": [
+        "告白",
+        "原生家庭",
+        "乐队"
+      ],
+      "genres": [],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/watch?v=NMj2CWtxi0Y"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 448,
+      "added_at": "2026-12-31T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方。频道简介写 혼자만의 글을 AI를 활용해 영상으로 만들어요，标题都带 AI BL Drama。简介据 EP 01 简介（엄마의 잦은 재혼으로 인해 상처 받은 시하）和预告「나는 좋아한다는 말의 무게를 감당할 수 없었어」，人名没写进简介；标签「乐队」据 OST 简介（극 중 시하가 기타&보컬로 있는 밴드 SIAKI）。频道上有预告、EP 01、EP 02 和两首 OST。交件里两个链接对调了：z6Bd1aSdTUs 是预告，UJIvQzhB6ME 才是 EP 02。官方没写类型，类型先空着。YouTube 视频页被人机验证挡住，准确上传日期没核到，首播日期没记。频道没写国家，地区待查。海报待补（官方缩略图 https://i.ytimg.com/vi/NMj2CWtxi0Y/hqdefault.jpg ）。2026-12-31 欧珩核对，小文补新剧交件。"
     }
   ]
 }
