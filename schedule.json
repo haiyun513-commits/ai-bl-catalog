@@ -482,7 +482,7 @@
       "title_zh": "余白",
       "status": "连载",
       "schedule_type": "节奏推算",
-      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03、EP.05 12-10（周四）；官方 EP.04 简介与社区帖写「每周四更新」，12-12 已发 EP.06 预告，下一集 2026-12-17 按周四节奏推算。CLIFF 与 NovelaPlay 同步周四更新。；EP.07 YouTube 2026-12-24 上线（CLIFF、NovelaPlay 同日）；CLIFF 2026-12-27 22:04 上线 EP.06 扩展版（확장판），作品页预告 EP.08 扩展版 2026-12-31 19:00（北京时间）",
+      "schedule_detail": "YouTube 每周四更新：EP.01 2026-11-13、EP.02 11-19、EP.03 11-26、EP.04 12-03、EP.05 12-10（周四）；官方 EP.04 简介与社区帖写「每周四更新」，12-12 已发 EP.06 预告，下一集 2026-12-17 按周四节奏推算。CLIFF 与 NovelaPlay 同步周四更新。；EP.07 YouTube 2026-12-24 上线（CLIFF、NovelaPlay 同日）；CLIFF 2026-12-27 22:04 上线 EP.06 扩展版（확장판），作品页预告 EP.08 扩展版 2026-12-31 19:00（北京时间）；Special「섣달그믐（사극 AU）」2026-12-30 23:01（北京时间）",
       "last_ep_date": "2026-12-24",
       "next_expected": "2026-12-17",
       "evidence": [
@@ -492,7 +492,8 @@
         "https://aimoviectrl.com/series/yeobaeg/s1e1/",
         "https://www.youtube.com/watch?v=Yeq8rOt-29Y",
         "https://www.youtube.com/watch?v=kbtHvgqyrqQ",
-        "https://www.youtube.com/watch?v=ojwf3GDMvv4"
+        "https://www.youtube.com/watch?v=ojwf3GDMvv4",
+        "https://www.youtube.com/watch?v=Mbj9bM4CU9U"
       ],
       "rule": {
         "type": "weekly",
@@ -557,8 +558,8 @@
       "title_zh": "侵蚀2",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "RIMO频道页先列3集、CLIFF发现页后列4集，集数仍在增加，无固定档期证据；制作方官方 X 2026-12-29 写第 6 集 12-30 22:00 上传（没写时区）",
-      "last_ep_date": "2026-12-20",
+      "schedule_detail": "RIMO频道页先列3集、CLIFF发现页后列4集，集数仍在增加，无固定档期证据；制作方官方 X 2026-12-29 写第 6 集 12-30 22:00 上传（没写时区）；CLIFF EP.06 2026-12-30 22:06（北京时间）上线；作品页另有 [AU] 圣诞快乐 1 条，不算正片",
+      "last_ep_date": "2026-12-30",
       "next_expected": "2026-12-30",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-5guuvs",
@@ -597,11 +598,12 @@
       "title_zh": "肉体劳动契约关系",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "",
-      "last_ep_date": "2026-12-03",
+      "schedule_detail": "CLIFF Episode 12 2026-12-31 05:56（北京时间）上线；作品页预告 [Bonus Ep.04] Happy new year 2026-12-31 23:00（北京时间）",
+      "last_ep_date": "2026-12-31",
       "next_expected": "",
       "evidence": [
-        "https://watchcliff.com/en/work/physical"
+        "https://watchcliff.com/en/work/physical",
+        "https://watchcliff.com/zh-Hans/work/physical"
       ]
     },
     {
@@ -755,8 +757,8 @@
       "title_zh": "出口EXIT",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集；Episode 23 2026-12-22 13:25（北京时间）上线；Episode 24 2026-12-28 01:04（北京时间）上线",
-      "last_ep_date": "2026-12-28",
+      "schedule_detail": "CLIFF官方简介明示: Updated 2-3 times a week, finished before 2027, 30 episodes in total；已出18集；Episode 23 2026-12-22 13:25（北京时间）上线；Episode 24 2026-12-28 01:04（北京时间）上线；Episode 25「Coward (Choi Hyuk's Past)」2026-12-30 21:09（北京时间）上线",
+      "last_ep_date": "2026-12-30",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/work-qcy47q"
@@ -1410,7 +1412,7 @@
       "title_zh": "近距离接触",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.10 2026-12-22 22:39（北京时间）上线",
+      "schedule_detail": "官方 YouTube EP.10 2026-12-22 22:39（北京时间）上线；외전「작별」2026-12-30 23:57（北京时间）",
       "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
@@ -1418,7 +1420,8 @@
         "https://www.youtube.com/watch?v=a6UNjBdPosE",
         "https://novelaplay.app/series/6b10113e9487345d9e23c40e",
         "https://www.youtube.com/watch?v=OK3LFjzn1Mk",
-        "https://www.youtube.com/watch?v=Dnkq-WLRSbc"
+        "https://www.youtube.com/watch?v=Dnkq-WLRSbc",
+        "https://www.youtube.com/watch?v=sRMdGdY2LpU"
       ]
     },
     {
@@ -1775,12 +1778,13 @@
       "title_zh": "咬痕",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "STUDIO VEILED仅见EP.01（含CLEAN Ver.重制，约9天前），未见完结证据",
+      "schedule_detail": "STUDIO VEILED仅见EP.01（含CLEAN Ver.重制，约9天前），未见完结证据；CLIFF EP.01 2026-12-30 17:00（北京时间）上架，作品页到 EP.04，EP.05 排在 2026-12-31 19:00（北京时间）",
       "last_ep_date": "2026-12-19",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=ArkTSCFRFIo",
-        "https://www.youtube.com/watch?v=UPHJhyErfuA"
+        "https://www.youtube.com/watch?v=UPHJhyErfuA",
+        "https://watchcliff.com/zh-Hans/work/bitemark"
       ]
     },
     {
@@ -2138,14 +2142,15 @@
       "title_zh": "一脉相通",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方公布第1～2集 2026-12-13（周日）21:00 KST 首播；NovelaPlay 第 6 集「何故手颤」2026-12-27 19:54 巡查时已上线；YouTube EP.04 2026-12-27 20:00（北京时间）",
-      "last_ep_date": "2026-12-27",
+      "schedule_detail": "官方公布第1～2集 2026-12-13（周日）21:00 KST 首播；NovelaPlay 第 6 集「何故手颤」2026-12-27 19:54 巡查时已上线；YouTube EP.04 2026-12-27 20:00（北京时间）；YouTube EP.05 2026-12-30 20:00（北京时间）",
+      "last_ep_date": "2026-12-30",
       "next_expected": "2026-12-13",
       "evidence": [
         "https://x.com/epris_bl/status/2129772904925774189",
         "https://www.youtube.com/@epris_bl/shorts",
         "https://novelaplay.app/zh/series/6afef489da3782a78e6bd7c7",
-        "https://www.youtube.com/watch?v=ZiRyag6fauc"
+        "https://www.youtube.com/watch?v=ZiRyag6fauc",
+        "https://www.youtube.com/watch?v=GCDUXOTSmfo"
       ]
     },
     {
@@ -2580,12 +2585,13 @@
       "title_zh": "劫机",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 EP.1 2026-12-24 13:00（北京时间）上线；EP.1 简介写 EP.2 定于 1 月 7 日（周四，韩国时间）上传，具体时间另行公告",
+      "schedule_detail": "官方 EP.1 2026-12-24 13:00（北京时间）上线；EP.1 简介写 EP.2 定于 1 月 7 日（周四，韩国时间）上传，具体时间另行公告；CLIFF 第 1 集 2026-12-30 13:00（北京时间）上架",
       "last_ep_date": "2026-12-24",
       "next_expected": "2027-01-07",
       "evidence": [
         "https://www.youtube.com/watch?v=cphJFDzGLKM",
-        "https://www.youtube.com/watch?v=aeCr38iPmAs"
+        "https://www.youtube.com/watch?v=aeCr38iPmAs",
+        "https://watchcliff.com/zh-Hans/work/hijack"
       ]
     },
     {
@@ -2791,7 +2797,7 @@
       "title_zh": "SWALLOWER",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：EP01 2026-12-19（北京时间）；官方未公布更新周期",
+      "schedule_detail": "CLIFF 作品页：EP01 2026-12-19（北京时间）；官方未公布更新周期；EP02 预告 2026-12-31 11:00（北京时间）",
       "last_ep_date": "2026-12-19",
       "next_expected": "",
       "evidence": [
@@ -3120,12 +3126,13 @@
       "title_zh": "CONTROL:017",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube EP01 2026-12-11 20:00（北京时间）；官方短视频写 EP.02 12 月 25 日韩国时间 21:00（北京时间 20:00）公开",
+      "schedule_detail": "官方 YouTube EP01 2026-12-11 20:00（北京时间）；官方短视频写 EP.02 12 月 25 日韩国时间 21:00（北京时间 20:00）公开；CLIFF 作品页预告片排在 2027-01-02 20:00（北京时间）",
       "last_ep_date": "2026-12-11",
       "next_expected": "2026-12-25",
       "evidence": [
         "https://www.youtube.com/watch?v=QAEpL4xmgJo",
-        "https://www.youtube.com/shorts/ez118jTeasQ"
+        "https://www.youtube.com/shorts/ez118jTeasQ",
+        "https://watchcliff.com/zh-Hans/work/control017"
       ]
     },
     {
@@ -3523,13 +3530,14 @@
       "title_zh": "UNMARKED",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方预告 2026-12-23（北京时间），写 EP.01 即将公开；正片日期未公布；1화 EP.1 2026-12-28 20:15（北京时间）",
+      "schedule_detail": "官方预告 2026-12-23（北京时间），写 EP.01 即将公开；正片日期未公布；1화 EP.1 2026-12-28 20:15（北京时间）；CLIFF 2026-12-30 上架官方预告",
       "last_ep_date": "2026-12-28",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=lyHcDkWjqjM",
         "https://www.youtube.com/watch?v=xvQbgWbonjs",
-        "https://www.youtube.com/watch?v=gp2DjOkC2XE"
+        "https://www.youtube.com/watch?v=gp2DjOkC2XE",
+        "https://watchcliff.com/zh-Hans/work/unmarked"
       ]
     },
     {
@@ -4341,8 +4349,8 @@
       "title_zh": "BLIND SPOT",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页 2026-12-30 核到正片 4 集，更新于 12-29；各集日期页面没写",
-      "last_ep_date": "",
+      "schedule_detail": "CLIFF 作品页 2026-12-30 核到正片 4 集，更新于 12-29；各集日期页面没写；Episode 5 2026-12-31 00:20（北京时间）上线",
+      "last_ep_date": "2026-12-31",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/work-24wtmi"
@@ -4447,6 +4455,60 @@
       "evidence": [
         "https://www.youtube.com/watch?v=kaVs1iyS9wo",
         "https://www.youtube.com/watch?v=WL5tZ1q515w"
+      ]
+    },
+    {
+      "id": 345,
+      "title_zh": "THE KEY",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "CLIFF EP.01 2026-12-29 19:25（北京时间）；作品页 2026-12-31 核到 3 集，更新于 12-29；官方未公布更新周期",
+      "last_ep_date": "2026-12-29",
+      "next_expected": "",
+      "evidence": [
+        "https://watchcliff.com/en/work/the-key"
+      ]
+    },
+    {
+      "id": 346,
+      "title_zh": "Even After the Scent Fades",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 已到 EP.05，另有 SPECIAL #1～#3；各集准确上传日期没核到；官方未公布更新周期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=TN8OpNySJAs",
+        "https://www.youtube.com/watch?v=rAE2xIeBhf0",
+        "https://www.youtube.com/watch?v=Q2gpPxLABto"
+      ]
+    },
+    {
+      "id": 347,
+      "title_zh": "My Monster Boyfriend",
+      "status": "完结",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube Episode 7 标 The Last Episode，另有 All Episodes 合集；各集准确上传日期没核到",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=95e-QIEltnM",
+        "https://www.youtube.com/watch?v=rfLLKlCg5o4",
+        "https://www.youtube.com/watch?v=7LsiH5ls2Ls"
+      ]
+    },
+    {
+      "id": 348,
+      "title_zh": "捉迷藏",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 已到 EP 02，另有预告和 OST；准确上传日期没核到；官方未公布更新周期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=NMj2CWtxi0Y",
+        "https://www.youtube.com/watch?v=UJIvQzhB6ME",
+        "https://www.youtube.com/watch?v=z6Bd1aSdTUs"
       ]
     }
   ]
