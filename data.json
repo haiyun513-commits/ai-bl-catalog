@@ -953,7 +953,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "Drama Dot",
-      "eps": "已更新 12 集",
+      "eps": "已更新 14 集",
       "rating": "⭐ 观众评分：暂无评分",
       "rating_num": null,
       "description": "朋友以上的拉扯。",
@@ -961,7 +961,8 @@
         "友情变爱情"
       ],
       "links": {
-        "正片入口": "https://www.youtube.com/@drama_dot_ch"
+        "正片入口": "https://www.youtube.com/@drama_dot_ch",
+        "NovelaPlay": "https://novelaplay.app/zh/series/6aa794c65288d26c66719cf0"
       },
       "image": "covers/34-just_friends__yeah__right.jpg",
       "thumbnail": "covers/v/34-just_friends__yeah__right.jpg",
@@ -1879,7 +1880,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "MTYT STUDIO",
-      "eps": "已更新 12 集",
+      "eps": "已更新 13 集",
       "rating": "",
       "rating_num": null,
       "description": "孤岛餐厅里，挑剔主厨碰上毁过他的评论家，越吵越近。",
@@ -2604,7 +2605,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "ONGI",
-      "eps": "已更新 4 集",
+      "eps": "已更新 5 集",
       "rating": "",
       "rating_num": null,
       "description": "",
@@ -6074,7 +6075,7 @@
       "status": "连载",
       "region": "韩国",
       "studio": "자급자족 취향과다",
-      "eps": "竖屏短剧，已更新 24 集（总集数未核实），另有特别篇",
+      "eps": "竖屏短剧，已更新 25 集（总集数未核实），另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "濒临暴走的时候，能让他平静下来的向导只有那一个人。全剧是竖屏短片。",
@@ -6543,7 +6544,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "李肚子圆嘟嘟",
-      "eps": "已更新 6 集（第 3、5 集 18+），另有特别篇",
+      "eps": "已更新 6 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "终年阴雨的雷恩福德，新来的学生埃文，被一个活了两百年、还在假装学生的吸血鬼救下。",
@@ -6841,7 +6842,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "BLEND",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "一百天后，北部重新出了太阳。代价是所有人都忘了北部大公罗温，只有皇帝阿尔森还记得。",
@@ -6883,7 +6884,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "itsnormalla",
-      "eps": "已更新 34 集，另有特别篇",
+      "eps": "已更新 35 集，另有特别篇",
       "rating": "",
       "rating_num": null,
       "description": "纽约的亿万富豪，爱上一个漂亮又神秘的艺术生。到底是一见钟情，还是从谎言开始的。",
@@ -7984,7 +7985,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "NIFFY",
-      "eps": "已更新 1 集",
+      "eps": "已更新 2 集",
       "rating": "",
       "rating_num": null,
       "description": "哨兵 Lynn 隐瞒身份潜入敌方军校刺探情报，却遇上与他高度契合的敌方向导。",
@@ -8607,7 +8608,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "ilovecliche",
-      "eps": "已更新 2 集，另有序章",
+      "eps": "已更新 3 集，另有序章",
       "rating": "",
       "rating_num": null,
       "description": "都说爱起来谁都会变得最糟，那最糟的会是谁。故事从冬天讲起，他们的夏天慢慢补上。",
@@ -10642,7 +10643,7 @@
       "status": "连载",
       "region": "待查",
       "studio": "ODD:ONE STUDIO",
-      "eps": "NovelaPlay 共 11 支（含开场片、预告和特别视频），正片集数待核",
+      "eps": "NovelaPlay 正片已更新 7 集，另有开场片、预告和特别视频",
       "rating": "",
       "rating_num": null,
       "description": "《命不久矣的皇太子执念于我》演员阵容出演的 AI BL 恋爱真人秀。",
@@ -13212,6 +13213,163 @@
         "YouTube"
       ],
       "research_note": "中文名为原名直译，非官方；没有官方英文名。官方 13~20 话合辑简介写 이 드라마는 AI로 만들었습니다，并写 다음 이야기 · 1월 6일(수) 저녁 8시，매주 수요일 저녁 8시。简介据合辑简介。最早一集日期没核到，首播日期没记。频道登记国家 South Korea，地区记韩国。海报待补（官方缩略图 https://i.ytimg.com/vi/1fEIKHFqBKg/hqdefault.jpg ）。2026-12-31 欧珩核对，啵啵 X 巡逻交件。"
+    },
+    {
+      "id": 358,
+      "title": "鸟笼乐园 CAGED PARADISE",
+      "title_zh": "鸟笼乐园",
+      "title_en": "CAGED PARADISE",
+      "title_orig": "새장낙원",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "ROTTEN PARADISE STUDIO",
+      "eps": "YouTube 修订版已更新 14 集，另有 AU 特别篇",
+      "rating": "",
+      "rating_num": null,
+      "description": "画家被以保护为名步步控制，赞助织成的乐园慢慢变成鸟笼。",
+      "tags": [
+        "执着",
+        "占有欲",
+        "赞助",
+        "画家"
+      ],
+      "genres": [
+        "都市"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/@rotten_paradise6969"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 458,
+      "added_at": "2027-01-01T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "Melo"
+      ],
+      "research_note": "中文名为原名直译。官方标题写 [AI BL DRAMA]，频道简介写 AI-assisted cinematic storytelling，是制作方官方频道。简介据 EP.1、EP.3、EP.9 官方简介。官方预告写 EP5 起在 Melo 先行；YouTube 从 EP.9 起是修订版（개정판），频道页最新是 EP.14；官方外传标题写第一季已完结（시즌1 완결），交件写的 EP.18 在 YouTube 频道页没找到，集数按 YouTube 记。标签「财阀」没有官方依据，拿掉了。首播日期没核到。制作方所在地没核到，地区待查。海报待补（官方 EP.1 缩略图 https://i.ytimg.com/vi/vKBZe58zZKw/hqdefault.jpg ）。2027-01-01 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 359,
+      "title": "新月之下找到你 초승달 아래, 너를 찾았다",
+      "title_zh": "新月之下找到你",
+      "title_en": "",
+      "title_orig": "초승달 아래, 너를 찾았다",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "Choseungda",
+      "eps": "竖屏短剧，已更新 2 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "爱上了曾想杀死自己的鬼，可这个男人其实还活着。",
+      "tags": [
+        "鬼魂",
+        "灵异"
+      ],
+      "genres": [
+        "悬疑",
+        "奇幻"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/@midnight_choseungda"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 459,
+      "added_at": "2027-01-01T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；没有官方英文名。频道简介写 실사풍 AI 영상으로 만나는 현대 오컬트·미스터리·로맨스 숏츠 드라마，视频标 #aibl #bl，是制作方官方频道。简介据频道简介里的剧情一句话。频道页 2027-01-01 有 EP.01、EP.02 两支 Shorts。类型按官方写的오컬트·미스터리记悬疑、奇幻。首播日期没核到。制作方所在地没核到，地区待查。海报待补（官方 EP.01 缩略图 https://i.ytimg.com/vi/2cf8c45iIPM/hqdefault.jpg ）。2027-01-01 欧珩核对，小文补新剧交件（交件里简介、类型、标签都是查不到，欧珩按频道页补的）。"
+    },
+    {
+      "id": 360,
+      "title": "刻印 IMPRINT",
+      "title_zh": "刻印",
+      "title_en": "IMPRINT",
+      "title_orig": "각인",
+      "date": null,
+      "status": "连载",
+      "region": "韩国",
+      "studio": "KROCKET",
+      "eps": "已更新 4 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "明明已经死了，十年后却再次睁开眼，世界早已变了样。",
+      "tags": [
+        "重生"
+      ],
+      "genres": [
+        "奇幻"
+      ],
+      "aired": "2026-12-21",
+      "links": {
+        "正片入口": "https://www.youtube.com/@krocket-y2z"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 460,
+      "added_at": "2027-01-01T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube",
+        "CLIFF"
+      ],
+      "research_note": "中文名用 CLIFF 中文作品页的〈刻印〉（小文 2027-01-01 CLIFF 巡逻记的，作品页链接没核到）。频道简介写 Created and produced in South Korea by KROCKET、created with the assistance of AI、EP.01 | 2026.12.21，地区记韩国，首播记 2026-12-21。简介据 EP.1「누구세요?」官方简介（분명 죽었다. 그리고 10년 뒤, 눈을 떴다）；交件写的有钱丈夫、先婚后爱、年龄差在官方简介里没看到，标签改记重生，类型按死后十年醒来记奇幻。集数按官方 YouTube 记到 EP.4「이해가 안돼」（2026-12-31 上线）；小文 CLIFF 巡逻说 CLIFF 正片到 EP5，没核。另有一部同名 IMPRINT丨烙印丨각인（六一公式）不是同一部。海报待补（官方 EP.1 缩略图 https://i.ytimg.com/vi/9nMXfFm5oWs/hqdefault.jpg ）。2027-01-01 欧珩核对，小文补新剧交件。"
+    },
+    {
+      "id": 361,
+      "title": "继承战争 상속전쟁",
+      "title_zh": "继承战争",
+      "title_en": "",
+      "title_orig": "상속전쟁",
+      "date": null,
+      "status": "连载",
+      "region": "待查",
+      "studio": "LuLu STUDIO",
+      "eps": "已更新 6 集",
+      "rating": "",
+      "rating_num": null,
+      "description": "父亲的葬礼上，七年未见的人带着一份遗嘱出现，一切就此改变。",
+      "tags": [
+        "遗产",
+        "重逢",
+        "遗嘱"
+      ],
+      "genres": [
+        "悬疑"
+      ],
+      "aired": null,
+      "links": {
+        "正片入口": "https://www.youtube.com/@루루.스튜디오"
+      },
+      "image": "covers/placeholder.svg",
+      "thumbnail": "covers/placeholder.svg",
+      "bili": "",
+      "pin": false,
+      "sort": 461,
+      "added_at": "2027-01-01T00:00:00.000Z",
+      "ratings": [],
+      "my_rating": null,
+      "platforms": [
+        "YouTube"
+      ],
+      "research_note": "中文名为原名直译，非官方；没有官方英文名。频道简介写 오리지널 AI BL 드라마、Original AI Drama · BL Romance，是制作方官方频道。简介据 EP.01 和 EP.01–06 合辑官方简介（7년 만의 재회、아버지의 장례식、유언장）。频道页到 EP.06，另有 EP.01–06 合辑，没写完结。首播日期没核到。制作方所在地没核到，地区待查。海报待补（官方合辑缩略图 https://i.ytimg.com/vi/uK3RD9Z_Z_g/hqdefault.jpg ）。2027-01-01 欧珩核对，小文补新剧交件（交件里简介、类型、标签都是查不到，欧珩按官方简介补的）。"
     }
   ]
 }
