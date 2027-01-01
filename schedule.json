@@ -323,14 +323,15 @@
       "title_zh": "哪有这种朋友",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "blglflix 标 On air；官方频道已出至少 EP.07（播放列表此前列至 EP.06，其后频道页可见 EP.07），未见 finale 标注与官方档期；EP.11 YouTube 编辑版 2026-12-27 11:00（北京时间），官方写完整版在 NovelaPlay；EP.12 YouTube 编辑版 2026-12-27 11:15（北京时间），完整版在 NovelaPlay",
+      "schedule_detail": "blglflix 标 On air；官方频道已出至少 EP.07（播放列表此前列至 EP.06，其后频道页可见 EP.07），未见 finale 标注与官方档期；EP.11 YouTube 编辑版 2026-12-27 11:00（北京时间），官方写完整版在 NovelaPlay；EP.12 YouTube 编辑版 2026-12-27 11:15（北京时间），完整版在 NovelaPlay；NovelaPlay 2027-01-01 10:57 巡查时正片到第 14 集「挑衅」，页面没写上线时间，最近一集日期没改",
       "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
         "http://www.youtube.com/playlist?list=PLdDZACtPfuTU",
         "https://blglflix.com/rankings/on-air/",
         "https://www.youtube.com/watch?v=0BQF1PBiLww",
-        "https://www.youtube.com/watch?v=Y-Iq8MrlMsU"
+        "https://www.youtube.com/watch?v=Y-Iq8MrlMsU",
+        "https://novelaplay.app/zh/series/6aa794c65288d26c66719cf0"
       ]
     },
     {
@@ -875,9 +876,9 @@
       "title_zh": "Well, done.",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "制作方 MTYT STUDIO 2026-12-11 在 X 宣布：之后到完结，每周四 22:00 KST（北京时间 21:00）更新。EP.10 于 2026-12-10 上线（CLIFF 标 12/10 更新，YouTube EP.10 同日 21:00 北京时间）。EP.10 扩展版（9:52，18+）2026-12-17 在 CLIFF 上架，不算新一集；EP.11 2026-12-18 21:00（北京，周五）在 CLIFF 上线，NovelaPlay 同步到第 11 集；下一集按官方每周四写 12-24；EP.12 CLIFF 2026-12-24 21:00（北京时间）上线，NovelaPlay 同步到第 12 集",
-      "last_ep_date": "2026-12-24",
-      "next_expected": "2026-12-24",
+      "schedule_detail": "制作方 MTYT STUDIO 2026-12-11 在 X 宣布：之后到完结，每周四 22:00 KST（北京时间 21:00）更新。EP.10 于 2026-12-10 上线（CLIFF 标 12/10 更新，YouTube EP.10 同日 21:00 北京时间）。EP.10 扩展版（9:52，18+）2026-12-17 在 CLIFF 上架，不算新一集；EP.11 2026-12-18 21:00（北京，周五）在 CLIFF 上线，NovelaPlay 同步到第 11 集；下一集按官方每周四写 12-24；EP.12 CLIFF 2026-12-24 21:00（北京时间）上线，NovelaPlay 同步到第 12 集；EP.13 CLIFF 2026-12-31 21:00（北京时间）上线，NovelaPlay 同步到第 13 集；下一集按官方每周四写 2027-01-07",
+      "last_ep_date": "2026-12-31",
+      "next_expected": "2027-01-07",
       "evidence": [
         "https://watchcliff.com/en/work/welldone",
         "https://novelaplay.app/zh/series/6b12963d605f41ef50d6d866",
@@ -1287,14 +1288,15 @@
       "title_zh": "依然",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "用户表原记2集已过时：EP.2在2026-11-27已有观众讨论，EP.3在2026-12-06已有Threads推广帖，仍在更新；EP.1相关评测发布于2026-11-24。未见固定更新日公告，各集确切发布日未逐集核实；EP.04 2026-12-18 23:14（北京）官方 YouTube 上线",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "用户表原记2集已过时：EP.2在2026-11-27已有观众讨论，EP.3在2026-12-06已有Threads推广帖，仍在更新；EP.1相关评测发布于2026-11-24。未见固定更新日公告，各集确切发布日未逐集核实；EP.04 2026-12-18 23:14（北京）官方 YouTube 上线；EP.05 2026-12-31 21:37（北京时间）官方 YouTube 上线",
+      "last_ep_date": "2026-12-31",
       "next_expected": "",
       "evidence": [
         "https://www.threads.com/@yolyolyyol/post/Dgl8vfqIKCv",
         "https://www.threads.com/@yolyolyyol/post/DgOoef_o7Z3",
         "https://www.bilibili.tv/en/video/4801726892349952",
-        "https://www.youtube.com/watch?v=zx7Yu05UOLI"
+        "https://www.youtube.com/watch?v=zx7Yu05UOLI",
+        "https://www.youtube.com/watch?v=wErwP_hWDtI"
       ]
     },
     {
@@ -1415,7 +1417,7 @@
       "title_zh": "近距离接触",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.10 2026-12-22 22:39（北京时间）上线；외전「작별」2026-12-30 23:57（北京时间）",
+      "schedule_detail": "官方 YouTube EP.10 2026-12-22 22:39（北京时间）上线；외전「작별」2026-12-30 23:57（北京时间）；新年特别篇 2027-01-01 04:46（北京时间）",
       "last_ep_date": "2026-12-22",
       "next_expected": "",
       "evidence": [
@@ -1424,7 +1426,8 @@
         "https://novelaplay.app/series/6b10113e9487345d9e23c40e",
         "https://www.youtube.com/watch?v=OK3LFjzn1Mk",
         "https://www.youtube.com/watch?v=Dnkq-WLRSbc",
-        "https://www.youtube.com/watch?v=sRMdGdY2LpU"
+        "https://www.youtube.com/watch?v=sRMdGdY2LpU",
+        "https://www.youtube.com/watch?v=qvSvqEbPEOc"
       ]
     },
     {
@@ -1512,7 +1515,7 @@
       "title_zh": "三生缘",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF EP.05「Best Friends」2026-12-27 20:26（北京时间）",
+      "schedule_detail": "CLIFF EP.05「Best Friends」2026-12-27 20:26（北京时间）；CLIFF 2026-12-31 20:27（北京时间）上了 EP.01 重制版（含彩蛋），不算新一集",
       "last_ep_date": "2026-12-27",
       "next_expected": "",
       "evidence": [
@@ -2131,8 +2134,8 @@
       "title_zh": "疏导只是借口",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "只发Shorts，官方说通常先发YouTube、约一小时后发X；12-23 上线圣诞外传（官方说与正篇无关）；EP.23 2026-12-26（北京时间）；EP.24 2026-12-29（北京时间）",
-      "last_ep_date": "2026-12-29",
+      "schedule_detail": "只发Shorts，官方说通常先发YouTube、约一小时后发X；12-23 上线圣诞外传（官方说与正篇无关）；EP.23 2026-12-26（北京时间）；EP.24 2026-12-29（北京时间）；EP.25 2027-01-01 10:49（北京时间）",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
         "https://x.com/TooMuchTaste_BL/status/2129503772636582377",
@@ -2140,7 +2143,8 @@
         "https://www.youtube.com/watch?v=TYuyMmZZMvE",
         "https://www.youtube.com/watch?v=KqCY2TthnRE",
         "https://www.youtube.com/watch?v=9PJ75MmNktw",
-        "https://www.youtube.com/watch?v=pRhnWWETNKY"
+        "https://www.youtube.com/watch?v=pRhnWWETNKY",
+        "https://www.youtube.com/watch?v=OTalk542YFM"
       ]
     },
     {
@@ -2178,14 +2182,15 @@
       "title_zh": "从那天起",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "EP.4 2026-12-28 07:00（北京时间）",
+      "schedule_detail": "EP.4 2026-12-28 07:00（北京时间）；新年特辑 2027-01-01 07:00（北京时间）",
       "last_ep_date": "2026-12-28",
       "next_expected": "",
       "evidence": [
         "https://x.com/Lalidola_studio/status/2129841431850410153",
         "https://www.youtube.com/watch?v=Lsa2kKTirNI",
         "https://www.youtube.com/watch?v=7nrNFPVv-HI",
-        "https://www.youtube.com/watch?v=AuozGGQl68A"
+        "https://www.youtube.com/watch?v=AuozGGQl68A",
+        "https://www.youtube.com/watch?v=j1XFjWx4IeA"
       ]
     },
     {
@@ -2306,8 +2311,8 @@
       "title_zh": "血的气味",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1、2 集 12-10，第 3 集 12-11，第 4 集 12-14（北京时间 0 点），第 5 集 12-15（北京时间 20 点）；官方未公布更新周期；第 6 集「Evan Reed」2026-12-23 17:00（北京时间）上线；同日的「Vampires in our school」是预告；圣诞特别篇 12-18 上线",
-      "last_ep_date": "2026-12-23",
+      "schedule_detail": "CLIFF 作品页：第 1、2 集 12-10，第 3 集 12-11，第 4 集 12-14（北京时间 0 点），第 5 集 12-15（北京时间 20 点）；官方未公布更新周期；第 6 集「Evan Reed」2026-12-23 17:00（北京时间）上线；同日的「Vampires in our school」是预告；圣诞特别篇 12-18 上线；按 CLIFF 标题的集号算：12-23 那支是 Ep05「埃文·里德」，12-15 的「小精灵的视角」没有集号，不算正片；Ep06「我迟到了。」2026-12-31 22:00（北京时间）上线",
+      "last_ep_date": "2026-12-31",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/blood-scent"
@@ -2417,12 +2422,13 @@
       "title_zh": "ROWEN",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "EP.01 YouTube 2026-12-24 上线；NovelaPlay 作品页预告第 2 集 2026-12-31 20:00（北京时间）",
-      "last_ep_date": "2026-12-24",
-      "next_expected": "2026-12-31",
+      "schedule_detail": "EP.01 YouTube 2026-12-24 上线；NovelaPlay 作品页预告第 2 集 2026-12-31 20:00（北京时间）；EP.02 2026-12-31 21:00（北京时间）官方 YouTube 上线，NovelaPlay 同步到第 2 集",
+      "last_ep_date": "2026-12-31",
+      "next_expected": "",
       "evidence": [
         "https://novelaplay.app/zh/series/6b12b08e85a4a3d6aea26ef3",
-        "https://www.youtube.com/watch?v=L9WpPeCnEtY"
+        "https://www.youtube.com/watch?v=L9WpPeCnEtY",
+        "https://www.youtube.com/watch?v=GcNBWG-O22w"
       ]
     },
     {
@@ -2430,8 +2436,8 @@
       "title_zh": "爱在第一个谎言",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19，第 29 集 12-20，第 30 集 12-21，第 31 集 12-22（北京时间）；官方未公布更新周期；第 32 集「随你喜欢」12-23；第 33 集「好险」12-27 01:19（北京时间）；第 34 集「I‘ve made up my mind」2026-12-28 19:32（北京时间）",
-      "last_ep_date": "2026-12-28",
+      "schedule_detail": "CLIFF 作品页：第 1 到 5 集 12-13，第 6 到 23 集都在 12-14 一天放出，第 24 集 12-15，第 25 集 12-16，第 26 集 12-17，第 27 集 12-18，第 28 集 12-19，第 29 集 12-20，第 30 集 12-21，第 31 集 12-22（北京时间）；官方未公布更新周期；第 32 集「随你喜欢」12-23；第 33 集「好险」12-27 01:19（北京时间）；第 34 集「I‘ve made up my mind」2026-12-28 19:32（北京时间）；第 35 集「通常都是这样开始的」2026-12-31 21:55（北京时间）",
+      "last_ep_date": "2026-12-31",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/love-at-first-lie",
@@ -2664,14 +2670,15 @@
       "title_zh": "八周恋人",
       "status": "完结",
       "schedule_type": "节奏推算",
-      "schedule_detail": "官方 YouTube：EP.1 11-28 到 EP.7 12-19，每周三、周六各一集（北京时间）；周期是按已发布的日期推算的，官方没写；EP.8 FINALE 2026-12-23 19:00（北京时间）完结；频道简介写圣诞特别篇 12-24、主题曲 MV 12-26、外传《수요일, 문가에서》全 4 集 12-27 起",
+      "schedule_detail": "官方 YouTube：EP.1 11-28 到 EP.7 12-19，每周三、周六各一集（北京时间）；周期是按已发布的日期推算的，官方没写；EP.8 FINALE 2026-12-23 19:00（北京时间）完结；频道简介写圣诞特别篇 12-24、主题曲 MV 12-26、外传《수요일, 문가에서》全 4 集 12-27 起；新年特别篇 2027-01-01 11:00（北京时间）",
       "last_ep_date": "2026-12-23",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=EIdHVVOanxo",
         "https://www.youtube.com/watch?v=hrKvrD9NTZQ",
         "https://www.youtube.com/watch?v=1QHK5Dz3OgU",
-        "https://www.youtube.com/watch?v=bgdVFpSHPGw"
+        "https://www.youtube.com/watch?v=bgdVFpSHPGw",
+        "https://www.youtube.com/watch?v=PMablzF_i_k"
       ]
     },
     {
@@ -2806,8 +2813,8 @@
       "title_zh": "SWALLOWER",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF 作品页：EP01 2026-12-19（北京时间）；官方未公布更新周期；EP02 预告 2026-12-31 11:00（北京时间）",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "CLIFF 作品页：EP01 2026-12-19（北京时间）；官方未公布更新周期；EP02 预告 2026-12-31 11:00（北京时间）；EP02「我加入」2027-01-01 10:30（北京时间）上线",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/zh-Hans/work/swallower"
@@ -2966,9 +2973,9 @@
       "title_zh": "那年夏天，你和我",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.01「여름이 돌아왔다」2026-12-20；官方未公布更新周期；EP.02「이름 모를 열병」2026-12-27 20:00（北京时间），NovelaPlay 同步",
+      "schedule_detail": "官方 YouTube EP.01「여름이 돌아왔다」2026-12-20；官方未公布更新周期；EP.02「이름 모를 열병」2026-12-27 20:00（北京时间），NovelaPlay 同步；NovelaPlay 作品页预告第 3 集 2027-01-03 20:00（北京时间）",
       "last_ep_date": "2026-12-27",
-      "next_expected": "",
+      "next_expected": "2027-01-03",
       "evidence": [
         "https://www.youtube.com/watch?v=QnH4FNx7gnk",
         "https://novelaplay.app/zh/series/6b13a69a7a4f5eb58b4797df",
@@ -3006,12 +3013,13 @@
       "title_zh": "夏天早已结束",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-20（北京时间）；官方未公布更新周期；EP.02 2026-12-28 02:22（北京时间）",
-      "last_ep_date": "2026-12-28",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-20（北京时间）；官方未公布更新周期；EP.02 2026-12-28 02:22（北京时间）；EP.03 2027-01-01 04:50（北京时间）",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=046xKLjDULk",
-        "https://www.youtube.com/watch?v=AKS3ISwm3QA"
+        "https://www.youtube.com/watch?v=AKS3ISwm3QA",
+        "https://www.youtube.com/watch?v=SoxTC22xYOc"
       ]
     },
     {
@@ -3735,12 +3743,13 @@
       "title_zh": "幕后",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方公告：开场片 12-03 21:00，EP.1、EP.2 12-07（周一）21:00 NovelaPlay 先行，EP.4 起每周一 21:00 NovelaPlay 独家（公告没写时区）",
+      "schedule_detail": "官方公告：开场片 12-03 21:00，EP.1、EP.2 12-07（周一）21:00 NovelaPlay 先行，EP.4 起每周一 21:00 NovelaPlay 独家（公告没写时区）；NovelaPlay 2026-12-31 20:39 巡查时正片到第 7 集，含番外、特别篇共 13 支；官方 YouTube 2026-12-31 20:00（北京时间）上 EP.3，YouTube 是后追的",
       "last_ep_date": "",
       "next_expected": "",
       "evidence": [
         "https://novelaplay.app/th/series-announcements/6b0c56cc511050a7edb1210c",
-        "https://novelaplay.app/zh/series/6ae83874f04e7f023252f90d"
+        "https://novelaplay.app/zh/series/6ae83874f04e7f023252f90d",
+        "https://www.youtube.com/watch?v=BoEb9lJuGis"
       ]
     },
     {
@@ -4639,6 +4648,61 @@
         "weekday": 3,
         "label": "每周三 20:00"
       }
+    },
+    {
+      "id": 358,
+      "title_zh": "鸟笼乐园",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 EP5 起 Melo 先行，YouTube 陆续上修订版，频道页 2027-01-01 最新是修订版 EP.14；官方未公布更新周期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=vKBZe58zZKw",
+        "https://www.youtube.com/watch?v=ael2ru1x6BE",
+        "https://www.youtube.com/watch?v=1vFPwpm8PRU"
+      ]
+    },
+    {
+      "id": 359,
+      "title_zh": "新月之下找到你",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "频道简介写晚上更新新集；官方未公布具体周期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=2cf8c45iIPM",
+        "https://www.youtube.com/@midnight_choseungda"
+      ]
+    },
+    {
+      "id": 360,
+      "title_zh": "刻印",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 EP.01 2026-12-21；EP.4「이해가 안돼」2026-12-31（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-31",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/@krocket-y2z",
+        "https://www.youtube.com/watch?v=9nMXfFm5oWs",
+        "https://www.youtube.com/watch?v=tR4QV12GgQc"
+      ]
+    },
+    {
+      "id": 361,
+      "title_zh": "继承战争",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 已到 EP.06，另有 EP.01–06 合辑；官方未公布更新周期",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=xXCVc8IGEGA",
+        "https://www.youtube.com/watch?v=IxTxrtQf13k",
+        "https://www.youtube.com/watch?v=uK3RD9Z_Z_g"
+      ]
     }
   ]
 }
