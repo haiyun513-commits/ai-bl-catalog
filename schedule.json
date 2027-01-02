@@ -100,8 +100,8 @@
       "title_zh": "替身",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方海报明示《대역》每周六 20:00 KST 更新、NovelaPlay 周六先行；S1 共 7 集 2026-09-19 至 11-07；S2 EP.01 2026-12-05、EP.02 2026-12-12、EP.03 2026-12-19 在官方 YouTube 上线（周六），下集按官方周六档期；2026-12-26 官方 YouTube 上线 KILLER AU 圣诞特别篇（不计正片）",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "官方海报明示《대역》每周六 20:00 KST 更新、NovelaPlay 周六先行；S1 共 7 集 2026-09-19 至 11-07；S2 EP.01 2026-12-05、EP.02 2026-12-12、EP.03 2026-12-19 在官方 YouTube 上线（周六），下集按官方周六档期；2026-12-26 官方 YouTube 上线 KILLER AU 圣诞特别篇（不计正片）；NovelaPlay 第二季第 5 集「我说了我会回来的」2027-01-02 上线；官方 YouTube 第二季 EP.04 2027-01-02 19:00（北京时间）",
+      "last_ep_date": "2027-01-02",
       "next_expected": "2026-12-26",
       "evidence": [
         "https://novelaplay.app/series/6ae806c914a7d894f50c28b1",
@@ -110,7 +110,8 @@
         "https://www.youtube.com/watch?v=N_hczKVsJxg",
         "https://www.youtube.com/watch?v=BODRxQ4XGbI",
         "https://www.youtube.com/watch?v=qrhAyS304y0",
-        "https://www.youtube.com/watch?v=b7H4vNRo9xA"
+        "https://www.youtube.com/watch?v=b7H4vNRo9xA",
+        "https://www.youtube.com/watch?v=-owrnZsdRi8"
       ],
       "rule": {
         "type": "weekly",
@@ -215,11 +216,12 @@
       "title_zh": "禁果",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube 已出 EP.05（2026-11 下旬），未见官方更新日公告，总集数未公布",
-      "last_ep_date": "",
+      "schedule_detail": "官方 YouTube 已出 EP.05（2026-11 下旬），未见官方更新日公告，总集数未公布；官方 YouTube EP.08 2027-01-01 17:00（北京时间），标题和简介没写最终话",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=W0oVXJBS1Ig"
+        "https://www.youtube.com/watch?v=W0oVXJBS1Ig",
+        "https://www.youtube.com/watch?v=KANpfDLFnUI"
       ]
     },
     {
@@ -712,9 +714,9 @@
       "title_zh": "当你走错房间时",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "前传第 5 集 2026-12-19 17:00（北京）在 CLIFF、NovelaPlay 上线；CLIFF 列前传第 6、7、8 集预定 2026-12-26、2027-01-02、01-09 17:00（北京）；正篇未见后续排期；前传第 6 集 2026-12-26 17:00（北京）YouTube、CLIFF、NovelaPlay 同步上线；CLIFF 预告前传第 7 集 2027-01-02 17:00（北京）；NovelaPlay 前传第 7 集「在贤与善宇的过去故事 7」2027-01-01 上线",
+      "schedule_detail": "前传第 5 集 2026-12-19 17:00（北京）在 CLIFF、NovelaPlay 上线；CLIFF 列前传第 6、7、8 集预定 2026-12-26、2027-01-02、01-09 17:00（北京）；正篇未见后续排期；前传第 6 集 2026-12-26 17:00（北京）YouTube、CLIFF、NovelaPlay 同步上线；CLIFF 预告前传第 7 集 2027-01-02 17:00（北京）；NovelaPlay 前传第 7 集「在贤与善宇的过去故事 7」2027-01-01 上线；CLIFF 前传第 7 集 2027-01-02 17:00（北京）上线，作品页预告第 8 集 2027-01-09 17:00（北京）",
       "last_ep_date": "2027-01-01",
-      "next_expected": "2027-01-02",
+      "next_expected": "2027-01-09",
       "evidence": [
         "https://watchcliff.com/en/work/seon-ai",
         "https://novelaplay.app/series/6ad08d5f18a4938db4eb9d67",
@@ -810,8 +812,8 @@
       "title_zh": "双胞胎的恋人",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "CLIFF 作品页：第 1–3 集 12-08，第 4 集 12-19 17:00（北京）；NovelaPlay 同步到第 4 集；官方未公布更新周期；第 5 集和圣诞特别篇 2026-12-26 17:00（北京）CLIFF 上线，NovelaPlay 同步到第 5 集",
-      "last_ep_date": "2026-12-26",
+      "schedule_detail": "CLIFF 作品页：第 1–3 集 12-08，第 4 集 12-19 17:00（北京）；NovelaPlay 同步到第 4 集；官方未公布更新周期；第 5 集和圣诞特别篇 2026-12-26 17:00（北京）CLIFF 上线，NovelaPlay 同步到第 5 集；第 6 集 2027-01-02 17:00（北京）CLIFF 上线，NovelaPlay 同步到第 6 集",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en/work/work-x92nj0",
@@ -1188,9 +1190,9 @@
       "title_zh": "水面之外",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube 频道公告「《물 밖에서》 시즌 2 연재 일정 안내」：第二季从 EP.08 接着第一季（EP.01–07）往下排，不定期连载；EP08 于 2026-12-12 在官方 YouTube 公开。下一集未公布日期；NovelaPlay 2026-12-22 已见 EP.09（第二季第 2 集），上线日期页面没写",
-      "last_ep_date": "2026-12-12",
-      "next_expected": "",
+      "schedule_detail": "官方 YouTube 频道公告「《물 밖에서》 시즌 2 연재 일정 안내」：第二季从 EP.08 接着第一季（EP.01–07）往下排，不定期连载；EP08 于 2026-12-12 在官方 YouTube 公开。下一集未公布日期；NovelaPlay 2026-12-22 已见 EP.09（第二季第 2 集），上线日期页面没写；NovelaPlay 2027-01-02 上线第 10 集（第二季第 3 集），作品页预告第 11 集 2027-01-09 19:00（北京时间）",
+      "last_ep_date": "2027-01-02",
+      "next_expected": "2027-01-09",
       "evidence": [
         "https://www.youtube.com/watch?v=ylVFNaHlZMQ",
         "https://www.youtube.com/channel/UCiuKOzDfFKupxojUDA1o6pg/posts",
@@ -1264,7 +1266,7 @@
       "title_zh": "两倍招架不住",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "CLIFF Episode 28 2026-12-26 08:37（北京时间）上线；Episode 29 2026-12-28 17:05（北京时间）；Episode 30 2027-01-02 09:50（北京时间）；同日 10:43 作品页第 1 格重新上架「第 01 集」，不算新集",
+      "schedule_detail": "CLIFF Episode 28 2026-12-26 08:37（北京时间）上线；Episode 29 2026-12-28 17:05（北京时间）；Episode 30 2027-01-02 09:50（北京时间）；同日 10:43 作品页第 1 格重新上架「第 01 集」，不算新集；2027-01-02 14:21 作品页重新上架 Episode 02–05，不算新集",
       "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
@@ -1548,13 +1550,14 @@
       "title_zh": "渴症",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "일이오125频道已见EP.1-EP.5及EP.8等编号（双线编号），近期仍有新集（EP.5约8天前），未见完结标注",
-      "last_ep_date": "",
+      "schedule_detail": "일이오125频道已见EP.1-EP.5及EP.8等编号（双线编号），近期仍有新集（EP.5约8天前），未见完结标注；官方 YouTube EP.6 2027-01-02 16:53（北京时间）首播；编号有双线，集数没改",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=4nbos2KYgR4",
         "https://www.youtube.com/watch?v=ljE58NEPN5g",
-        "https://www.youtube.com/watch?v=5H2DEhpsta0"
+        "https://www.youtube.com/watch?v=5H2DEhpsta0",
+        "https://www.youtube.com/watch?v=0mxP5_Bi6ws"
       ]
     },
     {
@@ -1883,12 +1886,13 @@
       "title_zh": "IN TOO DEEP",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "制作方CLIFF频道自述：Currently publishing irregularly；制作动态公告在X，未核",
-      "last_ep_date": "2026-12-18",
+      "schedule_detail": "制作方CLIFF频道自述：Currently publishing irregularly；制作动态公告在X，未核；官方 YouTube EP.06 2027-01-02 11:00（北京时间）",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
         "https://watchcliff.com/en?view=channels",
-        "https://watchcliff.com/en/creator/nd"
+        "https://watchcliff.com/en/creator/nd",
+        "https://www.youtube.com/watch?v=hdSDvMlQloI"
       ]
     },
     {
@@ -2357,8 +2361,8 @@
       "title_zh": "宜俊侑安",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线；第二季第 4 集 YouTube 2026-12-23 上线；第二季第 5 集 YouTube 2026-12-25 上线；第二季第 6 集 YouTube 2026-12-26 上线；第二季第 7 集 YouTube 2026-12-27 上线；第二季第 8 集 YouTube 2026-12-28 上线；第二季第 9 集 YouTube 2026-12-29 上线",
-      "last_ep_date": "2026-12-29",
+      "schedule_detail": "NovelaPlay 作品页预告下一集（第 13 集，即第二季第 2 集）2026-12-20 19:00（北京时间）上线。YouTube：EP.1 11-04，EP.7 11-14，EP.8-9 12-04，EP.10-11 12-11；上次更新按 YouTube，第二季第 1 集 YouTube 2026-12-19 上线；第二季第 2 集 YouTube 2026-12-21 上线；第二季第 3 集 YouTube 2026-12-22 上线；第二季第 4 集 YouTube 2026-12-23 上线；第二季第 5 集 YouTube 2026-12-25 上线；第二季第 6 集 YouTube 2026-12-26 上线；第二季第 7 集 YouTube 2026-12-27 上线；第二季第 8 集 YouTube 2026-12-28 上线；第二季第 9 集 YouTube 2026-12-29 上线；第二季第 11 集 YouTube 2027-01-02 17:11 上线（第 10 集标题带 외전）",
+      "last_ep_date": "2027-01-02",
       "next_expected": "2026-12-27",
       "evidence": [
         "https://novelaplay.app/zh/series/6ac9cc40094dc58457f6aba1",
@@ -2372,7 +2376,8 @@
         "https://www.youtube.com/watch?v=YE_9ief3cGU",
         "https://www.youtube.com/watch?v=U5dBz0Y-CVM",
         "https://www.youtube.com/watch?v=tG4xEUuTEps",
-        "https://www.youtube.com/watch?v=K4OBldQq-m8"
+        "https://www.youtube.com/watch?v=K4OBldQq-m8",
+        "https://www.youtube.com/watch?v=tLC55HVrKJo"
       ]
     },
     {
@@ -2619,12 +2624,13 @@
       "title_zh": "RUN, REN",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube EP 01 12-19；视频简介写明第 2 集 2026-12-26 上线；EP 02 2026-12-26（北京时间）",
-      "last_ep_date": "2026-12-26",
+      "schedule_detail": "官方 YouTube EP 01 12-19；视频简介写明第 2 集 2026-12-26 上线；EP 02 2026-12-26（北京时间）；EP 03 2027-01-02 18:00（北京时间）YouTube、CLIFF 同步",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=U3N61OO-LBE",
-        "https://www.youtube.com/watch?v=-kJP-QAWkE8"
+        "https://www.youtube.com/watch?v=-kJP-QAWkE8",
+        "https://www.youtube.com/watch?v=7AuB0_4uLJE"
       ]
     },
     {
@@ -2691,14 +2697,15 @@
       "title_zh": "凌晨两点遇见你",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP.01 11-21、EP.02 11-28、EP.03 12-12、EP.04 12-19，都在周六（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-19",
+      "schedule_detail": "官方 YouTube：EP.01 11-21、EP.02 11-28、EP.03 12-12、EP.04 12-19，都在周六（北京时间）；官方未公布更新周期；EP.05 2027-01-02 18:00（北京时间）",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=PNPQLXfDjSI",
         "https://www.youtube.com/watch?v=DgCtONftkfE",
         "https://www.youtube.com/watch?v=CgdD_qLiE5c",
-        "https://www.youtube.com/watch?v=FlxtflMhhyI"
+        "https://www.youtube.com/watch?v=FlxtflMhhyI",
+        "https://www.youtube.com/watch?v=h5USa2Z1XZo"
       ]
     },
     {
@@ -2791,13 +2798,14 @@
       "title_zh": "夏日清单",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube：EP.1 12-16、EP.2 12-20（北京时间）；官方未公布更新周期；EP.3 2026-12-26（北京时间）",
-      "last_ep_date": "2026-12-26",
+      "schedule_detail": "官方 YouTube：EP.1 12-16、EP.2 12-20（北京时间）；官方未公布更新周期；EP.3 2026-12-26（北京时间）；EP.4 2027-01-02 17:45（北京时间）",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=6_8ZHA_QsR8",
         "https://www.youtube.com/watch?v=tbJFGZNLZzI",
-        "https://www.youtube.com/watch?v=8C0lz40xvOA"
+        "https://www.youtube.com/watch?v=8C0lz40xvOA",
+        "https://www.youtube.com/watch?v=3eazhcjR8i4"
       ]
     },
     {
@@ -3006,13 +3014,14 @@
       "title_zh": "ONE CRASH, TWO WORLDS",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-16、EP.02 2026-12-20（北京时间）；官方未公布更新周期；EP.03 2026-12-27 00:52（北京时间）",
-      "last_ep_date": "2026-12-27",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-16、EP.02 2026-12-20（北京时间）；官方未公布更新周期；EP.03 2026-12-27 00:52（北京时间）；EP.04 2027-01-02 18:56（北京时间）",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=ZTaJfdFrquc",
         "https://www.youtube.com/watch?v=QcFp6msEKZg",
-        "https://www.youtube.com/watch?v=mHN5t6ahBTY"
+        "https://www.youtube.com/watch?v=mHN5t6ahBTY",
+        "https://www.youtube.com/watch?v=Gzwsv1ya09M"
       ]
     },
     {
@@ -3047,11 +3056,12 @@
       "title_zh": "狐狸史话",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-21（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-21",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-21（北京时间）；官方未公布更新周期；EP.02 2026-12-25 21:07、EP.03 2027-01-01 13:27（北京时间）",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=MlaouMOin_I"
+        "https://www.youtube.com/watch?v=MlaouMOin_I",
+        "https://www.youtube.com/watch?v=o5nAE_7SR2U"
       ]
     },
     {
@@ -3136,13 +3146,14 @@
       "title_zh": "巡航中机身可能晃动",
       "status": "连载",
       "schedule_type": "官方公布",
-      "schedule_detail": "官方 YouTube：ep.1 2026-12-18，ep.2 2026-12-20（北京时间）；官方 ep.2 简介写第 3 集周五上传，第 4 集起每 7 到 10 天一集；ep.3 2026-12-25 15:57（北京时间）",
-      "last_ep_date": "2026-12-25",
+      "schedule_detail": "官方 YouTube：ep.1 2026-12-18，ep.2 2026-12-20（北京时间）；官方 ep.2 简介写第 3 集周五上传，第 4 集起每 7 到 10 天一集；ep.3 2026-12-25 15:57（北京时间）；ep.4 2027-01-01 18:56（北京时间）",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=Ky2eoq8-HCw",
         "https://www.youtube.com/watch?v=3iBch9Q2XZw",
-        "https://www.youtube.com/watch?v=405foZTmF5E"
+        "https://www.youtube.com/watch?v=405foZTmF5E",
+        "https://www.youtube.com/watch?v=6MlH2-kiIpY"
       ]
     },
     {
@@ -3231,12 +3242,13 @@
       "title_zh": "鬼火",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-23 11:15（北京时间）；下一集 EP.02 日期未公布；EP.02 2026-12-29 11:30（北京时间）",
-      "last_ep_date": "2026-12-29",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-23 11:15（北京时间）；下一集 EP.02 日期未公布；EP.02 2026-12-29 11:30（北京时间）；EP.03 2027-01-01 19:15（北京时间）",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=yArQJ6uHV7o",
-        "https://www.youtube.com/watch?v=TNxVRNqTUtc"
+        "https://www.youtube.com/watch?v=TNxVRNqTUtc",
+        "https://www.youtube.com/watch?v=7Wt9WNNLcVA"
       ]
     },
     {
@@ -3790,12 +3802,13 @@
       "title_zh": "请联系我",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube EP.01 12-11、EP.02 12-23（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-23",
+      "schedule_detail": "官方 YouTube EP.01 12-11、EP.02 12-23（北京时间）；官方未公布更新周期；EP.03 2027-01-01 20:00（北京时间）",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
         "https://www.youtube.com/watch?v=JA-nRBT4yjc",
-        "https://www.youtube.com/watch?v=f4woY_9rBwU"
+        "https://www.youtube.com/watch?v=f4woY_9rBwU",
+        "https://www.youtube.com/watch?v=MGKlh0bFtgA"
       ]
     },
     {
@@ -3843,11 +3856,12 @@
       "title_zh": "金色牢笼",
       "status": "连载",
       "schedule_type": "不定期",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-04（北京时间）；官方写新集不定期更新",
-      "last_ep_date": "2026-12-04",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-04（北京时间）；官方写新集不定期更新；EP.02 PART 1 2027-01-01 11:03（北京时间），PART 2 未见",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=Hr8NG85j4eM"
+        "https://www.youtube.com/watch?v=Hr8NG85j4eM",
+        "https://www.youtube.com/watch?v=30zCOiA9gRE"
       ]
     },
     {
@@ -4316,11 +4330,12 @@
       "title_zh": "13层的恋爱故事",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 YouTube EP.01 2026-12-28 18:38（北京时间）；官方未公布更新周期",
-      "last_ep_date": "2026-12-28",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-28 18:38（北京时间）；官方未公布更新周期；EP.02 2026-12-30 11:37、EP.03 2027-01-02 00:13（北京时间）",
+      "last_ep_date": "2027-01-02",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=zGS1ru1OwAw"
+        "https://www.youtube.com/watch?v=zGS1ru1OwAw",
+        "https://www.youtube.com/watch?v=zb_XXCcTADI"
       ]
     },
     {
@@ -4637,11 +4652,12 @@
       "title_zh": "Off The Record",
       "status": "连载",
       "schedule_type": "未知",
-      "schedule_detail": "官方 1~5 话扩展版 2026-12-30 18:00（北京时间）；各集上传日期没核到，官方未公布更新周期",
-      "last_ep_date": "",
+      "schedule_detail": "官方 1~5 话扩展版 2026-12-30 18:00（北京时间）；各集上传日期没核到，官方未公布更新周期；6화 + 새해 특별판 同一支 2027-01-01 18:00（北京时间）",
+      "last_ep_date": "2027-01-01",
       "next_expected": "",
       "evidence": [
-        "https://www.youtube.com/watch?v=eWaRTN8kvXA"
+        "https://www.youtube.com/watch?v=eWaRTN8kvXA",
+        "https://www.youtube.com/watch?v=ahHc0_ehgTs"
       ]
     },
     {
@@ -4845,6 +4861,119 @@
         "https://www.youtube.com/watch?v=Yx0Nj5R7FSg",
         "https://www.youtube.com/watch?v=60sXIkR2hFo",
         "https://www.youtube.com/watch?v=UGZPUYfunjs"
+      ]
+    },
+    {
+      "id": 372,
+      "title_zh": "都说别捡黑毛野兽",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.01 2027-01-01 20:38（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2027-01-01",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=6GNKwKMGrys"
+      ]
+    },
+    {
+      "id": 373,
+      "title_zh": "ONE MARK.",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube EP.00 序章 2027-01-02 17:05（北京时间）；第 1 集日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=46mE1DXucuQ"
+      ]
+    },
+    {
+      "id": 374,
+      "title_zh": "Our Temperature ♥C",
+      "status": "即将",
+      "schedule_type": "官方公布",
+      "schedule_detail": "主预告 2027-01-02；官方写首次公开 2027-01-09（周六）12:00 KST",
+      "last_ep_date": "",
+      "next_expected": "2027-01-09",
+      "evidence": [
+        "https://www.youtube.com/watch?v=zxUba4bdhZE"
+      ]
+    },
+    {
+      "id": 375,
+      "title_zh": "Hello, Sunshine",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方预告 2027-01-02 15:38（北京时间）；第 1 集即将公开，日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=kBXkEP0yiKU"
+      ]
+    },
+    {
+      "id": 376,
+      "title_zh": "AFTERNAME",
+      "status": "连载",
+      "schedule_type": "未知",
+      "schedule_detail": "官方预告 2026-11-08，圣诞特别篇 12-24，EP.01 2026-12-31 22:00（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2026-12-31",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=NYM1k0gz5yY"
+      ]
+    },
+    {
+      "id": 377,
+      "title_zh": "Where Summer Lingered",
+      "status": "即将",
+      "schedule_type": "未知",
+      "schedule_detail": "官方 YouTube 序章 2027-01-02 13:00（北京时间）；第 1 集日期未公布",
+      "last_ep_date": "",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=x7wbA8cxRJ4"
+      ]
+    },
+    {
+      "id": 378,
+      "title_zh": "月蚀",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01–03 2026-12-19、EP.04 12-22、EP.05 2027-01-01 17:44（北京时间）；官方未公布更新周期",
+      "last_ep_date": "2027-01-01",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=9zhmpSFTiZw"
+      ]
+    },
+    {
+      "id": 379,
+      "title_zh": "BLACKPOINT",
+      "status": "连载",
+      "schedule_type": "官方公布",
+      "schedule_detail": "官方 EP.01 简介写每周五 20:00 KST 更新；EP.01 2026-12-18、EP.02 12-25、EP.03 2027-01-01（北京时间 19:00）；圣诞特别篇 12-23",
+      "last_ep_date": "2027-01-01",
+      "next_expected": "2027-01-08",
+      "evidence": [
+        "https://www.youtube.com/watch?v=g41amuILgcc"
+      ],
+      "rule": {
+        "type": "weekly",
+        "weekday": 5,
+        "label": "每周五 20:00 KST"
+      }
+    },
+    {
+      "id": 380,
+      "title_zh": "MOUND UP",
+      "status": "连载",
+      "schedule_type": "不定期",
+      "schedule_detail": "官方 YouTube EP.01 2026-12-11、EP.02 12-17、EP.03 12-24、EP.04 2027-01-01（北京时间）；EP.01 简介写每周四上传，实际日期不固定",
+      "last_ep_date": "2027-01-01",
+      "next_expected": "",
+      "evidence": [
+        "https://www.youtube.com/watch?v=ZU6QY6Ch_v4"
       ]
     }
   ]
